@@ -1,0 +1,1703 @@
+unit,unit_name,label,source_files,answer,needs_later_units,outside_current_AS,section_B_format,book_page
+1,Atomic structure,2020 Feb/March | Paper 12 | Q1,9701_m20_qp_12.pdf Q1,A,,False,False,9
+1,Atomic structure,2020 Feb/March | Paper 12 | Q31,9701_m20_qp_12.pdf Q31,C,,False,True,9
+1,Atomic structure,2020 May/June | Paper 11 | Q10,9701_s20_qp_11.pdf Q10,A,,False,False,9
+1,Atomic structure,2020 May/June | Paper 12 | Q12,9701_s20_qp_12.pdf Q12,C,,False,False,9
+1,Atomic structure,2020 May/June | Paper 12 | Q31,9701_s20_qp_12.pdf Q31,B,,False,True,10
+1,Atomic structure,2020 May/June | Paper 12 | Q34,9701_s20_qp_12.pdf Q34,A,,False,True,10
+1,Atomic structure,2020 May/June | Paper 13 | Q1,9701_s20_qp_13.pdf Q1,B,,False,False,10
+1,Atomic structure,2020 May/June | Paper 13 | Q8,9701_s20_qp_13.pdf Q8,D,,False,False,10
+1,Atomic structure,2020 Oct/Nov | Paper 11/13 | Q3,9701_w20_qp_11.pdf Q3;9701_w20_qp_13.pdf Q3,C,,False,False,11
+1,Atomic structure,2020 Oct/Nov | Paper 12 | Q3,9701_w20_qp_12.pdf Q3,C,,False,False,11
+1,Atomic structure,2020 Oct/Nov | Paper 12 | Q31,9701_w20_qp_12.pdf Q31,B,,False,True,11
+1,Atomic structure,2021 Feb/March | Paper 12 | Q1,9701_m21_qp_12.pdf Q1,A,,False,False,11
+1,Atomic structure,2021 Feb/March | Paper 12 | Q2,9701_m21_qp_12.pdf Q2,D,,False,False,12
+1,Atomic structure,2021 May/June | Paper 11 | Q2,9701_s21_qp_11.pdf Q2,C,,False,False,12
+1,Atomic structure,2021 May/June | Paper 11 | Q7,9701_s21_qp_11.pdf Q7,C,,False,False,12
+1,Atomic structure,2021 May/June | Paper 12 | Q2,9701_s21_qp_12.pdf Q2,D,,False,False,12
+1,Atomic structure,2021 May/June | Paper 12 | Q31,9701_s21_qp_12.pdf Q31,B,,False,True,13
+1,Atomic structure,2021 May/June | Paper 13 | Q3,9701_s21_qp_13.pdf Q3,C,,False,False,13
+1,Atomic structure,2021 May/June | Paper 13 | Q31,9701_s21_qp_13.pdf Q31,B,,False,True,13
+1,Atomic structure,2021 Oct/Nov | Paper 11/13 | Q3,9701_w21_qp_11.pdf Q3;9701_w21_qp_13.pdf Q3,A,,False,False,13
+1,Atomic structure,2021 Oct/Nov | Paper 11/13 | Q4,9701_w21_qp_11.pdf Q4;9701_w21_qp_13.pdf Q4,B,,False,False,13
+1,Atomic structure,2021 Oct/Nov | Paper 12 | Q3,9701_w21_qp_12.pdf Q3,C,,False,False,14
+1,Atomic structure,2021 Oct/Nov | Paper 12 | Q4,9701_w21_qp_12.pdf Q4,B,,False,False,14
+1,Atomic structure,2022 Feb/March | Paper 12 | Q1,9701_m22_qp_12.pdf Q1,A,,False,False,14
+1,Atomic structure,2022 Feb/March | Paper 12 | Q2,9701_m22_qp_12.pdf Q2,A,,False,False,14
+1,Atomic structure,2022 May/June | Paper 11 | Q1,9701_s22_qp_11.pdf Q1,B,,False,False,15
+1,Atomic structure,2022 May/June | Paper 11 | Q2,9701_s22_qp_11.pdf Q2,B,,False,False,15
+1,Atomic structure,2022 May/June | Paper 12 | Q1,9701_s22_qp_12.pdf Q1,C,,False,False,15
+1,Atomic structure,2022 May/June | Paper 12 | Q2,9701_s22_qp_12.pdf Q2,A,,False,False,15
+1,Atomic structure,2022 May/June | Paper 12 | Q18,9701_s22_qp_12.pdf Q18,C,,False,False,16
+1,Atomic structure,2022 May/June | Paper 13 | Q1,9701_s22_qp_13.pdf Q1,D,,False,False,16
+1,Atomic structure,2022 May/June | Paper 13 | Q17,9701_s22_qp_13.pdf Q17,A,,False,False,16
+1,Atomic structure,2022 Oct/Nov | Paper 11/13 | Q3,9701_w22_qp_11.pdf Q3;9701_w22_qp_13.pdf Q3,D,,False,False,16
+1,Atomic structure,2022 Oct/Nov | Paper 11/13 | Q4,9701_w22_qp_11.pdf Q4;9701_w22_qp_13.pdf Q4,D,,False,False,16
+1,Atomic structure,2022 Oct/Nov | Paper 12 | Q1,9701_w22_qp_12.pdf Q1,A,,False,False,17
+1,Atomic structure,2022 Oct/Nov | Paper 12 | Q3,9701_w22_qp_12.pdf Q3,D,,False,False,17
+1,Atomic structure,2023 Feb/March | Paper 12 | Q12,9701_m23_qp_12.pdf Q12,C,,False,False,17
+1,Atomic structure,2023 Feb/March | Paper 12 | Q13,9701_m23_qp_12.pdf Q13,C,,False,False,17
+1,Atomic structure,2023 May/June | Paper 11 | Q1,9701_s23_qp_11.pdf Q1,B,,False,False,17
+1,Atomic structure,2023 May/June | Paper 11 | Q3,9701_s23_qp_11.pdf Q3,A,,False,False,18
+1,Atomic structure,2023 May/June | Paper 11 | Q12,9701_s23_qp_11.pdf Q12,A,,False,False,18
+1,Atomic structure,2023 May/June | Paper 12 | Q1,9701_s23_qp_12.pdf Q1,C,,False,False,18
+1,Atomic structure,2023 May/June | Paper 12 | Q2,9701_s23_qp_12.pdf Q2,B,,False,False,19
+1,Atomic structure,2023 May/June | Paper 12 | Q3,9701_s23_qp_12.pdf Q3,D,,False,False,19
+1,Atomic structure,2023 Oct/Nov | Paper 11/13 | Q1,9701_w23_qp_11.pdf Q1;9701_w23_qp_13.pdf Q1,B,,False,False,19
+1,Atomic structure,2023 Oct/Nov | Paper 11/13 | Q2,9701_w23_qp_11.pdf Q2;9701_w23_qp_13.pdf Q2,D,,False,False,20
+1,Atomic structure,2023 Oct/Nov | Paper 12 | Q1,9701_w23_qp_12.pdf Q1,D,,False,False,20
+1,Atomic structure,2023 Oct/Nov | Paper 12 | Q2,9701_w23_qp_12.pdf Q2,C,,False,False,20
+1,Atomic structure,2024 Feb/March | Paper 12 | Q1,9701_m24_qp_12.pdf Q1,D,,False,False,21
+1,Atomic structure,2024 Feb/March | Paper 12 | Q2,9701_m24_qp_12.pdf Q2,C,,False,False,21
+1,Atomic structure,2024 Feb/March | Paper 12 | Q18,9701_m24_qp_12.pdf Q18,C,,False,False,21
+1,Atomic structure,2024 May/June | Paper 11 | Q3,9701_s24_qp_11.pdf Q3,C,,False,False,21
+1,Atomic structure,2024 May/June | Paper 11 | Q4,9701_s24_qp_11.pdf Q4,D,,False,False,22
+1,Atomic structure,2024 May/June | Paper 12 | Q3,9701_s24_qp_12.pdf Q3,A,,False,False,22
+1,Atomic structure,2024 May/June | Paper 12 | Q4,9701_s24_qp_12.pdf Q4,A,,False,False,22
+1,Atomic structure,2024 May/June | Paper 13 | Q3,9701_s24_qp_13.pdf Q3,A,,False,False,23
+1,Atomic structure,2024 May/June | Paper 13 | Q4,9701_s24_qp_13.pdf Q4,D,,False,False,23
+1,Atomic structure,2024 Oct/Nov | Paper 11/13 | Q1,9701_w24_qp_11.pdf Q1;9701_w24_qp_13.pdf Q1,A,,False,False,23
+1,Atomic structure,2024 Oct/Nov | Paper 11/13 | Q2,9701_w24_qp_11.pdf Q2;9701_w24_qp_13.pdf Q2,C,,False,False,24
+1,Atomic structure,2024 Oct/Nov | Paper 12 | Q1,9701_w24_qp_12.pdf Q1,D,,False,False,24
+1,Atomic structure,2024 Oct/Nov | Paper 12 | Q2,9701_w24_qp_12.pdf Q2,C,,False,False,24
+1,Atomic structure,2025 Feb/March | Paper 12 | Q3,9701_m25_qp_12.pdf Q3,C,,False,False,24
+1,Atomic structure,2025 Feb/March | Paper 12 | Q4,9701_m25_qp_12.pdf Q4,B,,False,False,25
+1,Atomic structure,2025 May/June | Paper 11 | Q4,9701_s25_qp_11.pdf Q4,C,,False,False,25
+1,Atomic structure,2025 May/June | Paper 11 | Q14,9701_s25_qp_11.pdf Q14,D,,False,False,25
+1,Atomic structure,2025 May/June | Paper 12 | Q2,9701_s25_qp_12.pdf Q2,C,,False,False,25
+1,Atomic structure,2025 May/June | Paper 12 | Q14,9701_s25_qp_12.pdf Q14,C,,False,False,26
+1,Atomic structure,2025 May/June | Paper 13 | Q1,9701_s25_qp_13.pdf Q1,A,,False,False,26
+1,Atomic structure,2025 May/June | Paper 13 | Q10,9701_s25_qp_13.pdf Q10,A,,False,False,26
+1,Atomic structure,2025 May/June | Paper 13 | Q23,9701_s25_qp_13.pdf Q23,D,,False,False,27
+1,Atomic structure,2025 May/June | Paper 14 | Q1,9701_s25_qp_14.pdf Q1,C,,False,False,27
+1,Atomic structure,2025 May/June | Paper 14 | Q9,9701_s25_qp_14.pdf Q9,D,,False,False,28
+1,Atomic structure,2025 Oct/Nov | Paper 11/13 | Q1,9701_w25_qp_11.pdf Q1;9701_w25_qp_13.pdf Q1,B,,False,False,28
+1,Atomic structure,2025 Oct/Nov | Paper 11/13 | Q2,9701_w25_qp_11.pdf Q2;9701_w25_qp_13.pdf Q2,C,,False,False,29
+1,Atomic structure,2025 Oct/Nov | Paper 12 | Q1,9701_w25_qp_12.pdf Q1,D,,False,False,29
+1,Atomic structure,2025 Oct/Nov | Paper 12 | Q2,9701_w25_qp_12.pdf Q2,A,,False,False,29
+1,Atomic structure,2025 Oct/Nov | Paper 14 | Q1,9701_w25_qp_14.pdf Q1,B,,False,False,30
+1,Atomic structure,2025 Oct/Nov | Paper 14 | Q2,9701_w25_qp_14.pdf Q2,B,,False,False,30
+1,Atomic structure,2025 Oct/Nov | Paper 14 | Q18,9701_w25_qp_14.pdf Q18,C,,False,False,30
+1,Atomic structure,2026 Feb/March | Paper 12 | Q1,9701_m26_qp_12.pdf Q1,A,,False,False,31
+1,Atomic structure,2026 Feb/March | Paper 12 | Q2,9701_m26_qp_12.pdf Q2,B,,False,False,31
+1,Atomic structure,2026 May/June | Paper 11 | Q1,9701_s26_qp_11.pdf Q1,A,,False,False,32
+1,Atomic structure,2026 May/June | Paper 11 | Q2,9701_s26_qp_11.pdf Q2,C,,False,False,32
+1,Atomic structure,2026 May/June | Paper 12 | Q3,9701_s26_qp_12.pdf Q3,D,,False,False,32
+1,Atomic structure,2026 May/June | Paper 12 | Q4,9701_s26_qp_12.pdf Q4,D,,False,False,33
+1,Atomic structure,2026 May/June | Paper 13 | Q1,9701_s26_qp_13.pdf Q1,C,,False,False,33
+1,Atomic structure,2026 May/June | Paper 13 | Q4,9701_s26_qp_13.pdf Q4,A,,False,False,33
+1,Atomic structure,2026 May/June | Paper 14 | Q1,9701_s26_qp_14.pdf Q1,B,,False,False,34
+1,Atomic structure,2026 May/June | Paper 14 | Q2,9701_s26_qp_14.pdf Q2,B,,False,False,34
+1,Atomic structure,2020 May/June | Paper 11 | Q31,9701_s20_qp_11.pdf Q31,B,13,False,True,35
+2,"Atoms, molecules and stoichiometry",2020 Feb/March | Paper 12 | Q2,9701_m20_qp_12.pdf Q2,D,,False,False,38
+2,"Atoms, molecules and stoichiometry",2020 Feb/March | Paper 12 | Q7,9701_m20_qp_12.pdf Q7,B,,False,False,38
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 11 | Q4,9701_s20_qp_11.pdf Q4,D,,False,False,38
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 11 | Q11,9701_s20_qp_11.pdf Q11,C,,False,False,38
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 11 | Q13,9701_s20_qp_11.pdf Q13,D,,False,False,39
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 12 | Q2,9701_s20_qp_12.pdf Q2,C,,False,False,39
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 12 | Q6,9701_s20_qp_12.pdf Q6,D,,False,False,39
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 13 | Q31,9701_s20_qp_13.pdf Q31,A,,False,True,39
+2,"Atoms, molecules and stoichiometry",2020 May/June | Paper 13 | Q39,9701_s20_qp_13.pdf Q39,D,,False,True,40
+2,"Atoms, molecules and stoichiometry",2020 Oct/Nov | Paper 11/13 | Q1,9701_w20_qp_11.pdf Q1;9701_w20_qp_13.pdf Q1,C,,False,False,40
+2,"Atoms, molecules and stoichiometry",2020 Oct/Nov | Paper 11/13 | Q2,9701_w20_qp_11.pdf Q2;9701_w20_qp_13.pdf Q2,B,,False,False,40
+2,"Atoms, molecules and stoichiometry",2020 Oct/Nov | Paper 12 | Q2,9701_w20_qp_12.pdf Q2,A,,False,False,40
+2,"Atoms, molecules and stoichiometry",2020 Oct/Nov | Paper 12 | Q5,9701_w20_qp_12.pdf Q5,D,,False,False,41
+2,"Atoms, molecules and stoichiometry",2021 Feb/March | Paper 12 | Q4,9701_m21_qp_12.pdf Q4,B,,False,False,41
+2,"Atoms, molecules and stoichiometry",2021 Feb/March | Paper 12 | Q28,9701_m21_qp_12.pdf Q28,D,,False,False,41
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 11 | Q1,9701_s21_qp_11.pdf Q1,C,,False,False,42
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 11 | Q6,9701_s21_qp_11.pdf Q6,B,,False,False,42
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 12 | Q1,9701_s21_qp_12.pdf Q1,C,,False,False,42
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 12 | Q32,9701_s21_qp_12.pdf Q32,A,,False,True,42
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 13 | Q1,9701_s21_qp_13.pdf Q1,A,,False,False,42
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 13 | Q2,9701_s21_qp_13.pdf Q2,D,,False,False,43
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 13 | Q24,9701_s21_qp_13.pdf Q24,D,,False,False,43
+2,"Atoms, molecules and stoichiometry",2021 Oct/Nov | Paper 11/13 | Q2,9701_w21_qp_11.pdf Q2;9701_w21_qp_13.pdf Q2,C,,False,False,43
+2,"Atoms, molecules and stoichiometry",2021 Oct/Nov | Paper 12 | Q1,9701_w21_qp_12.pdf Q1,A,,False,False,43
+2,"Atoms, molecules and stoichiometry",2021 Oct/Nov | Paper 12 | Q2,9701_w21_qp_12.pdf Q2,C,,False,False,43
+2,"Atoms, molecules and stoichiometry",2022 Feb/March | Paper 12 | Q3,9701_m22_qp_12.pdf Q3;9701_s26_qp_12.pdf Q2,C,,False,False,44
+2,"Atoms, molecules and stoichiometry",2022 Feb/March | Paper 12 | Q14,9701_m22_qp_12.pdf Q14,D,,False,False,44
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 11 | Q4,9701_s22_qp_11.pdf Q4,D,,False,False,44
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 11 | Q16,9701_s22_qp_11.pdf Q16,C,,False,False,44
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 11 | Q33,9701_s22_qp_11.pdf Q33,A,,False,False,45
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 12 | Q3,9701_s22_qp_12.pdf Q3,D,,False,False,45
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 13 | Q3,9701_s22_qp_13.pdf Q3,A,,False,False,45
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 13 | Q4,9701_s22_qp_13.pdf Q4,A,,False,False,45
+2,"Atoms, molecules and stoichiometry",2022 Oct/Nov | Paper 11/13 | Q1,9701_w22_qp_11.pdf Q1;9701_w22_qp_13.pdf Q1,A,,False,False,45
+2,"Atoms, molecules and stoichiometry",2022 Oct/Nov | Paper 11/13 | Q2,9701_w22_qp_11.pdf Q2;9701_w22_qp_13.pdf Q2,C,,False,False,46
+2,"Atoms, molecules and stoichiometry",2022 Oct/Nov | Paper 11/13 | Q8,9701_w22_qp_11.pdf Q8;9701_w22_qp_13.pdf Q8,D,,False,False,46
+2,"Atoms, molecules and stoichiometry",2022 Oct/Nov | Paper 12 | Q2,9701_w22_qp_12.pdf Q2,C,,False,False,46
+2,"Atoms, molecules and stoichiometry",2022 Oct/Nov | Paper 12 | Q4,9701_w22_qp_12.pdf Q4,B,,False,False,46
+2,"Atoms, molecules and stoichiometry",2023 Feb/March | Paper 12 | Q11,9701_m23_qp_12.pdf Q11,C,,False,False,47
+2,"Atoms, molecules and stoichiometry",2023 Feb/March | Paper 12 | Q15,9701_m23_qp_12.pdf Q15,C,,False,False,47
+2,"Atoms, molecules and stoichiometry",2023 May/June | Paper 11 | Q10,9701_s23_qp_11.pdf Q10,B,,False,False,47
+2,"Atoms, molecules and stoichiometry",2023 May/June | Paper 12 | Q4,9701_s23_qp_12.pdf Q4,C,,False,False,47
+2,"Atoms, molecules and stoichiometry",2023 May/June | Paper 12 | Q5,9701_s23_qp_12.pdf Q5,B,,False,False,48
+2,"Atoms, molecules and stoichiometry",2023 May/June | Paper 13 | Q3,9701_s23_qp_13.pdf Q3,B,,False,False,48
+2,"Atoms, molecules and stoichiometry",2023 May/June | Paper 13 | Q11,9701_s23_qp_13.pdf Q11,B,,False,False,48
+2,"Atoms, molecules and stoichiometry",2023 Oct/Nov | Paper 11/13 | Q3,9701_w23_qp_11.pdf Q3;9701_w23_qp_13.pdf Q3,A,,False,False,48
+2,"Atoms, molecules and stoichiometry",2023 Oct/Nov | Paper 11/13 | Q4,9701_w23_qp_11.pdf Q4;9701_w23_qp_13.pdf Q4,C,,False,False,48
+2,"Atoms, molecules and stoichiometry",2023 Oct/Nov | Paper 11/13 | Q24,9701_w23_qp_11.pdf Q24;9701_w23_qp_13.pdf Q24,C,,False,False,49
+2,"Atoms, molecules and stoichiometry",2023 Oct/Nov | Paper 12 | Q3,9701_w23_qp_12.pdf Q3,B,,False,False,49
+2,"Atoms, molecules and stoichiometry",2023 Oct/Nov | Paper 12 | Q4,9701_w23_qp_12.pdf Q4,A,,False,False,49
+2,"Atoms, molecules and stoichiometry",2023 Oct/Nov | Paper 12 | Q8,9701_w23_qp_12.pdf Q8,B,,False,False,49
+2,"Atoms, molecules and stoichiometry",2024 Feb/March | Paper 12 | Q3,9701_m24_qp_12.pdf Q3,D,,False,False,49
+2,"Atoms, molecules and stoichiometry",2024 Feb/March | Paper 12 | Q4,9701_m24_qp_12.pdf Q4,D,,False,False,50
+2,"Atoms, molecules and stoichiometry",2024 Feb/March | Paper 12 | Q32,9701_m24_qp_12.pdf Q32,A,,False,False,50
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 11 | Q1,9701_s24_qp_11.pdf Q1,C,,False,False,50
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 11 | Q2,9701_s24_qp_11.pdf Q2,C,,False,False,50
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 12 | Q1,9701_s24_qp_12.pdf Q1,C,,False,False,50
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 12 | Q2,9701_s24_qp_12.pdf Q2,C,,False,False,51
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 13 | Q1,9701_s24_qp_13.pdf Q1,A,,False,False,51
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 13 | Q2,9701_s24_qp_13.pdf Q2,C,,False,False,51
+2,"Atoms, molecules and stoichiometry",2024 Oct/Nov | Paper 11/13 | Q3,9701_w24_qp_11.pdf Q3;9701_w24_qp_13.pdf Q3,C,,False,False,51
+2,"Atoms, molecules and stoichiometry",2024 Oct/Nov | Paper 11/13 | Q4,9701_w24_qp_11.pdf Q4;9701_w24_qp_13.pdf Q4,D,,False,False,51
+2,"Atoms, molecules and stoichiometry",2024 Oct/Nov | Paper 12 | Q3,9701_w24_qp_12.pdf Q3,D,,False,False,52
+2,"Atoms, molecules and stoichiometry",2025 Feb/March | Paper 12 | Q2,9701_m25_qp_12.pdf Q2,D,,False,False,52
+2,"Atoms, molecules and stoichiometry",2025 May/June | Paper 11 | Q12,9701_s25_qp_11.pdf Q12,C,,False,False,52
+2,"Atoms, molecules and stoichiometry",2025 May/June | Paper 12 | Q11,9701_s25_qp_12.pdf Q11,C,,False,False,53
+2,"Atoms, molecules and stoichiometry",2025 May/June | Paper 13 | Q13,9701_s25_qp_13.pdf Q13,B,,False,False,53
+2,"Atoms, molecules and stoichiometry",2025 May/June | Paper 13 | Q15,9701_s25_qp_13.pdf Q15,C,,False,False,53
+2,"Atoms, molecules and stoichiometry",2025 May/June | Paper 14 | Q2,9701_s25_qp_14.pdf Q2,A,,False,False,53
+2,"Atoms, molecules and stoichiometry",2025 Oct/Nov | Paper 11/13 | Q3,9701_w25_qp_11.pdf Q3;9701_w25_qp_13.pdf Q3,B,,False,False,54
+2,"Atoms, molecules and stoichiometry",2025 Oct/Nov | Paper 11/13 | Q4,9701_w25_qp_11.pdf Q4;9701_w25_qp_13.pdf Q4,B,,False,False,54
+2,"Atoms, molecules and stoichiometry",2025 Oct/Nov | Paper 11/13 | Q17,9701_w25_qp_11.pdf Q17;9701_w25_qp_13.pdf Q17,A,,False,False,54
+2,"Atoms, molecules and stoichiometry",2025 Oct/Nov | Paper 12 | Q4,9701_w25_qp_12.pdf Q4,C,,False,False,54
+2,"Atoms, molecules and stoichiometry",2025 Oct/Nov | Paper 14 | Q3,9701_w25_qp_14.pdf Q3,C,,False,False,55
+2,"Atoms, molecules and stoichiometry",2025 Oct/Nov | Paper 14 | Q4,9701_w25_qp_14.pdf Q4,B,,False,False,55
+2,"Atoms, molecules and stoichiometry",2026 Feb/March | Paper 12 | Q3,9701_m26_qp_12.pdf Q3,D,,False,False,55
+2,"Atoms, molecules and stoichiometry",2026 Feb/March | Paper 12 | Q4,9701_m26_qp_12.pdf Q4,D,,False,False,55
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 11 | Q3,9701_s26_qp_11.pdf Q3,C,,False,False,55
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 11 | Q4,9701_s26_qp_11.pdf Q4,D,,False,False,56
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 12 | Q1,9701_s26_qp_12.pdf Q1,C,,False,False,56
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 13 | Q3,9701_s26_qp_13.pdf Q3,C,,False,False,56
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 13 | Q5,9701_s26_qp_13.pdf Q5,B,,False,False,56
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 14 | Q3,9701_s26_qp_14.pdf Q3,C,,False,False,57
+2,"Atoms, molecules and stoichiometry",2021 Feb/March | Paper 12 | Q3,9701_m21_qp_12.pdf Q3,A,13,False,False,58
+2,"Atoms, molecules and stoichiometry",2021 May/June | Paper 11 | Q33,9701_s21_qp_11.pdf Q33,D,13,False,True,58
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 11 | Q3,9701_s22_qp_11.pdf Q3,A,10,False,False,58
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 11 | Q24,9701_s22_qp_11.pdf Q24,D,12,False,False,59
+2,"Atoms, molecules and stoichiometry",2022 May/June | Paper 12 | Q4,9701_s22_qp_12.pdf Q4,B,13,False,False,59
+2,"Atoms, molecules and stoichiometry",2023 May/June | Paper 11 | Q26,9701_s23_qp_11.pdf Q26,D,13,False,False,59
+2,"Atoms, molecules and stoichiometry",2024 May/June | Paper 13 | Q24,9701_s24_qp_13.pdf Q24,C,12,False,False,59
+2,"Atoms, molecules and stoichiometry",2024 Oct/Nov | Paper 11/13 | Q23,9701_w24_qp_11.pdf Q23;9701_w24_qp_13.pdf Q23,C,12,False,False,60
+2,"Atoms, molecules and stoichiometry",2026 May/June | Paper 11 | Q19,9701_s26_qp_11.pdf Q19,B,10,False,False,60
+3,Chemical bonding,2020 Feb/March | Paper 12 | Q3,9701_m20_qp_12.pdf Q3,A,,False,False,63
+3,Chemical bonding,2020 Feb/March | Paper 12 | Q8,9701_m20_qp_12.pdf Q8,C,,False,False,63
+3,Chemical bonding,2020 Feb/March | Paper 12 | Q32,9701_m20_qp_12.pdf Q32,A,,False,True,63
+3,Chemical bonding,2020 May/June | Paper 11 | Q3,9701_s20_qp_11.pdf Q3,B,,False,False,63
+3,Chemical bonding,2020 May/June | Paper 11 | Q32,9701_s20_qp_11.pdf Q32,A,,False,True,64
+3,Chemical bonding,2020 May/June | Paper 12 | Q7,9701_s20_qp_12.pdf Q7,B,,False,False,64
+3,Chemical bonding,2020 May/June | Paper 12 | Q8,9701_s20_qp_12.pdf Q8,C,,False,False,64
+3,Chemical bonding,2020 May/June | Paper 13 | Q2,9701_s20_qp_13.pdf Q2,A,,False,False,64
+3,Chemical bonding,2020 May/June | Paper 13 | Q9,9701_s20_qp_13.pdf Q9,B,,False,False,65
+3,Chemical bonding,2020 Oct/Nov | Paper 11/13 | Q4,9701_w20_qp_11.pdf Q4;9701_w20_qp_13.pdf Q4,A,,False,False,65
+3,Chemical bonding,2020 Oct/Nov | Paper 11/13 | Q5,9701_w20_qp_11.pdf Q5;9701_w20_qp_13.pdf Q5,B,,False,False,65
+3,Chemical bonding,2020 Oct/Nov | Paper 12 | Q32,9701_w20_qp_12.pdf Q32,B,,False,True,66
+3,Chemical bonding,2021 Feb/March | Paper 12 | Q5,9701_m21_qp_12.pdf Q5,C,,False,False,66
+3,Chemical bonding,2021 Feb/March | Paper 12 | Q34,9701_m21_qp_12.pdf Q34,A,,False,True,66
+3,Chemical bonding,2021 May/June | Paper 11 | Q3,9701_s21_qp_11.pdf Q3,B,,False,False,67
+3,Chemical bonding,2021 May/June | Paper 11 | Q34,9701_s21_qp_11.pdf Q34,B,,False,True,67
+3,Chemical bonding,2021 May/June | Paper 12 | Q4,9701_s21_qp_12.pdf Q4,C,,False,False,67
+3,Chemical bonding,2021 May/June | Paper 13 | Q4,9701_s21_qp_13.pdf Q4,A,,False,False,68
+3,Chemical bonding,2021 May/June | Paper 13 | Q5,9701_s21_qp_13.pdf Q5,C,,False,False,68
+3,Chemical bonding,2021 May/June | Paper 13 | Q6,9701_s21_qp_13.pdf Q6,B,,False,False,68
+3,Chemical bonding,2021 May/June | Paper 13 | Q13,9701_s21_qp_13.pdf Q13,B,,False,False,69
+3,Chemical bonding,2021 Oct/Nov | Paper 11/13 | Q5,9701_w21_qp_11.pdf Q5;9701_w21_qp_13.pdf Q5,C,,False,False,69
+3,Chemical bonding,2021 Oct/Nov | Paper 11/13 | Q18,9701_w21_qp_11.pdf Q18;9701_w21_qp_13.pdf Q18,A,,False,False,69
+3,Chemical bonding,2021 Oct/Nov | Paper 11/13 | Q33,9701_w21_qp_11.pdf Q33;9701_w21_qp_13.pdf Q33,A,,False,True,69
+3,Chemical bonding,2021 Oct/Nov | Paper 11/13 | Q34,9701_w21_qp_11.pdf Q34;9701_w21_qp_13.pdf Q34,B,,False,True,70
+3,Chemical bonding,2021 Oct/Nov | Paper 11/13 | Q35,9701_w21_qp_11.pdf Q35;9701_w21_qp_13.pdf Q35,D,,False,True,70
+3,Chemical bonding,2021 Oct/Nov | Paper 12 | Q5,9701_w21_qp_12.pdf Q5,B,,False,False,70
+3,Chemical bonding,2021 Oct/Nov | Paper 12 | Q6,9701_w21_qp_12.pdf Q6,B,,False,False,70
+3,Chemical bonding,2021 Oct/Nov | Paper 12 | Q7,9701_w21_qp_12.pdf Q7,D,,False,False,71
+3,Chemical bonding,2022 Feb/March | Paper 12 | Q4,9701_m22_qp_12.pdf Q4,D,,False,False,71
+3,Chemical bonding,2022 Feb/March | Paper 12 | Q5,9701_m22_qp_12.pdf Q5,B,,False,False,72
+3,Chemical bonding,2022 Feb/March | Paper 12 | Q6,9701_m22_qp_12.pdf Q6,B,,False,False,72
+3,Chemical bonding,2022 Feb/March | Paper 12 | Q7,9701_m22_qp_12.pdf Q7;9701_s26_qp_11.pdf Q7,C,,False,False,73
+3,Chemical bonding,2022 Feb/March | Paper 12 | Q25,9701_m22_qp_12.pdf Q25,D,,False,False,73
+3,Chemical bonding,2022 May/June | Paper 11 | Q5,9701_s22_qp_11.pdf Q5,D,,False,False,74
+3,Chemical bonding,2022 May/June | Paper 12 | Q5,9701_s22_qp_12.pdf Q5,C,,False,False,74
+3,Chemical bonding,2022 May/June | Paper 12 | Q6,9701_s22_qp_12.pdf Q6,B,,False,False,74
+3,Chemical bonding,2022 May/June | Paper 13 | Q5,9701_s22_qp_13.pdf Q5,D,,False,False,74
+3,Chemical bonding,2022 May/June | Paper 13 | Q6,9701_s22_qp_13.pdf Q6,B,,False,False,75
+3,Chemical bonding,2022 Oct/Nov | Paper 11/13 | Q6,9701_w22_qp_11.pdf Q6;9701_w22_qp_13.pdf Q6,B,,False,False,75
+3,Chemical bonding,2022 Oct/Nov | Paper 12 | Q12,9701_w22_qp_12.pdf Q12,D,,False,False,75
+3,Chemical bonding,2022 Oct/Nov | Paper 12 | Q13,9701_w22_qp_12.pdf Q13,C,,False,False,75
+3,Chemical bonding,2023 Feb/March | Paper 12 | Q8,9701_m23_qp_12.pdf Q8,C,,False,False,76
+3,Chemical bonding,2023 Feb/March | Paper 12 | Q14,9701_m23_qp_12.pdf Q14,D,,False,False,76
+3,Chemical bonding,2023 May/June | Paper 11 | Q2,9701_s23_qp_11.pdf Q2,A,,False,False,76
+3,Chemical bonding,2023 May/June | Paper 11 | Q7,9701_s23_qp_11.pdf Q7,B,,False,False,77
+3,Chemical bonding,2023 May/June | Paper 11 | Q22,9701_s23_qp_11.pdf Q22,B,,False,False,78
+3,Chemical bonding,2023 May/June | Paper 12 | Q6,9701_s23_qp_12.pdf Q6,D,,False,False,78
+3,Chemical bonding,2023 May/June | Paper 12 | Q7,9701_s23_qp_12.pdf Q7,B,,False,False,79
+3,Chemical bonding,2023 May/June | Paper 13 | Q4,9701_s23_qp_13.pdf Q4,A,,False,False,79
+3,Chemical bonding,2023 May/June | Paper 13 | Q5,9701_s23_qp_13.pdf Q5,D,,False,False,80
+3,Chemical bonding,2023 May/June | Paper 13 | Q20,9701_s23_qp_13.pdf Q20,D,,False,False,80
+3,Chemical bonding,2023 Oct/Nov | Paper 11/13 | Q5,9701_w23_qp_11.pdf Q5;9701_w23_qp_13.pdf Q5,A,,False,False,80
+3,Chemical bonding,2023 Oct/Nov | Paper 11/13 | Q6,9701_w23_qp_11.pdf Q6;9701_w23_qp_13.pdf Q6,A,,False,False,81
+3,Chemical bonding,2023 Oct/Nov | Paper 11/13 | Q8,9701_w23_qp_11.pdf Q8;9701_w23_qp_13.pdf Q8,A,,False,False,81
+3,Chemical bonding,2023 Oct/Nov | Paper 12 | Q5,9701_w23_qp_12.pdf Q5,C,,False,False,81
+3,Chemical bonding,2023 Oct/Nov | Paper 12 | Q6,9701_w23_qp_12.pdf Q6,C,,False,False,82
+3,Chemical bonding,2023 Oct/Nov | Paper 12 | Q7,9701_w23_qp_12.pdf Q7,D,,False,False,82
+3,Chemical bonding,2024 Feb/March | Paper 12 | Q6,9701_m24_qp_12.pdf Q6,B,,False,False,82
+3,Chemical bonding,2024 Feb/March | Paper 12 | Q8,9701_m24_qp_12.pdf Q8,C,,False,False,83
+3,Chemical bonding,2024 May/June | Paper 11 | Q5,9701_s24_qp_11.pdf Q5,A,,False,False,83
+3,Chemical bonding,2024 May/June | Paper 11 | Q6,9701_s24_qp_11.pdf Q6,B,,False,False,83
+3,Chemical bonding,2024 May/June | Paper 11 | Q8,9701_s24_qp_11.pdf Q8,B,,False,False,84
+3,Chemical bonding,2024 May/June | Paper 11 | Q24,9701_s24_qp_11.pdf Q24,C,,False,False,84
+3,Chemical bonding,2024 May/June | Paper 12 | Q5,9701_s24_qp_12.pdf Q5,C,,False,False,84
+3,Chemical bonding,2024 May/June | Paper 12 | Q6,9701_s24_qp_12.pdf Q6,A,,False,False,84
+3,Chemical bonding,2024 May/June | Paper 12 | Q8,9701_s24_qp_12.pdf Q8,B,,False,False,85
+3,Chemical bonding,2024 May/June | Paper 13 | Q5,9701_s24_qp_13.pdf Q5,B,,False,False,85
+3,Chemical bonding,2024 May/June | Paper 13 | Q6,9701_s24_qp_13.pdf Q6,D,,False,False,86
+3,Chemical bonding,2024 Oct/Nov | Paper 11/13 | Q5,9701_w24_qp_11.pdf Q5;9701_w24_qp_13.pdf Q5,A,,False,False,86
+3,Chemical bonding,2024 Oct/Nov | Paper 12 | Q5,9701_w24_qp_12.pdf Q5,D,,False,False,87
+3,Chemical bonding,2024 Oct/Nov | Paper 12 | Q6,9701_w24_qp_12.pdf Q6,B,,False,False,87
+3,Chemical bonding,2024 Oct/Nov | Paper 12 | Q8,9701_w24_qp_12.pdf Q8,C,,False,False,87
+3,Chemical bonding,2025 Feb/March | Paper 12 | Q5,9701_m25_qp_12.pdf Q5,A,,False,False,88
+3,Chemical bonding,2025 Feb/March | Paper 12 | Q16,9701_m25_qp_12.pdf Q16,A,,False,False,88
+3,Chemical bonding,2025 May/June | Paper 11 | Q15,9701_s25_qp_11.pdf Q15,A,,False,False,89
+3,Chemical bonding,2025 May/June | Paper 12 | Q7,9701_s25_qp_12.pdf Q7,A,,False,False,89
+3,Chemical bonding,2025 May/June | Paper 13 | Q11,9701_s25_qp_13.pdf Q11,B,,False,False,89
+3,Chemical bonding,2025 May/June | Paper 14 | Q3,9701_s25_qp_14.pdf Q3,C,,False,False,90
+3,Chemical bonding,2025 May/June | Paper 14 | Q11,9701_s25_qp_14.pdf Q11,B,,False,False,90
+3,Chemical bonding,2025 May/June | Paper 14 | Q12,9701_s25_qp_14.pdf Q12,B,,False,False,90
+3,Chemical bonding,2025 May/June | Paper 14 | Q17,9701_s25_qp_14.pdf Q17,C,,False,False,90
+3,Chemical bonding,2025 May/June | Paper 14 | Q25,9701_s25_qp_14.pdf Q25,D,,False,False,91
+3,Chemical bonding,2025 Oct/Nov | Paper 11/13 | Q5,9701_w25_qp_11.pdf Q5;9701_w25_qp_13.pdf Q5,A,,False,False,91
+3,Chemical bonding,2025 Oct/Nov | Paper 11/13 | Q6,9701_w25_qp_11.pdf Q6;9701_w25_qp_13.pdf Q6,B,,False,False,91
+3,Chemical bonding,2025 Oct/Nov | Paper 12 | Q5,9701_w25_qp_12.pdf Q5,B,,False,False,92
+3,Chemical bonding,2025 Oct/Nov | Paper 12 | Q6,9701_w25_qp_12.pdf Q6,C,,False,False,92
+3,Chemical bonding,2025 Oct/Nov | Paper 14 | Q5,9701_w25_qp_14.pdf Q5,D,,False,False,92
+3,Chemical bonding,2025 Oct/Nov | Paper 14 | Q7,9701_w25_qp_14.pdf Q7,D,,False,False,93
+3,Chemical bonding,2026 Feb/March | Paper 12 | Q5,9701_m26_qp_12.pdf Q5,C,,False,False,93
+3,Chemical bonding,2026 Feb/March | Paper 12 | Q6,9701_m26_qp_12.pdf Q6,D,,False,False,94
+3,Chemical bonding,2026 Feb/March | Paper 12 | Q17,9701_m26_qp_12.pdf Q17,B,,False,False,94
+3,Chemical bonding,2026 May/June | Paper 11 | Q5,9701_s26_qp_11.pdf Q5,B,,False,False,95
+3,Chemical bonding,2026 May/June | Paper 11 | Q24,9701_s26_qp_11.pdf Q24,C,,False,False,95
+3,Chemical bonding,2026 May/June | Paper 12 | Q5,9701_s26_qp_12.pdf Q5,B,,False,False,95
+3,Chemical bonding,2026 May/June | Paper 12 | Q6,9701_s26_qp_12.pdf Q6,B,,False,False,95
+3,Chemical bonding,2026 May/June | Paper 13 | Q2,9701_s26_qp_13.pdf Q2,B,,False,False,96
+3,Chemical bonding,2026 May/June | Paper 13 | Q6,9701_s26_qp_13.pdf Q6,B,,False,False,96
+3,Chemical bonding,2026 May/June | Paper 14 | Q6,9701_s26_qp_14.pdf Q6,A,,False,False,96
+3,Chemical bonding,2026 May/June | Paper 14 | Q8,9701_s26_qp_14.pdf Q8,B,,False,False,97
+3,Chemical bonding,2021 May/June | Paper 12 | Q3,9701_s21_qp_12.pdf Q3,B,13,False,False,98
+3,Chemical bonding,2022 May/June | Paper 11 | Q8,9701_s22_qp_11.pdf Q8,A,13,False,False,98
+4,States of matter,2020 Feb/March | Paper 12 | Q9,9701_m20_qp_12.pdf Q9,B,,False,False,101
+4,States of matter,2020 May/June | Paper 11 | Q9,9701_s20_qp_11.pdf Q9,D,,False,False,101
+4,States of matter,2020 May/June | Paper 11 | Q33,9701_s20_qp_11.pdf Q33,D,,True,True,101
+4,States of matter,2020 May/June | Paper 12 | Q1,9701_s20_qp_12.pdf Q1,B,,False,False,101
+4,States of matter,2020 May/June | Paper 12 | Q9,9701_s20_qp_12.pdf Q9,A,,False,False,102
+4,States of matter,2020 May/June | Paper 13 | Q3,9701_s20_qp_13.pdf Q3,A,,False,False,102
+4,States of matter,2020 May/June | Paper 13 | Q32,9701_s20_qp_13.pdf Q32,C,,False,True,102
+4,States of matter,2020 Oct/Nov | Paper 12 | Q6,9701_w20_qp_12.pdf Q6,A,,False,False,103
+4,States of matter,2020 Oct/Nov | Paper 12 | Q7,9701_w20_qp_12.pdf Q7,C,,False,False,103
+4,States of matter,2021 Feb/March | Paper 12 | Q6,9701_m21_qp_12.pdf Q6,D,,False,False,103
+4,States of matter,2021 Feb/March | Paper 12 | Q33,9701_m21_qp_12.pdf Q33,C,,False,True,103
+4,States of matter,2021 May/June | Paper 11 | Q8,9701_s21_qp_11.pdf Q8,A,,False,False,104
+4,States of matter,2021 May/June | Paper 12 | Q5,9701_s21_qp_12.pdf Q5,A,,False,False,104
+4,States of matter,2021 May/June | Paper 12 | Q6,9701_s21_qp_12.pdf Q6,D,,False,False,104
+4,States of matter,2021 Oct/Nov | Paper 11/13 | Q6,9701_w21_qp_11.pdf Q6;9701_w21_qp_13.pdf Q6,D,,False,False,104
+4,States of matter,2021 Oct/Nov | Paper 12 | Q8,9701_w21_qp_12.pdf Q8,A,,False,False,104
+4,States of matter,2022 May/June | Paper 11 | Q7,9701_s22_qp_11.pdf Q7,A,,False,False,105
+4,States of matter,2022 May/June | Paper 12 | Q7,9701_s22_qp_12.pdf Q7,D,,False,False,105
+4,States of matter,2022 May/June | Paper 12 | Q8,9701_s22_qp_12.pdf Q8,B,,False,False,105
+4,States of matter,2022 May/June | Paper 13 | Q7,9701_s22_qp_13.pdf Q7,C,,False,False,105
+4,States of matter,2022 May/June | Paper 13 | Q8,9701_s22_qp_13.pdf Q8,C,,False,False,106
+4,States of matter,2022 Oct/Nov | Paper 11/13 | Q7,9701_w22_qp_11.pdf Q7;9701_w22_qp_13.pdf Q7,A,,False,False,106
+4,States of matter,2022 Oct/Nov | Paper 12 | Q14,9701_w22_qp_12.pdf Q14,C,,False,False,106
+4,States of matter,2022 Oct/Nov | Paper 12 | Q15,9701_w22_qp_12.pdf Q15,D,,False,False,107
+4,States of matter,2023 Feb/March | Paper 12 | Q9,9701_m23_qp_12.pdf Q9,B,,False,False,107
+4,States of matter,2023 May/June | Paper 11 | Q6,9701_s23_qp_11.pdf Q6,C,,False,False,108
+4,States of matter,2023 May/June | Paper 11 | Q13,9701_s23_qp_11.pdf Q13,A,,False,False,108
+4,States of matter,2023 May/June | Paper 12 | Q8,9701_s23_qp_12.pdf Q8,B,,False,False,108
+4,States of matter,2023 May/June | Paper 13 | Q7,9701_s23_qp_13.pdf Q7,D,,False,False,108
+4,States of matter,2023 May/June | Paper 13 | Q8,9701_s23_qp_13.pdf Q8,B,,False,False,109
+4,States of matter,2023 May/June | Paper 13 | Q9,9701_s23_qp_13.pdf Q9,A,,False,False,109
+4,States of matter,2023 Oct/Nov | Paper 11/13 | Q7,9701_w23_qp_11.pdf Q7;9701_w23_qp_13.pdf Q7,A,,False,False,109
+4,States of matter,2023 Oct/Nov | Paper 12 | Q9,9701_w23_qp_12.pdf Q9,A,,False,False,109
+4,States of matter,2023 Oct/Nov | Paper 12 | Q10,9701_w23_qp_12.pdf Q10,C,,False,False,110
+4,States of matter,2024 Feb/March | Paper 12 | Q7,9701_m24_qp_12.pdf Q7,D,,False,False,110
+4,States of matter,2024 May/June | Paper 11 | Q7,9701_s24_qp_11.pdf Q7,B,,False,False,110
+4,States of matter,2024 May/June | Paper 12 | Q7,9701_s24_qp_12.pdf Q7,B,,False,False,111
+4,States of matter,2024 May/June | Paper 13 | Q7,9701_s24_qp_13.pdf Q7,C,,False,False,111
+4,States of matter,2024 May/June | Paper 13 | Q8,9701_s24_qp_13.pdf Q8,C,,False,False,112
+4,States of matter,2024 Oct/Nov | Paper 11/13 | Q7,9701_w24_qp_11.pdf Q7;9701_w24_qp_13.pdf Q7,B,,False,False,112
+4,States of matter,2024 Oct/Nov | Paper 11/13 | Q8,9701_w24_qp_11.pdf Q8;9701_w24_qp_13.pdf Q8,D,,False,False,113
+4,States of matter,2024 Oct/Nov | Paper 12 | Q7,9701_w24_qp_12.pdf Q7,C,,False,False,113
+4,States of matter,2025 Feb/March | Paper 12 | Q8,9701_m25_qp_12.pdf Q8,C,,False,False,113
+4,States of matter,2025 May/June | Paper 11 | Q7,9701_s25_qp_11.pdf Q7,A,,False,False,113
+4,States of matter,2025 May/June | Paper 11 | Q8,9701_s25_qp_11.pdf Q8,B,,False,False,114
+4,States of matter,2025 May/June | Paper 11 | Q13,9701_s25_qp_11.pdf Q13,A,,False,False,114
+4,States of matter,2025 May/June | Paper 12 | Q1,9701_s25_qp_12.pdf Q1,A,,False,False,115
+4,States of matter,2025 May/June | Paper 12 | Q12,9701_s25_qp_12.pdf Q12,B,,False,False,115
+4,States of matter,2025 May/June | Paper 13 | Q9,9701_s25_qp_13.pdf Q9,A,,False,False,115
+4,States of matter,2025 May/June | Paper 13 | Q14,9701_s25_qp_13.pdf Q14,D,,False,False,115
+4,States of matter,2025 May/June | Paper 14 | Q4,9701_s25_qp_14.pdf Q4,A,,False,False,116
+4,States of matter,2025 May/June | Paper 14 | Q10,9701_s25_qp_14.pdf Q10,B,,False,False,116
+4,States of matter,2025 Oct/Nov | Paper 11/13 | Q11,9701_w25_qp_11.pdf Q11;9701_w25_qp_13.pdf Q11,C,,False,False,116
+4,States of matter,2025 Oct/Nov | Paper 12 | Q8,9701_w25_qp_12.pdf Q8,D,,False,False,117
+4,States of matter,2025 Oct/Nov | Paper 14 | Q8,9701_w25_qp_14.pdf Q8,A,,False,False,117
+4,States of matter,2026 Feb/March | Paper 12 | Q7,9701_m26_qp_12.pdf Q7,C,,False,False,117
+4,States of matter,2026 May/June | Paper 11 | Q6,9701_s26_qp_11.pdf Q6,B,,False,False,118
+4,States of matter,2026 May/June | Paper 12 | Q7,9701_s26_qp_12.pdf Q7,B,,False,False,118
+4,States of matter,2026 May/June | Paper 12 | Q8,9701_s26_qp_12.pdf Q8,B,,False,False,119
+4,States of matter,2026 May/June | Paper 13 | Q7,9701_s26_qp_13.pdf Q7,D,,False,False,119
+4,States of matter,2026 May/June | Paper 14 | Q7,9701_s26_qp_14.pdf Q7,A,,False,False,119
+5,Chemical energetics,2020 Feb/March | Paper 12 | Q4,9701_m20_qp_12.pdf Q4,C,,False,False,122
+5,Chemical energetics,2020 Feb/March | Paper 12 | Q33,9701_m20_qp_12.pdf Q33,D,,False,True,122
+5,Chemical energetics,2020 May/June | Paper 11 | Q5,9701_s20_qp_11.pdf Q5,C,,False,False,122
+5,Chemical energetics,2020 May/June | Paper 11 | Q34,9701_s20_qp_11.pdf Q34,A,,False,True,123
+5,Chemical energetics,2020 May/June | Paper 12 | Q4,9701_s20_qp_12.pdf Q4,A,,True,False,123
+5,Chemical energetics,2020 May/June | Paper 12 | Q32,9701_s20_qp_12.pdf Q32,C,,False,True,123
+5,Chemical energetics,2020 May/June | Paper 13 | Q4,9701_s20_qp_13.pdf Q4,D,,False,False,124
+5,Chemical energetics,2020 May/June | Paper 13 | Q33,9701_s20_qp_13.pdf Q33,B,,True,True,124
+5,Chemical energetics,2020 Oct/Nov | Paper 11/13 | Q6,9701_w20_qp_11.pdf Q6;9701_w20_qp_13.pdf Q6,C,,False,False,124
+5,Chemical energetics,2020 Oct/Nov | Paper 11/13 | Q7,9701_w20_qp_11.pdf Q7;9701_w20_qp_13.pdf Q7,B,,False,False,125
+5,Chemical energetics,2020 Oct/Nov | Paper 11/13 | Q31,9701_w20_qp_11.pdf Q31;9701_w20_qp_13.pdf Q31,A,,False,True,125
+5,Chemical energetics,2020 Oct/Nov | Paper 11/13 | Q32,9701_w20_qp_11.pdf Q32;9701_w20_qp_13.pdf Q32,D,,True,True,125
+5,Chemical energetics,2020 Oct/Nov | Paper 12 | Q8,9701_w20_qp_12.pdf Q8,C,,True,False,126
+5,Chemical energetics,2020 Oct/Nov | Paper 12 | Q33,9701_w20_qp_12.pdf Q33,D,,False,True,126
+5,Chemical energetics,2021 Feb/March | Paper 12 | Q7,9701_m21_qp_12.pdf Q7,A,,False,False,127
+5,Chemical energetics,2021 Feb/March | Paper 12 | Q32,9701_m21_qp_12.pdf Q32,B,,False,True,127
+5,Chemical energetics,2021 May/June | Paper 11 | Q4,9701_s21_qp_11.pdf Q4,D,,False,False,128
+5,Chemical energetics,2021 May/June | Paper 11 | Q32,9701_s21_qp_11.pdf Q32,A,,True,True,128
+5,Chemical energetics,2021 May/June | Paper 12 | Q8,9701_s21_qp_12.pdf Q8,A,,False,False,128
+5,Chemical energetics,2021 May/June | Paper 13 | Q7,9701_s21_qp_13.pdf Q7,A,,True,False,129
+5,Chemical energetics,2021 May/June | Paper 13 | Q8,9701_s21_qp_13.pdf Q8,D,,False,False,129
+5,Chemical energetics,2021 Oct/Nov | Paper 11/13 | Q7,9701_w21_qp_11.pdf Q7;9701_w21_qp_13.pdf Q7,B,,False,False,129
+5,Chemical energetics,2021 Oct/Nov | Paper 11/13 | Q8,9701_w21_qp_11.pdf Q8;9701_w21_qp_13.pdf Q8,C,,True,False,130
+5,Chemical energetics,2021 Oct/Nov | Paper 12 | Q9,9701_w21_qp_12.pdf Q9,B,,False,False,130
+5,Chemical energetics,2021 Oct/Nov | Paper 12 | Q34,9701_w21_qp_12.pdf Q34,C,,False,True,131
+5,Chemical energetics,2022 Feb/March | Paper 12 | Q8,9701_m22_qp_12.pdf Q8,D,,False,False,131
+5,Chemical energetics,2022 Feb/March | Paper 12 | Q9,9701_m22_qp_12.pdf Q9,A,,False,False,132
+5,Chemical energetics,2022 May/June | Paper 11 | Q9,9701_s22_qp_11.pdf Q9,D,,False,False,132
+5,Chemical energetics,2022 May/June | Paper 11 | Q10,9701_s22_qp_11.pdf Q10,C,,False,False,133
+5,Chemical energetics,2022 May/June | Paper 12 | Q9,9701_s22_qp_12.pdf Q9,A,,False,False,133
+5,Chemical energetics,2022 May/June | Paper 12 | Q10,9701_s22_qp_12.pdf Q10,D,,False,False,134
+5,Chemical energetics,2022 May/June | Paper 13 | Q9,9701_s22_qp_13.pdf Q9,B,,False,False,134
+5,Chemical energetics,2022 May/June | Paper 13 | Q10,9701_s22_qp_13.pdf Q10,A,,False,False,134
+5,Chemical energetics,2022 May/June | Paper 13 | Q25,9701_s22_qp_13.pdf Q25,C,,False,False,135
+5,Chemical energetics,2022 Oct/Nov | Paper 11/13 | Q9,9701_w22_qp_11.pdf Q9;9701_w22_qp_13.pdf Q9,C,,False,False,135
+5,Chemical energetics,2022 Oct/Nov | Paper 11/13 | Q10,9701_w22_qp_11.pdf Q10;9701_w22_qp_13.pdf Q10,B,,False,False,136
+5,Chemical energetics,2022 Oct/Nov | Paper 12 | Q9,9701_w22_qp_12.pdf Q9,A,,False,False,136
+5,Chemical energetics,2022 Oct/Nov | Paper 12 | Q10,9701_w22_qp_12.pdf Q10,B,,False,False,137
+5,Chemical energetics,2022 Oct/Nov | Paper 12 | Q16,9701_w22_qp_12.pdf Q16,A,,False,False,137
+5,Chemical energetics,2023 Feb/March | Paper 12 | Q10,9701_m23_qp_12.pdf Q10,D,,False,False,138
+5,Chemical energetics,2023 Feb/March | Paper 12 | Q16,9701_m23_qp_12.pdf Q16,A,,False,False,138
+5,Chemical energetics,2023 May/June | Paper 11 | Q5,9701_s23_qp_11.pdf Q5,B,,False,False,139
+5,Chemical energetics,2023 May/June | Paper 12 | Q9,9701_s23_qp_12.pdf Q9,B,,False,False,139
+5,Chemical energetics,2023 May/June | Paper 12 | Q10,9701_s23_qp_12.pdf Q10,D,,False,False,140
+5,Chemical energetics,2023 May/June | Paper 13 | Q10,9701_s23_qp_13.pdf Q10,B,,False,False,140
+5,Chemical energetics,2023 May/June | Paper 13 | Q12,9701_s23_qp_13.pdf Q12,A,,False,False,140
+5,Chemical energetics,2023 May/June | Paper 13 | Q13,9701_s23_qp_13.pdf Q13,C,,False,False,141
+5,Chemical energetics,2023 May/June | Paper 13 | Q19,9701_s23_qp_13.pdf Q19,B,,False,False,141
+5,Chemical energetics,2023 Oct/Nov | Paper 11/13 | Q9,9701_w23_qp_11.pdf Q9;9701_w23_qp_13.pdf Q9,D,,False,False,142
+5,Chemical energetics,2023 Oct/Nov | Paper 11/13 | Q10,9701_w23_qp_11.pdf Q10;9701_w23_qp_13.pdf Q10,D,,False,False,142
+5,Chemical energetics,2023 Oct/Nov | Paper 11/13 | Q15,9701_w23_qp_11.pdf Q15;9701_w23_qp_13.pdf Q15,D,,False,False,142
+5,Chemical energetics,2023 Oct/Nov | Paper 12 | Q11,9701_w23_qp_12.pdf Q11,B,,False,False,143
+5,Chemical energetics,2024 Feb/March | Paper 12 | Q9,9701_m24_qp_12.pdf Q9,B,,False,False,143
+5,Chemical energetics,2024 Feb/March | Paper 12 | Q10,9701_m24_qp_12.pdf Q10,C,,False,False,144
+5,Chemical energetics,2024 May/June | Paper 11 | Q9,9701_s24_qp_11.pdf Q9,C,,False,False,144
+5,Chemical energetics,2024 May/June | Paper 11 | Q10,9701_s24_qp_11.pdf Q10,B,,False,False,145
+5,Chemical energetics,2024 May/June | Paper 12 | Q9,9701_s24_qp_12.pdf Q9,C,,False,False,145
+5,Chemical energetics,2024 May/June | Paper 12 | Q10,9701_s24_qp_12.pdf Q10,C,,False,False,146
+5,Chemical energetics,2024 May/June | Paper 13 | Q9,9701_s24_qp_13.pdf Q9,C,,False,False,146
+5,Chemical energetics,2024 May/June | Paper 13 | Q10,9701_s24_qp_13.pdf Q10,C,,False,False,147
+5,Chemical energetics,2024 Oct/Nov | Paper 11/13 | Q9,9701_w24_qp_11.pdf Q9;9701_w24_qp_13.pdf Q9,B,,False,False,147
+5,Chemical energetics,2024 Oct/Nov | Paper 11/13 | Q10,9701_w24_qp_11.pdf Q10;9701_w24_qp_13.pdf Q10,A,,False,False,148
+5,Chemical energetics,2024 Oct/Nov | Paper 12 | Q9,9701_w24_qp_12.pdf Q9,B,,False,False,148
+5,Chemical energetics,2024 Oct/Nov | Paper 12 | Q10,9701_w24_qp_12.pdf Q10,D,,False,False,148
+5,Chemical energetics,2025 Feb/March | Paper 12 | Q12,9701_m25_qp_12.pdf Q12,A,,False,False,148
+5,Chemical energetics,2025 Feb/March | Paper 12 | Q13,9701_m25_qp_12.pdf Q13,B,,False,False,149
+5,Chemical energetics,2025 Feb/March | Paper 12 | Q15,9701_m25_qp_12.pdf Q15,C,,False,False,149
+5,Chemical energetics,2025 May/June | Paper 11 | Q5,9701_s25_qp_11.pdf Q5,A,,False,False,150
+5,Chemical energetics,2025 May/June | Paper 11 | Q11,9701_s25_qp_11.pdf Q11,B,,False,False,150
+5,Chemical energetics,2025 May/June | Paper 12 | Q6,9701_s25_qp_12.pdf Q6,A,,False,False,150
+5,Chemical energetics,2025 May/June | Paper 12 | Q10,9701_s25_qp_12.pdf Q10,D,,False,False,151
+5,Chemical energetics,2025 May/June | Paper 12 | Q13,9701_s25_qp_12.pdf Q13,D,,False,False,152
+5,Chemical energetics,2025 May/June | Paper 13 | Q6,9701_s25_qp_13.pdf Q6,C,,False,False,153
+5,Chemical energetics,2025 May/June | Paper 13 | Q12,9701_s25_qp_13.pdf Q12,B,,False,False,153
+5,Chemical energetics,2025 May/June | Paper 14 | Q5,9701_s25_qp_14.pdf Q5,D,,False,False,153
+5,Chemical energetics,2025 May/June | Paper 14 | Q13,9701_s25_qp_14.pdf Q13,D,,False,False,154
+5,Chemical energetics,2025 Oct/Nov | Paper 11/13 | Q7,9701_w25_qp_11.pdf Q7;9701_w25_qp_13.pdf Q7,D,,False,False,154
+5,Chemical energetics,2025 Oct/Nov | Paper 11/13 | Q8,9701_w25_qp_11.pdf Q8;9701_w25_qp_13.pdf Q8,B,,False,False,154
+5,Chemical energetics,2025 Oct/Nov | Paper 12 | Q9,9701_w25_qp_12.pdf Q9,C,,False,False,154
+5,Chemical energetics,2025 Oct/Nov | Paper 12 | Q10,9701_w25_qp_12.pdf Q10,D,,False,False,155
+5,Chemical energetics,2025 Oct/Nov | Paper 14 | Q9,9701_w25_qp_14.pdf Q9,B,,False,False,155
+5,Chemical energetics,2025 Oct/Nov | Paper 14 | Q10,9701_w25_qp_14.pdf Q10,C,,False,False,156
+5,Chemical energetics,2025 Oct/Nov | Paper 14 | Q13,9701_w25_qp_14.pdf Q13,D,,False,False,156
+5,Chemical energetics,2026 Feb/March | Paper 12 | Q8,9701_m26_qp_12.pdf Q8,B,,False,False,157
+5,Chemical energetics,2026 Feb/March | Paper 12 | Q9,9701_m26_qp_12.pdf Q9,A,,False,False,157
+5,Chemical energetics,2026 May/June | Paper 11 | Q8,9701_s26_qp_11.pdf Q8,B,,False,False,158
+5,Chemical energetics,2026 May/June | Paper 11 | Q9,9701_s26_qp_11.pdf Q9,A,,False,False,158
+5,Chemical energetics,2026 May/June | Paper 12 | Q9,9701_s26_qp_12.pdf Q9,D,,False,False,158
+5,Chemical energetics,2026 May/June | Paper 12 | Q10,9701_s26_qp_12.pdf Q10,C,,False,False,159
+5,Chemical energetics,2026 May/June | Paper 13 | Q8,9701_s26_qp_13.pdf Q8,B,,False,False,159
+5,Chemical energetics,2026 May/June | Paper 13 | Q9,9701_s26_qp_13.pdf Q9,D,,False,False,160
+5,Chemical energetics,2026 May/June | Paper 14 | Q9,9701_s26_qp_14.pdf Q9,C,,False,False,160
+5,Chemical energetics,2026 May/June | Paper 14 | Q10,9701_s26_qp_14.pdf Q10,C,,False,False,160
+6,Electrochemistry,2020 Feb/March | Paper 12 | Q5,9701_m20_qp_12.pdf Q5,D,,False,False,163
+6,Electrochemistry,2020 Feb/March | Paper 12 | Q10,9701_m20_qp_12.pdf Q10,D,,False,False,163
+6,Electrochemistry,2020 May/June | Paper 11 | Q2,9701_s20_qp_11.pdf Q2,C,,False,False,163
+6,Electrochemistry,2020 May/June | Paper 11 | Q8,9701_s20_qp_11.pdf Q8,B,,False,False,163
+6,Electrochemistry,2020 May/June | Paper 12 | Q5,9701_s20_qp_12.pdf Q5,D,,False,False,164
+6,Electrochemistry,2020 May/June | Paper 12 | Q10,9701_s20_qp_12.pdf Q10,B,,False,False,164
+6,Electrochemistry,2020 May/June | Paper 13 | Q5,9701_s20_qp_13.pdf Q5,D,,False,False,164
+6,Electrochemistry,2020 May/June | Paper 13 | Q10,9701_s20_qp_13.pdf Q10,C,,False,False,164
+6,Electrochemistry,2020 Oct/Nov | Paper 11/13 | Q8,9701_w20_qp_11.pdf Q8;9701_w20_qp_13.pdf Q8,A,,False,False,165
+6,Electrochemistry,2020 Oct/Nov | Paper 11/13 | Q9,9701_w20_qp_11.pdf Q9;9701_w20_qp_13.pdf Q9,B,,False,False,165
+6,Electrochemistry,2020 Oct/Nov | Paper 12 | Q1,9701_w20_qp_12.pdf Q1,A,,False,False,165
+6,Electrochemistry,2020 Oct/Nov | Paper 12 | Q9,9701_w20_qp_12.pdf Q9,C,,False,False,166
+6,Electrochemistry,2021 Feb/March | Paper 12 | Q8,9701_m21_qp_12.pdf Q8,C,,False,False,166
+6,Electrochemistry,2021 May/June | Paper 11 | Q9,9701_s21_qp_11.pdf Q9,D,,False,False,166
+6,Electrochemistry,2021 May/June | Paper 12 | Q9,9701_s21_qp_12.pdf Q9,A,,False,False,167
+6,Electrochemistry,2021 May/June | Paper 13 | Q9,9701_s21_qp_13.pdf Q9,D,,False,False,167
+6,Electrochemistry,2021 May/June | Paper 13 | Q32,9701_s21_qp_13.pdf Q32,B,,False,True,167
+6,Electrochemistry,2021 Oct/Nov | Paper 11/13 | Q9,9701_w21_qp_11.pdf Q9;9701_w21_qp_13.pdf Q9,C,,False,False,167
+6,Electrochemistry,2021 Oct/Nov | Paper 12 | Q10,9701_w21_qp_12.pdf Q10,D,,False,False,168
+6,Electrochemistry,2021 Oct/Nov | Paper 12 | Q33,9701_w21_qp_12.pdf Q33,D,,False,True,168
+6,Electrochemistry,2022 Feb/March | Paper 12 | Q10,9701_m22_qp_12.pdf Q10,A,,False,False,168
+6,Electrochemistry,2022 May/June | Paper 11 | Q11,9701_s22_qp_11.pdf Q11,B,,False,False,169
+6,Electrochemistry,2022 May/June | Paper 11 | Q12,9701_s22_qp_11.pdf Q12,C,,False,False,169
+6,Electrochemistry,2022 May/June | Paper 12 | Q11,9701_s22_qp_12.pdf Q11,D,,False,False,169
+6,Electrochemistry,2022 May/June | Paper 12 | Q12,9701_s22_qp_12.pdf Q12,C,,False,False,169
+6,Electrochemistry,2022 May/June | Paper 13 | Q11,9701_s22_qp_13.pdf Q11,B,,False,False,170
+6,Electrochemistry,2022 May/June | Paper 13 | Q12,9701_s22_qp_13.pdf Q12,D,,False,False,170
+6,Electrochemistry,2022 Oct/Nov | Paper 11/13 | Q11,9701_w22_qp_11.pdf Q11;9701_w22_qp_13.pdf Q11,C,,False,False,170
+6,Electrochemistry,2022 Oct/Nov | Paper 11/13 | Q12,9701_w22_qp_11.pdf Q12;9701_w22_qp_13.pdf Q12,B,,False,False,171
+6,Electrochemistry,2022 Oct/Nov | Paper 12 | Q5,9701_w22_qp_12.pdf Q5,C,,False,False,171
+6,Electrochemistry,2022 Oct/Nov | Paper 12 | Q6,9701_w22_qp_12.pdf Q6,A,,False,False,171
+6,Electrochemistry,2023 Feb/March | Paper 12 | Q1,9701_m23_qp_12.pdf Q1,D,,False,False,171
+6,Electrochemistry,2023 Feb/March | Paper 12 | Q6,9701_m23_qp_12.pdf Q6,A,,False,False,172
+6,Electrochemistry,2023 Feb/March | Paper 12 | Q7,9701_m23_qp_12.pdf Q7,B,,False,False,172
+6,Electrochemistry,2023 May/June | Paper 11 | Q9,9701_s23_qp_11.pdf Q9,A,,False,False,172
+6,Electrochemistry,2023 May/June | Paper 11 | Q14,9701_s23_qp_11.pdf Q14,C,,False,False,173
+6,Electrochemistry,2023 May/June | Paper 12 | Q11,9701_s23_qp_12.pdf Q11,C,,False,False,173
+6,Electrochemistry,2023 May/June | Paper 12 | Q12,9701_s23_qp_12.pdf Q12,B,,False,False,173
+6,Electrochemistry,2023 May/June | Paper 13 | Q2,9701_s23_qp_13.pdf Q2,D,,False,False,174
+6,Electrochemistry,2023 May/June | Paper 13 | Q6,9701_s23_qp_13.pdf Q6,C,,False,False,174
+6,Electrochemistry,2023 May/June | Paper 13 | Q14,9701_s23_qp_13.pdf Q14,D,,False,False,174
+6,Electrochemistry,2023 Oct/Nov | Paper 12 | Q13,9701_w23_qp_12.pdf Q13,C,,False,False,174
+6,Electrochemistry,2024 Feb/March | Paper 12 | Q11,9701_m24_qp_12.pdf Q11,A,,False,False,175
+6,Electrochemistry,2024 Feb/March | Paper 12 | Q12,9701_m24_qp_12.pdf Q12,C,,False,False,175
+6,Electrochemistry,2024 May/June | Paper 11 | Q11,9701_s24_qp_11.pdf Q11,A,,False,False,175
+6,Electrochemistry,2024 May/June | Paper 11 | Q12,9701_s24_qp_11.pdf Q12,B,,False,False,176
+6,Electrochemistry,2024 May/June | Paper 12 | Q11,9701_s24_qp_12.pdf Q11,B,,False,False,176
+6,Electrochemistry,2024 May/June | Paper 12 | Q12,9701_s24_qp_12.pdf Q12,D,,False,False,176
+6,Electrochemistry,2024 May/June | Paper 13 | Q11,9701_s24_qp_13.pdf Q11,A,,False,False,176
+6,Electrochemistry,2024 May/June | Paper 13 | Q13,9701_s24_qp_13.pdf Q13,B,,False,False,177
+6,Electrochemistry,2024 May/June | Paper 13 | Q22,9701_s24_qp_13.pdf Q22,B,,False,False,177
+6,Electrochemistry,2024 Oct/Nov | Paper 11/13 | Q11,9701_w24_qp_11.pdf Q11;9701_w24_qp_13.pdf Q11,A,,False,False,178
+6,Electrochemistry,2024 Oct/Nov | Paper 12 | Q11,9701_w24_qp_12.pdf Q11,C,,False,False,178
+6,Electrochemistry,2024 Oct/Nov | Paper 12 | Q12,9701_w24_qp_12.pdf Q12,C,,False,False,178
+6,Electrochemistry,2024 Oct/Nov | Paper 12 | Q23,9701_w24_qp_12.pdf Q23,A,,False,False,179
+6,Electrochemistry,2025 Feb/March | Paper 12 | Q11,9701_m25_qp_12.pdf Q11,B,,False,False,179
+6,Electrochemistry,2025 Feb/March | Paper 12 | Q14,9701_m25_qp_12.pdf Q14,B,,False,False,179
+6,Electrochemistry,2025 May/June | Paper 11 | Q1,9701_s25_qp_11.pdf Q1,C,,False,False,180
+6,Electrochemistry,2025 May/June | Paper 12 | Q5,9701_s25_qp_12.pdf Q5,C,,False,False,180
+6,Electrochemistry,2025 May/June | Paper 13 | Q4,9701_s25_qp_13.pdf Q4,A,,False,False,180
+6,Electrochemistry,2025 May/June | Paper 14 | Q6,9701_s25_qp_14.pdf Q6,C,,False,False,181
+6,Electrochemistry,2025 May/June | Paper 14 | Q14,9701_s25_qp_14.pdf Q14,A,,False,False,181
+6,Electrochemistry,2025 Oct/Nov | Paper 11/13 | Q9,9701_w25_qp_11.pdf Q9;9701_w25_qp_13.pdf Q9,B,,False,False,181
+6,Electrochemistry,2025 Oct/Nov | Paper 11/13 | Q10,9701_w25_qp_11.pdf Q10;9701_w25_qp_13.pdf Q10,A,,False,False,182
+6,Electrochemistry,2025 Oct/Nov | Paper 11/13 | Q14,9701_w25_qp_11.pdf Q14;9701_w25_qp_13.pdf Q14,A,,False,False,182
+6,Electrochemistry,2025 Oct/Nov | Paper 12 | Q3,9701_w25_qp_12.pdf Q3,B,,False,False,182
+6,Electrochemistry,2025 Oct/Nov | Paper 12 | Q11,9701_w25_qp_12.pdf Q11,D,,False,False,182
+6,Electrochemistry,2025 Oct/Nov | Paper 14 | Q11,9701_w25_qp_14.pdf Q11,B,,False,False,183
+6,Electrochemistry,2026 Feb/March | Paper 12 | Q10,9701_m26_qp_12.pdf Q10,A,,False,False,183
+6,Electrochemistry,2026 Feb/March | Paper 12 | Q11,9701_m26_qp_12.pdf Q11,C,,False,False,183
+6,Electrochemistry,2026 May/June | Paper 11 | Q10,9701_s26_qp_11.pdf Q10,A,,False,False,183
+6,Electrochemistry,2026 May/June | Paper 11 | Q11,9701_s26_qp_11.pdf Q11,B,,False,False,184
+6,Electrochemistry,2026 May/June | Paper 12 | Q11,9701_s26_qp_12.pdf Q11,D,,False,False,184
+6,Electrochemistry,2026 May/June | Paper 12 | Q12,9701_s26_qp_12.pdf Q12,C,,False,False,184
+6,Electrochemistry,2026 May/June | Paper 13 | Q10,9701_s26_qp_13.pdf Q10,D,,False,False,185
+6,Electrochemistry,2026 May/June | Paper 13 | Q11,9701_s26_qp_13.pdf Q11,D,,False,False,185
+6,Electrochemistry,2026 May/June | Paper 14 | Q11,9701_s26_qp_14.pdf Q11,D,,False,False,185
+7,Equilibria,2020 Feb/March | Paper 12 | Q6,9701_m20_qp_12.pdf Q6,A,,False,False,188
+7,Equilibria,2020 Feb/March | Paper 12 | Q11,9701_m20_qp_12.pdf Q11,B,,False,False,188
+7,Equilibria,2020 May/June | Paper 11 | Q1,9701_s20_qp_11.pdf Q1,A,,False,False,188
+7,Equilibria,2020 May/June | Paper 11 | Q7,9701_s20_qp_11.pdf Q7,B,,False,False,188
+7,Equilibria,2020 May/June | Paper 12 | Q3,9701_s20_qp_12.pdf Q3,C,,False,False,189
+7,Equilibria,2020 May/June | Paper 12 | Q11,9701_s20_qp_12.pdf Q11,D,,False,False,189
+7,Equilibria,2020 May/June | Paper 12 | Q15,9701_s20_qp_12.pdf Q15,B,,False,False,189
+7,Equilibria,2020 May/June | Paper 13 | Q6,9701_s20_qp_13.pdf Q6,D,,False,False,190
+7,Equilibria,2020 May/June | Paper 13 | Q11,9701_s20_qp_13.pdf Q11,B,,False,False,190
+7,Equilibria,2020 Oct/Nov | Paper 11/13 | Q10,9701_w20_qp_11.pdf Q10;9701_w20_qp_13.pdf Q10,C,,False,False,190
+7,Equilibria,2020 Oct/Nov | Paper 11/13 | Q33,9701_w20_qp_11.pdf Q33;9701_w20_qp_13.pdf Q33,A,,False,True,191
+7,Equilibria,2020 Oct/Nov | Paper 11/13 | Q34,9701_w20_qp_11.pdf Q34;9701_w20_qp_13.pdf Q34,D,,False,True,191
+7,Equilibria,2020 Oct/Nov | Paper 12 | Q10,9701_w20_qp_12.pdf Q10,B,,False,False,191
+7,Equilibria,2020 Oct/Nov | Paper 12 | Q34,9701_w20_qp_12.pdf Q34,A,,False,True,191
+7,Equilibria,2021 Feb/March | Paper 12 | Q9,9701_m21_qp_12.pdf Q9,B,,False,False,192
+7,Equilibria,2021 Feb/March | Paper 12 | Q31,9701_m21_qp_12.pdf Q31,B,,False,True,192
+7,Equilibria,2021 May/June | Paper 11 | Q10,9701_s21_qp_11.pdf Q10,D,,False,False,193
+7,Equilibria,2021 May/June | Paper 11 | Q31,9701_s21_qp_11.pdf Q31,A,,False,True,193
+7,Equilibria,2021 May/June | Paper 12 | Q10,9701_s21_qp_12.pdf Q10,B,,False,False,194
+7,Equilibria,2021 May/June | Paper 12 | Q33,9701_s21_qp_12.pdf Q33,C,,False,True,194
+7,Equilibria,2021 May/June | Paper 13 | Q10,9701_s21_qp_13.pdf Q10,A,,False,False,195
+7,Equilibria,2021 May/June | Paper 13 | Q11,9701_s21_qp_13.pdf Q11,D,,False,False,195
+7,Equilibria,2021 Oct/Nov | Paper 11/13 | Q10,9701_w21_qp_11.pdf Q10;9701_w21_qp_13.pdf Q10,B,,False,False,196
+7,Equilibria,2021 Oct/Nov | Paper 11/13 | Q32,9701_w21_qp_11.pdf Q32;9701_w21_qp_13.pdf Q32,D,,False,True,197
+7,Equilibria,2021 Oct/Nov | Paper 12 | Q32,9701_w21_qp_12.pdf Q32,C,,False,True,197
+7,Equilibria,2022 Feb/March | Paper 12 | Q12,9701_m22_qp_12.pdf Q12,A,,False,False,198
+7,Equilibria,2022 Feb/March | Paper 12 | Q13,9701_m22_qp_12.pdf Q13,B,,False,False,198
+7,Equilibria,2022 May/June | Paper 11 | Q13,9701_s22_qp_11.pdf Q13,D,,False,False,199
+7,Equilibria,2022 May/June | Paper 11 | Q14,9701_s22_qp_11.pdf Q14,B,,False,False,199
+7,Equilibria,2022 May/June | Paper 12 | Q13,9701_s22_qp_12.pdf Q13,B,,False,False,200
+7,Equilibria,2022 May/June | Paper 12 | Q14,9701_s22_qp_12.pdf Q14,C,,False,False,200
+7,Equilibria,2022 May/June | Paper 13 | Q13,9701_s22_qp_13.pdf Q13,B,,False,False,200
+7,Equilibria,2022 May/June | Paper 13 | Q14,9701_s22_qp_13.pdf Q14,D,,False,False,201
+7,Equilibria,2022 Oct/Nov | Paper 11/13 | Q13,9701_w22_qp_11.pdf Q13;9701_w22_qp_13.pdf Q13,B,,False,False,201
+7,Equilibria,2022 Oct/Nov | Paper 11/13 | Q14,9701_w22_qp_11.pdf Q14;9701_w22_qp_13.pdf Q14,A,,False,False,202
+7,Equilibria,2022 Oct/Nov | Paper 12 | Q8,9701_w22_qp_12.pdf Q8,C,,False,False,203
+7,Equilibria,2022 Oct/Nov | Paper 12 | Q11,9701_w22_qp_12.pdf Q11,B,,False,False,204
+7,Equilibria,2023 Feb/March | Paper 12 | Q4,9701_m23_qp_12.pdf Q4,A,,False,False,204
+7,Equilibria,2023 Feb/March | Paper 12 | Q5,9701_m23_qp_12.pdf Q5,D,,False,False,204
+7,Equilibria,2023 May/June | Paper 11 | Q4,9701_s23_qp_11.pdf Q4,A,,False,False,205
+7,Equilibria,2023 May/June | Paper 11 | Q8,9701_s23_qp_11.pdf Q8,C,,False,False,205
+7,Equilibria,2023 May/June | Paper 12 | Q13,9701_s23_qp_12.pdf Q13,B,,False,False,205
+7,Equilibria,2023 May/June | Paper 12 | Q14,9701_s23_qp_12.pdf Q14,B,,False,False,205
+7,Equilibria,2023 May/June | Paper 13 | Q15,9701_s23_qp_13.pdf Q15,C,,False,False,206
+7,Equilibria,2023 May/June | Paper 13 | Q16,9701_s23_qp_13.pdf Q16,A,,False,False,206
+7,Equilibria,2023 Oct/Nov | Paper 11/13 | Q12,9701_w23_qp_11.pdf Q12;9701_w23_qp_13.pdf Q12,B,,False,False,207
+7,Equilibria,2023 Oct/Nov | Paper 11/13 | Q13,9701_w23_qp_11.pdf Q13;9701_w23_qp_13.pdf Q13,C,,False,False,207
+7,Equilibria,2023 Oct/Nov | Paper 12 | Q14,9701_w23_qp_12.pdf Q14,C,,False,False,208
+7,Equilibria,2023 Oct/Nov | Paper 12 | Q15,9701_w23_qp_12.pdf Q15,D,,False,False,208
+7,Equilibria,2023 Oct/Nov | Paper 12 | Q17,9701_w23_qp_12.pdf Q17,D,,False,False,209
+7,Equilibria,2024 Feb/March | Paper 12 | Q13,9701_m24_qp_12.pdf Q13,A,,False,False,209
+7,Equilibria,2024 Feb/March | Paper 12 | Q14,9701_m24_qp_12.pdf Q14,D,,False,False,210
+7,Equilibria,2024 May/June | Paper 11 | Q13,9701_s24_qp_11.pdf Q13,D,,False,False,210
+7,Equilibria,2024 May/June | Paper 11 | Q14,9701_s24_qp_11.pdf Q14,D,,False,False,211
+7,Equilibria,2024 May/June | Paper 12 | Q13,9701_s24_qp_12.pdf Q13,D,,False,False,212
+7,Equilibria,2024 May/June | Paper 12 | Q14,9701_s24_qp_12.pdf Q14,A,,False,False,212
+7,Equilibria,2024 May/June | Paper 13 | Q12,9701_s24_qp_13.pdf Q12,A,,False,False,213
+7,Equilibria,2024 May/June | Paper 13 | Q14,9701_s24_qp_13.pdf Q14,B,,False,False,213
+7,Equilibria,2024 Oct/Nov | Paper 11/13 | Q12,9701_w24_qp_11.pdf Q12;9701_w24_qp_13.pdf Q12,A,,False,False,213
+7,Equilibria,2024 Oct/Nov | Paper 11/13 | Q13,9701_w24_qp_11.pdf Q13;9701_w24_qp_13.pdf Q13,C,,False,False,214
+7,Equilibria,2024 Oct/Nov | Paper 12 | Q13,9701_w24_qp_12.pdf Q13,A,,False,False,214
+7,Equilibria,2024 Oct/Nov | Paper 12 | Q14,9701_w24_qp_12.pdf Q14,D,,False,False,214
+7,Equilibria,2025 Feb/March | Paper 12 | Q6,9701_m25_qp_12.pdf Q6,C,,False,False,214
+7,Equilibria,2025 Feb/March | Paper 12 | Q10,9701_m25_qp_12.pdf Q10,A,,False,False,215
+7,Equilibria,2025 May/June | Paper 11 | Q9,9701_s25_qp_11.pdf Q9,B,,False,False,215
+7,Equilibria,2025 May/June | Paper 11 | Q10,9701_s25_qp_11.pdf Q10,C,,False,False,216
+7,Equilibria,2025 May/June | Paper 12 | Q4,9701_s25_qp_12.pdf Q4,D,,False,False,216
+7,Equilibria,2025 May/June | Paper 12 | Q8,9701_s25_qp_12.pdf Q8,B,,False,False,217
+7,Equilibria,2025 May/June | Paper 13 | Q5,9701_s25_qp_13.pdf Q5,C,,False,False,217
+7,Equilibria,2025 May/June | Paper 14 | Q7,9701_s25_qp_14.pdf Q7,B,,False,False,218
+7,Equilibria,2025 May/June | Paper 14 | Q15,9701_s25_qp_14.pdf Q15,C,,False,False,218
+7,Equilibria,2025 Oct/Nov | Paper 11/13 | Q12,9701_w25_qp_11.pdf Q12;9701_w25_qp_13.pdf Q12,A,,False,False,218
+7,Equilibria,2025 Oct/Nov | Paper 11/13 | Q13,9701_w25_qp_11.pdf Q13;9701_w25_qp_13.pdf Q13,C,,False,False,219
+7,Equilibria,2025 Oct/Nov | Paper 12 | Q12,9701_w25_qp_12.pdf Q12,B,,False,False,219
+7,Equilibria,2025 Oct/Nov | Paper 12 | Q13,9701_w25_qp_12.pdf Q13,D,,False,False,220
+7,Equilibria,2025 Oct/Nov | Paper 14 | Q12,9701_w25_qp_14.pdf Q12,D,,False,False,220
+7,Equilibria,2026 Feb/March | Paper 12 | Q12,9701_m26_qp_12.pdf Q12,D,,False,False,221
+7,Equilibria,2026 Feb/March | Paper 12 | Q13,9701_m26_qp_12.pdf Q13,A,,False,False,222
+7,Equilibria,2026 May/June | Paper 11 | Q12,9701_s26_qp_11.pdf Q12,B,,False,False,222
+7,Equilibria,2026 May/June | Paper 11 | Q13,9701_s26_qp_11.pdf Q13,A,,False,False,223
+7,Equilibria,2026 May/June | Paper 11 | Q14,9701_s26_qp_11.pdf Q14,D,,False,False,223
+7,Equilibria,2026 May/June | Paper 12 | Q13,9701_s26_qp_12.pdf Q13,A,,False,False,224
+7,Equilibria,2026 May/June | Paper 12 | Q14,9701_s26_qp_12.pdf Q14,C,,False,False,224
+7,Equilibria,2026 May/June | Paper 13 | Q12,9701_s26_qp_13.pdf Q12,C,,False,False,224
+7,Equilibria,2026 May/June | Paper 13 | Q13,9701_s26_qp_13.pdf Q13,A,,False,False,225
+7,Equilibria,2026 May/June | Paper 14 | Q4,9701_s26_qp_14.pdf Q4,C,,False,False,225
+7,Equilibria,2026 May/June | Paper 14 | Q12,9701_s26_qp_14.pdf Q12,D,,False,False,225
+7,Equilibria,2026 May/June | Paper 14 | Q13,9701_s26_qp_14.pdf Q13,A,,False,False,226
+7,Equilibria,2026 May/June | Paper 14 | Q14,9701_s26_qp_14.pdf Q14,C,,False,False,226
+8,Reaction kinetics,2020 Feb/March | Paper 12 | Q34,9701_m20_qp_12.pdf Q34,B,,False,True,229
+8,Reaction kinetics,2020 May/June | Paper 11 | Q6,9701_s20_qp_11.pdf Q6,C,,False,False,229
+8,Reaction kinetics,2020 May/June | Paper 12 | Q33,9701_s20_qp_12.pdf Q33,A,,False,True,229
+8,Reaction kinetics,2020 May/June | Paper 13 | Q34,9701_s20_qp_13.pdf Q34,C,,False,True,230
+8,Reaction kinetics,2020 Oct/Nov | Paper 11/13 | Q11,9701_w20_qp_11.pdf Q11;9701_w20_qp_13.pdf Q11,C,,False,False,230
+8,Reaction kinetics,2020 Oct/Nov | Paper 12 | Q11,9701_w20_qp_12.pdf Q11,C,,False,False,230
+8,Reaction kinetics,2021 Feb/March | Paper 12 | Q10,9701_m21_qp_12.pdf Q10,C,,False,False,231
+8,Reaction kinetics,2021 Feb/March | Paper 12 | Q11,9701_m21_qp_12.pdf Q11,D,,False,False,231
+8,Reaction kinetics,2021 May/June | Paper 11 | Q5,9701_s21_qp_11.pdf Q5,B,,False,False,232
+8,Reaction kinetics,2021 May/June | Paper 11 | Q11,9701_s21_qp_11.pdf Q11,C,,False,False,232
+8,Reaction kinetics,2021 May/June | Paper 12 | Q7,9701_s21_qp_12.pdf Q7,D,,False,False,233
+8,Reaction kinetics,2021 May/June | Paper 12 | Q11,9701_s21_qp_12.pdf Q11,C,,False,False,233
+8,Reaction kinetics,2021 May/June | Paper 12 | Q34,9701_s21_qp_12.pdf Q34,B,,False,True,234
+8,Reaction kinetics,2021 May/June | Paper 13 | Q12,9701_s21_qp_13.pdf Q12,B,,False,False,234
+8,Reaction kinetics,2021 May/June | Paper 13 | Q33,9701_s21_qp_13.pdf Q33,C,,False,True,234
+8,Reaction kinetics,2021 Oct/Nov | Paper 11/13 | Q11,9701_w21_qp_11.pdf Q11;9701_w21_qp_13.pdf Q11,D,,False,False,235
+8,Reaction kinetics,2021 Oct/Nov | Paper 11/13 | Q31,9701_w21_qp_11.pdf Q31;9701_w21_qp_13.pdf Q31,A,,False,True,235
+8,Reaction kinetics,2021 Oct/Nov | Paper 12 | Q31,9701_w21_qp_12.pdf Q31,A,,False,True,236
+8,Reaction kinetics,2022 Feb/March | Paper 12 | Q11,9701_m22_qp_12.pdf Q11,C,,False,False,236
+8,Reaction kinetics,2022 Feb/March | Paper 12 | Q15,9701_m22_qp_12.pdf Q15,A,,False,False,237
+8,Reaction kinetics,2022 Feb/March | Paper 12 | Q16,9701_m22_qp_12.pdf Q16,B,,False,False,238
+8,Reaction kinetics,2022 May/June | Paper 11 | Q15,9701_s22_qp_11.pdf Q15,B,,False,False,238
+8,Reaction kinetics,2022 May/June | Paper 12 | Q15,9701_s22_qp_12.pdf Q15,A,,False,False,239
+8,Reaction kinetics,2022 May/June | Paper 12 | Q16,9701_s22_qp_12.pdf Q16,A,,False,False,239
+8,Reaction kinetics,2022 May/June | Paper 13 | Q15,9701_s22_qp_13.pdf Q15,D,,False,False,240
+8,Reaction kinetics,2022 May/June | Paper 13 | Q16,9701_s22_qp_13.pdf Q16,C,,False,False,241
+8,Reaction kinetics,2022 Oct/Nov | Paper 11/13 | Q15,9701_w22_qp_11.pdf Q15;9701_w22_qp_13.pdf Q15,A,,False,False,241
+8,Reaction kinetics,2022 Oct/Nov | Paper 11/13 | Q16,9701_w22_qp_11.pdf Q16;9701_w22_qp_13.pdf Q16,A,,False,False,242
+8,Reaction kinetics,2022 Oct/Nov | Paper 12 | Q7,9701_w22_qp_12.pdf Q7,B,,False,False,243
+8,Reaction kinetics,2023 Feb/March | Paper 12 | Q2,9701_m23_qp_12.pdf Q2;9701_s26_qp_11.pdf Q15,D,,False,False,243
+8,Reaction kinetics,2023 Feb/March | Paper 12 | Q3,9701_m23_qp_12.pdf Q3,B,,False,False,244
+8,Reaction kinetics,2023 May/June | Paper 11 | Q11,9701_s23_qp_11.pdf Q11,D,,False,False,244
+8,Reaction kinetics,2023 May/June | Paper 11 | Q15,9701_s23_qp_11.pdf Q15,B,,False,False,245
+8,Reaction kinetics,2023 May/June | Paper 12 | Q15,9701_s23_qp_12.pdf Q15,C,,False,False,245
+8,Reaction kinetics,2023 May/June | Paper 12 | Q16,9701_s23_qp_12.pdf Q16,C,,False,False,246
+8,Reaction kinetics,2023 May/June | Paper 13 | Q18,9701_s23_qp_13.pdf Q18,B,,False,False,247
+8,Reaction kinetics,2023 May/June | Paper 13 | Q21,9701_s23_qp_13.pdf Q21,B,,False,False,248
+8,Reaction kinetics,2023 Oct/Nov | Paper 11/13 | Q14,9701_w23_qp_11.pdf Q14;9701_w23_qp_13.pdf Q14,D,,False,False,248
+8,Reaction kinetics,2023 Oct/Nov | Paper 12 | Q16,9701_w23_qp_12.pdf Q16,C,,False,False,249
+8,Reaction kinetics,2024 Feb/March | Paper 12 | Q15,9701_m24_qp_12.pdf Q15,A,,False,False,249
+8,Reaction kinetics,2024 May/June | Paper 11 | Q15,9701_s24_qp_11.pdf Q15,C,,False,False,250
+8,Reaction kinetics,2024 May/June | Paper 12 | Q15,9701_s24_qp_12.pdf Q15,B,,False,False,251
+8,Reaction kinetics,2024 May/June | Paper 13 | Q15,9701_s24_qp_13.pdf Q15,C,,False,False,252
+8,Reaction kinetics,2024 Oct/Nov | Paper 11/13 | Q14,9701_w24_qp_11.pdf Q14;9701_w24_qp_13.pdf Q14,A,,False,False,253
+8,Reaction kinetics,2024 Oct/Nov | Paper 11/13 | Q15,9701_w24_qp_11.pdf Q15;9701_w24_qp_13.pdf Q15,A,,False,False,254
+8,Reaction kinetics,2024 Oct/Nov | Paper 12 | Q15,9701_w24_qp_12.pdf Q15,D,,False,False,254
+8,Reaction kinetics,2024 Oct/Nov | Paper 12 | Q16,9701_w24_qp_12.pdf Q16,D,,False,False,255
+8,Reaction kinetics,2025 Feb/March | Paper 12 | Q1,9701_m25_qp_12.pdf Q1,D,,False,False,256
+8,Reaction kinetics,2025 Feb/March | Paper 12 | Q9,9701_m25_qp_12.pdf Q9,D,,False,False,256
+8,Reaction kinetics,2025 May/June | Paper 11 | Q2,9701_s25_qp_11.pdf Q2,B,,False,False,257
+8,Reaction kinetics,2025 May/June | Paper 11 | Q3,9701_s25_qp_11.pdf Q3,B,,False,False,257
+8,Reaction kinetics,2025 May/June | Paper 12 | Q3,9701_s25_qp_12.pdf Q3,D,,False,False,258
+8,Reaction kinetics,2025 May/June | Paper 12 | Q9,9701_s25_qp_12.pdf Q9,C,,False,False,258
+8,Reaction kinetics,2025 May/June | Paper 13 | Q2,9701_s25_qp_13.pdf Q2,C,,False,False,259
+8,Reaction kinetics,2025 May/June | Paper 13 | Q7,9701_s25_qp_13.pdf Q7,C,,False,False,260
+8,Reaction kinetics,2025 May/June | Paper 14 | Q8,9701_s25_qp_14.pdf Q8,B,,False,False,260
+8,Reaction kinetics,2025 Oct/Nov | Paper 11/13 | Q15,9701_w25_qp_11.pdf Q15;9701_w25_qp_13.pdf Q15,A,,False,False,261
+8,Reaction kinetics,2025 Oct/Nov | Paper 12 | Q14,9701_w25_qp_12.pdf Q14,B,,False,False,261
+8,Reaction kinetics,2025 Oct/Nov | Paper 12 | Q15,9701_w25_qp_12.pdf Q15,C,,False,False,262
+8,Reaction kinetics,2025 Oct/Nov | Paper 14 | Q14,9701_w25_qp_14.pdf Q14,C,,False,False,262
+8,Reaction kinetics,2025 Oct/Nov | Paper 14 | Q15,9701_w25_qp_14.pdf Q15,B,,False,False,263
+8,Reaction kinetics,2026 Feb/March | Paper 12 | Q14,9701_m26_qp_12.pdf Q14,B,,False,False,263
+8,Reaction kinetics,2026 Feb/March | Paper 12 | Q15,9701_m26_qp_12.pdf Q15,D,,False,False,263
+8,Reaction kinetics,2026 May/June | Paper 12 | Q15,9701_s26_qp_12.pdf Q15,D,,False,False,264
+8,Reaction kinetics,2026 May/June | Paper 13 | Q15,9701_s26_qp_13.pdf Q15,A,,False,False,264
+8,Reaction kinetics,2026 May/June | Paper 14 | Q15,9701_s26_qp_14.pdf Q15,B,,False,False,265
+8,Reaction kinetics,2025 May/June | Paper 14 | Q16,9701_s25_qp_14.pdf Q16,A,18,False,False,266
+9,The Periodic Table: chemical periodicity,2020 Feb/March | Paper 12 | Q12,9701_m20_qp_12.pdf Q12,D,,False,False,269
+9,The Periodic Table: chemical periodicity,2020 Feb/March | Paper 12 | Q16,9701_m20_qp_12.pdf Q16,D,,False,False,269
+9,The Periodic Table: chemical periodicity,2020 Feb/March | Paper 12 | Q36,9701_m20_qp_12.pdf Q36,B,,False,True,269
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 11 | Q15,9701_s20_qp_11.pdf Q15,B,,False,False,270
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 11 | Q16,9701_s20_qp_11.pdf Q16,D,,False,False,270
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 11 | Q19,9701_s20_qp_11.pdf Q19,A,,False,False,270
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 12 | Q16,9701_s20_qp_12.pdf Q16,B,,False,False,271
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 13 | Q15,9701_s20_qp_13.pdf Q15,D,,False,False,271
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 13 | Q19,9701_s20_qp_13.pdf Q19,A,,False,False,271
+9,The Periodic Table: chemical periodicity,2020 May/June | Paper 13 | Q36,9701_s20_qp_13.pdf Q36,B,,False,True,271
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 11/13 | Q12,9701_w20_qp_11.pdf Q12;9701_w20_qp_13.pdf Q12,B,,False,False,271
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 11/13 | Q19,9701_w20_qp_11.pdf Q19;9701_w20_qp_13.pdf Q19,C,,False,False,272
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 11/13 | Q35,9701_w20_qp_11.pdf Q35;9701_w20_qp_13.pdf Q35,B,,False,True,272
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 11/13 | Q36,9701_w20_qp_11.pdf Q36;9701_w20_qp_13.pdf Q36,A,,False,True,272
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 12 | Q12,9701_w20_qp_12.pdf Q12,B,,False,False,272
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 12 | Q19,9701_w20_qp_12.pdf Q19,D,,False,False,273
+9,The Periodic Table: chemical periodicity,2020 Oct/Nov | Paper 12 | Q36,9701_w20_qp_12.pdf Q36,D,,False,True,273
+9,The Periodic Table: chemical periodicity,2021 Feb/March | Paper 12 | Q12,9701_m21_qp_12.pdf Q12,B,,False,False,273
+9,The Periodic Table: chemical periodicity,2021 Feb/March | Paper 12 | Q13,9701_m21_qp_12.pdf Q13,C,,False,False,273
+9,The Periodic Table: chemical periodicity,2021 Feb/March | Paper 12 | Q35,9701_m21_qp_12.pdf Q35,D,,False,True,274
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 11 | Q12,9701_s21_qp_11.pdf Q12,B,,False,False,274
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 11 | Q19,9701_s21_qp_11.pdf Q19,D,,False,False,274
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 11 | Q35,9701_s21_qp_11.pdf Q35,D,,False,True,274
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 12 | Q12,9701_s21_qp_12.pdf Q12,B,,False,False,275
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 12 | Q13,9701_s21_qp_12.pdf Q13,C,,False,False,275
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 12 | Q35,9701_s21_qp_12.pdf Q35,D,,False,True,275
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 13 | Q19,9701_s21_qp_13.pdf Q19,C,,False,False,275
+9,The Periodic Table: chemical periodicity,2021 May/June | Paper 13 | Q36,9701_s21_qp_13.pdf Q36,A,,False,True,276
+9,The Periodic Table: chemical periodicity,2021 Oct/Nov | Paper 11/13 | Q12,9701_w21_qp_11.pdf Q12;9701_w21_qp_13.pdf Q12,D,,False,False,276
+9,The Periodic Table: chemical periodicity,2021 Oct/Nov | Paper 11/13 | Q13,9701_w21_qp_11.pdf Q13;9701_w21_qp_13.pdf Q13,C,,False,False,276
+9,The Periodic Table: chemical periodicity,2021 Oct/Nov | Paper 12 | Q12,9701_w21_qp_12.pdf Q12,C,,False,False,276
+9,The Periodic Table: chemical periodicity,2021 Oct/Nov | Paper 12 | Q35,9701_w21_qp_12.pdf Q35,C,,False,True,277
+9,The Periodic Table: chemical periodicity,2022 Feb/March | Paper 12 | Q17,9701_m22_qp_12.pdf Q17;9701_w25_qp_14.pdf Q16,A,,False,False,277
+9,The Periodic Table: chemical periodicity,2022 Feb/March | Paper 12 | Q18,9701_m22_qp_12.pdf Q18,C,,False,False,277
+9,The Periodic Table: chemical periodicity,2022 Feb/March | Paper 12 | Q19,9701_m22_qp_12.pdf Q19,D,,False,False,278
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 11 | Q6,9701_s22_qp_11.pdf Q6,C,,False,False,278
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 11 | Q18,9701_s22_qp_11.pdf Q18,C,,False,False,278
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 11 | Q19,9701_s22_qp_11.pdf Q19,A,,False,False,279
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 11 | Q23,9701_s22_qp_11.pdf Q23,D,,False,False,279
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 12 | Q17,9701_s22_qp_12.pdf Q17,B,,False,False,279
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 12 | Q19,9701_s22_qp_12.pdf Q19,A,,False,False,280
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 13 | Q2,9701_s22_qp_13.pdf Q2,C,,False,False,280
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 13 | Q18,9701_s22_qp_13.pdf Q18,A,,False,False,281
+9,The Periodic Table: chemical periodicity,2022 May/June | Paper 13 | Q19,9701_s22_qp_13.pdf Q19,C,,False,False,281
+9,The Periodic Table: chemical periodicity,2022 Oct/Nov | Paper 11/13 | Q17,9701_w22_qp_11.pdf Q17;9701_w22_qp_13.pdf Q17,C,,False,False,282
+9,The Periodic Table: chemical periodicity,2022 Oct/Nov | Paper 11/13 | Q18,9701_w22_qp_11.pdf Q18;9701_w22_qp_13.pdf Q18,B,,False,False,282
+9,The Periodic Table: chemical periodicity,2022 Oct/Nov | Paper 11/13 | Q25,9701_w22_qp_11.pdf Q25;9701_w22_qp_13.pdf Q25,D,,False,False,283
+9,The Periodic Table: chemical periodicity,2022 Oct/Nov | Paper 12 | Q17,9701_w22_qp_12.pdf Q17,D,,False,False,283
+9,The Periodic Table: chemical periodicity,2022 Oct/Nov | Paper 12 | Q18,9701_w22_qp_12.pdf Q18,D,,False,False,283
+9,The Periodic Table: chemical periodicity,2022 Oct/Nov | Paper 12 | Q25,9701_w22_qp_12.pdf Q25,A,,False,False,284
+9,The Periodic Table: chemical periodicity,2023 Feb/March | Paper 12 | Q19,9701_m23_qp_12.pdf Q19,A,,False,False,284
+9,The Periodic Table: chemical periodicity,2023 Feb/March | Paper 12 | Q20,9701_m23_qp_12.pdf Q20,B,,False,False,284
+9,The Periodic Table: chemical periodicity,2023 Feb/March | Paper 12 | Q22,9701_m23_qp_12.pdf Q22,C,,False,False,285
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 11 | Q18,9701_s23_qp_11.pdf Q18,C,,False,False,285
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 11 | Q19,9701_s23_qp_11.pdf Q19,C,,False,False,285
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 11 | Q21,9701_s23_qp_11.pdf Q21,C,,False,False,286
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 12 | Q17,9701_s23_qp_12.pdf Q17,D,,False,False,286
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 12 | Q18,9701_s23_qp_12.pdf Q18,D,,False,False,287
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 12 | Q19,9701_s23_qp_12.pdf Q19,C,,False,False,287
+9,The Periodic Table: chemical periodicity,2023 May/June | Paper 13 | Q22,9701_s23_qp_13.pdf Q22,A,,False,False,288
+9,The Periodic Table: chemical periodicity,2023 Oct/Nov | Paper 11/13 | Q16,9701_w23_qp_11.pdf Q16;9701_w23_qp_13.pdf Q16,A,,False,False,288
+9,The Periodic Table: chemical periodicity,2023 Oct/Nov | Paper 11/13 | Q17,9701_w23_qp_11.pdf Q17;9701_w23_qp_13.pdf Q17,D,,False,False,289
+9,The Periodic Table: chemical periodicity,2023 Oct/Nov | Paper 11/13 | Q18,9701_w23_qp_11.pdf Q18;9701_w23_qp_13.pdf Q18,A,,False,False,289
+9,The Periodic Table: chemical periodicity,2023 Oct/Nov | Paper 12 | Q18,9701_w23_qp_12.pdf Q18,D,,False,False,290
+9,The Periodic Table: chemical periodicity,2023 Oct/Nov | Paper 12 | Q19,9701_w23_qp_12.pdf Q19,D,,False,False,290
+9,The Periodic Table: chemical periodicity,2023 Oct/Nov | Paper 12 | Q20,9701_w23_qp_12.pdf Q20,B,,False,False,290
+9,The Periodic Table: chemical periodicity,2024 Feb/March | Paper 12 | Q16,9701_m24_qp_12.pdf Q16,A,,False,False,291
+9,The Periodic Table: chemical periodicity,2024 Feb/March | Paper 12 | Q17,9701_m24_qp_12.pdf Q17,C,,False,False,291
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 11 | Q16,9701_s24_qp_11.pdf Q16,D,,False,False,292
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 11 | Q17,9701_s24_qp_11.pdf Q17,C,,False,False,292
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 11 | Q18,9701_s24_qp_11.pdf Q18,D,,False,False,292
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 12 | Q16,9701_s24_qp_12.pdf Q16,D,,False,False,292
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 12 | Q20,9701_s24_qp_12.pdf Q20,A,,False,False,293
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 12 | Q25,9701_s24_qp_12.pdf Q25,C,,False,False,293
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 13 | Q16,9701_s24_qp_13.pdf Q16,D,,False,False,293
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 13 | Q17,9701_s24_qp_13.pdf Q17,C,,False,False,293
+9,The Periodic Table: chemical periodicity,2024 May/June | Paper 13 | Q18,9701_s24_qp_13.pdf Q18,B,,False,False,294
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 11/13 | Q6,9701_w24_qp_11.pdf Q6;9701_w24_qp_13.pdf Q6,D,,False,False,294
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 11/13 | Q16,9701_w24_qp_11.pdf Q16;9701_w24_qp_13.pdf Q16,B,,False,False,294
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 11/13 | Q17,9701_w24_qp_11.pdf Q17;9701_w24_qp_13.pdf Q17,D,,False,False,295
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 11/13 | Q18,9701_w24_qp_11.pdf Q18;9701_w24_qp_13.pdf Q18,C,,False,False,295
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 12 | Q17,9701_w24_qp_12.pdf Q17,A,,False,False,295
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 12 | Q18,9701_w24_qp_12.pdf Q18,C,,False,False,296
+9,The Periodic Table: chemical periodicity,2024 Oct/Nov | Paper 12 | Q19,9701_w24_qp_12.pdf Q19,A,,False,False,296
+9,The Periodic Table: chemical periodicity,2025 Feb/March | Paper 12 | Q7,9701_m25_qp_12.pdf Q7,A,,False,False,297
+9,The Periodic Table: chemical periodicity,2025 Feb/March | Paper 12 | Q17,9701_m25_qp_12.pdf Q17,D,,False,False,297
+9,The Periodic Table: chemical periodicity,2025 Feb/March | Paper 12 | Q20,9701_m25_qp_12.pdf Q20,A,,False,False,298
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 11 | Q20,9701_s25_qp_11.pdf Q20,B,,False,False,299
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 11 | Q22,9701_s25_qp_11.pdf Q22,D,,False,False,300
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 11 | Q24,9701_s25_qp_11.pdf Q24,A,,False,False,301
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 12 | Q16,9701_s25_qp_12.pdf Q16,D,,False,False,301
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 12 | Q18,9701_s25_qp_12.pdf Q18,A,,False,False,302
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 12 | Q22,9701_s25_qp_12.pdf Q22,D,,False,False,302
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 13 | Q20,9701_s25_qp_13.pdf Q20,D,,False,False,302
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 13 | Q22,9701_s25_qp_13.pdf Q22,A,,False,False,303
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 14 | Q21,9701_s25_qp_14.pdf Q21,A,,False,False,303
+9,The Periodic Table: chemical periodicity,2025 May/June | Paper 14 | Q24,9701_s25_qp_14.pdf Q24,A,,False,False,303
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 11/13 | Q16,9701_w25_qp_11.pdf Q16;9701_w25_qp_13.pdf Q16,C,,False,False,304
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 11/13 | Q18,9701_w25_qp_11.pdf Q18;9701_w25_qp_13.pdf Q18,D,,False,False,304
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 12 | Q7,9701_w25_qp_12.pdf Q7,B,,False,False,304
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 12 | Q17,9701_w25_qp_12.pdf Q17,D,,False,False,305
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 12 | Q18,9701_w25_qp_12.pdf Q18,D,,False,False,305
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 12 | Q23,9701_w25_qp_12.pdf Q23,B,,False,False,305
+9,The Periodic Table: chemical periodicity,2025 Oct/Nov | Paper 14 | Q17,9701_w25_qp_14.pdf Q17,B,,False,False,306
+9,The Periodic Table: chemical periodicity,2026 Feb/March | Paper 12 | Q16,9701_m26_qp_12.pdf Q16,A,,False,False,306
+9,The Periodic Table: chemical periodicity,2026 Feb/March | Paper 12 | Q18,9701_m26_qp_12.pdf Q18,C,,False,False,307
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 11 | Q17,9701_s26_qp_11.pdf Q17,C,,False,False,307
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 11 | Q18,9701_s26_qp_11.pdf Q18,D,,False,False,307
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 12 | Q16,9701_s26_qp_12.pdf Q16,D,,False,False,308
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 12 | Q17,9701_s26_qp_12.pdf Q17,D,,False,False,308
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 12 | Q19,9701_s26_qp_12.pdf Q19,A,,False,False,308
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 13 | Q16,9701_s26_qp_13.pdf Q16,B,,False,False,309
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 13 | Q17,9701_s26_qp_13.pdf Q17,D,,False,False,309
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 14 | Q17,9701_s26_qp_14.pdf Q17,A,,False,False,310
+9,The Periodic Table: chemical periodicity,2026 May/June | Paper 14 | Q18,9701_s26_qp_14.pdf Q18,B,,False,False,310
+10,Group 2,2020 Feb/March | Paper 12 | Q13,9701_m20_qp_12.pdf Q13,A,,False,False,313
+10,Group 2,2020 Feb/March | Paper 12 | Q17,9701_m20_qp_12.pdf Q17,C,,False,False,313
+10,Group 2,2020 May/June | Paper 11 | Q14,9701_s20_qp_11.pdf Q14,A,,False,False,314
+10,Group 2,2020 May/June | Paper 11 | Q17,9701_s20_qp_11.pdf Q17,C,,False,False,314
+10,Group 2,2020 May/June | Paper 12 | Q13,9701_s20_qp_12.pdf Q13,D,,False,False,314
+10,Group 2,2020 May/June | Paper 12 | Q17,9701_s20_qp_12.pdf Q17,C,,False,False,314
+10,Group 2,2020 May/June | Paper 13 | Q14,9701_s20_qp_13.pdf Q14,A,,False,False,315
+10,Group 2,2020 May/June | Paper 13 | Q18,9701_s20_qp_13.pdf Q18,B,,False,False,315
+10,Group 2,2020 May/June | Paper 13 | Q35,9701_s20_qp_13.pdf Q35,A,,False,True,315
+10,Group 2,2020 Oct/Nov | Paper 11/13 | Q13,9701_w20_qp_11.pdf Q13;9701_w20_qp_13.pdf Q13,B,,False,False,315
+10,Group 2,2020 Oct/Nov | Paper 11/13 | Q15,9701_w20_qp_11.pdf Q15;9701_w20_qp_13.pdf Q15,C,,False,False,316
+10,Group 2,2020 Oct/Nov | Paper 11/13 | Q18,9701_w20_qp_11.pdf Q18;9701_w20_qp_13.pdf Q18,D,,False,False,316
+10,Group 2,2020 Oct/Nov | Paper 12 | Q13,9701_w20_qp_12.pdf Q13,B,,False,False,316
+10,Group 2,2020 Oct/Nov | Paper 12 | Q16,9701_w20_qp_12.pdf Q16,B,,False,False,317
+10,Group 2,2020 Oct/Nov | Paper 12 | Q35,9701_w20_qp_12.pdf Q35,A,,False,True,317
+10,Group 2,2021 Feb/March | Paper 12 | Q14,9701_m21_qp_12.pdf Q14,D,,False,False,317
+10,Group 2,2021 Feb/March | Paper 12 | Q15,9701_m21_qp_12.pdf Q15,B,,False,False,318
+10,Group 2,2021 May/June | Paper 11 | Q14,9701_s21_qp_11.pdf Q14,A,,False,False,318
+10,Group 2,2021 May/June | Paper 11 | Q15,9701_s21_qp_11.pdf Q15,A,,False,False,318
+10,Group 2,2021 May/June | Paper 11 | Q36,9701_s21_qp_11.pdf Q36,A,,False,True,318
+10,Group 2,2021 May/June | Paper 12 | Q14,9701_s21_qp_12.pdf Q14,C,,False,False,319
+10,Group 2,2021 May/June | Paper 12 | Q15,9701_s21_qp_12.pdf Q15,D,,False,False,319
+10,Group 2,2021 May/June | Paper 12 | Q36,9701_s21_qp_12.pdf Q36,A,,False,True,319
+10,Group 2,2021 May/June | Paper 13 | Q17,9701_s21_qp_13.pdf Q17,C,,False,False,319
+10,Group 2,2021 May/June | Paper 13 | Q18,9701_s21_qp_13.pdf Q18,B,,False,False,320
+10,Group 2,2021 Oct/Nov | Paper 11/13 | Q14,9701_w21_qp_11.pdf Q14;9701_w21_qp_13.pdf Q14,C,,False,False,320
+10,Group 2,2021 Oct/Nov | Paper 11/13 | Q15,9701_w21_qp_11.pdf Q15;9701_w21_qp_13.pdf Q15,A,,False,False,320
+10,Group 2,2021 Oct/Nov | Paper 11/13 | Q36,9701_w21_qp_11.pdf Q36;9701_w21_qp_13.pdf Q36,C,,False,True,320
+10,Group 2,2021 Oct/Nov | Paper 12 | Q13,9701_w21_qp_12.pdf Q13,B,,False,False,321
+10,Group 2,2021 Oct/Nov | Paper 12 | Q14,9701_w21_qp_12.pdf Q14,D,,False,False,321
+10,Group 2,2022 Feb/March | Paper 12 | Q20,9701_m22_qp_12.pdf Q20;9701_w25_qp_11.pdf Q20;9701_w25_qp_13.pdf Q20,B,,False,False,321
+10,Group 2,2022 Feb/March | Paper 12 | Q21,9701_m22_qp_12.pdf Q21,D,,False,False,321
+10,Group 2,2022 May/June | Paper 11 | Q20,9701_s22_qp_11.pdf Q20,C,,False,False,322
+10,Group 2,2022 May/June | Paper 11 | Q21,9701_s22_qp_11.pdf Q21,B,,False,False,322
+10,Group 2,2022 May/June | Paper 12 | Q20,9701_s22_qp_12.pdf Q20,B,,False,False,323
+10,Group 2,2022 May/June | Paper 12 | Q21,9701_s22_qp_12.pdf Q21,D,,False,False,323
+10,Group 2,2022 May/June | Paper 13 | Q20,9701_s22_qp_13.pdf Q20,B,,False,False,323
+10,Group 2,2022 May/June | Paper 13 | Q21,9701_s22_qp_13.pdf Q21,B,,False,False,324
+10,Group 2,2022 Oct/Nov | Paper 11/13 | Q19,9701_w22_qp_11.pdf Q19;9701_w22_qp_13.pdf Q19,A,,False,False,324
+10,Group 2,2022 Oct/Nov | Paper 11/13 | Q20,9701_w22_qp_11.pdf Q20;9701_w22_qp_13.pdf Q20,D,,False,False,324
+10,Group 2,2022 Oct/Nov | Paper 12 | Q19,9701_w22_qp_12.pdf Q19,B,,False,False,324
+10,Group 2,2022 Oct/Nov | Paper 12 | Q20,9701_w22_qp_12.pdf Q20,A,,False,False,325
+10,Group 2,2023 Feb/March | Paper 12 | Q21,9701_m23_qp_12.pdf Q21,B,,False,False,325
+10,Group 2,2023 Feb/March | Paper 12 | Q23,9701_m23_qp_12.pdf Q23,D,,False,False,326
+10,Group 2,2023 Feb/March | Paper 12 | Q24,9701_m23_qp_12.pdf Q24,D,,False,False,326
+10,Group 2,2023 May/June | Paper 11 | Q16,9701_s23_qp_11.pdf Q16,D,,False,False,326
+10,Group 2,2023 May/June | Paper 11 | Q23,9701_s23_qp_11.pdf Q23,B,,False,False,327
+10,Group 2,2023 May/June | Paper 12 | Q20,9701_s23_qp_12.pdf Q20,A,,False,False,327
+10,Group 2,2023 May/June | Paper 12 | Q21,9701_s23_qp_12.pdf Q21,B,,False,False,328
+10,Group 2,2023 May/June | Paper 13 | Q23,9701_s23_qp_13.pdf Q23,C,,False,False,328
+10,Group 2,2023 Oct/Nov | Paper 11/13 | Q19,9701_w23_qp_11.pdf Q19;9701_w23_qp_13.pdf Q19,D,,False,False,329
+10,Group 2,2023 Oct/Nov | Paper 11/13 | Q20,9701_w23_qp_11.pdf Q20;9701_w23_qp_13.pdf Q20,A,,False,False,329
+10,Group 2,2023 Oct/Nov | Paper 11/13 | Q21,9701_w23_qp_11.pdf Q21;9701_w23_qp_13.pdf Q21,B,,False,False,329
+10,Group 2,2023 Oct/Nov | Paper 12 | Q21,9701_w23_qp_12.pdf Q21,B,,False,False,329
+10,Group 2,2023 Oct/Nov | Paper 12 | Q22,9701_w23_qp_12.pdf Q22,A,,False,False,330
+10,Group 2,2023 Oct/Nov | Paper 12 | Q23,9701_w23_qp_12.pdf Q23,C,,False,False,330
+10,Group 2,2024 Feb/March | Paper 12 | Q19,9701_m24_qp_12.pdf Q19,D,,False,False,331
+10,Group 2,2024 Feb/March | Paper 12 | Q20,9701_m24_qp_12.pdf Q20,B,,False,False,331
+10,Group 2,2024 Feb/March | Paper 12 | Q22,9701_m24_qp_12.pdf Q22,C,,False,False,332
+10,Group 2,2024 May/June | Paper 11 | Q19,9701_s24_qp_11.pdf Q19,B,,False,False,333
+10,Group 2,2024 May/June | Paper 11 | Q20,9701_s24_qp_11.pdf Q20,C,,False,False,333
+10,Group 2,2024 May/June | Paper 12 | Q17,9701_s24_qp_12.pdf Q17,B,,False,False,333
+10,Group 2,2024 May/June | Paper 12 | Q18,9701_s24_qp_12.pdf Q18,C,,False,False,334
+10,Group 2,2024 May/June | Paper 13 | Q19,9701_s24_qp_13.pdf Q19,C,,False,False,334
+10,Group 2,2024 May/June | Paper 13 | Q20,9701_s24_qp_13.pdf Q20,D,,False,False,334
+10,Group 2,2024 Oct/Nov | Paper 11/13 | Q19,9701_w24_qp_11.pdf Q19;9701_w24_qp_13.pdf Q19,C,,False,False,335
+10,Group 2,2024 Oct/Nov | Paper 12 | Q20,9701_w24_qp_12.pdf Q20,B,,False,False,335
+10,Group 2,2024 Oct/Nov | Paper 12 | Q21,9701_w24_qp_12.pdf Q21,C,,False,False,335
+10,Group 2,2025 Feb/March | Paper 12 | Q18,9701_m25_qp_12.pdf Q18,C,,False,False,336
+10,Group 2,2025 Feb/March | Paper 12 | Q21,9701_m25_qp_12.pdf Q21,B,,False,False,336
+10,Group 2,2025 May/June | Paper 11 | Q21,9701_s25_qp_11.pdf Q21,A,,False,False,336
+10,Group 2,2025 May/June | Paper 11 | Q23,9701_s25_qp_11.pdf Q23,D,,False,False,337
+10,Group 2,2025 May/June | Paper 12 | Q19,9701_s25_qp_12.pdf Q19,D,,False,False,337
+10,Group 2,2025 May/June | Paper 12 | Q23,9701_s25_qp_12.pdf Q23,B,,False,False,337
+10,Group 2,2025 May/June | Paper 13 | Q18,9701_s25_qp_13.pdf Q18,D,,False,False,338
+10,Group 2,2025 May/June | Paper 13 | Q24,9701_s25_qp_13.pdf Q24,C,,False,False,338
+10,Group 2,2025 May/June | Paper 14 | Q19,9701_s25_qp_14.pdf Q19,A,,False,False,338
+10,Group 2,2025 May/June | Paper 14 | Q22,9701_s25_qp_14.pdf Q22,B,,False,False,339
+10,Group 2,2025 Oct/Nov | Paper 11/13 | Q19,9701_w25_qp_11.pdf Q19;9701_w25_qp_13.pdf Q19,D,,False,False,339
+10,Group 2,2025 Oct/Nov | Paper 12 | Q19,9701_w25_qp_12.pdf Q19,C,,False,False,339
+10,Group 2,2025 Oct/Nov | Paper 12 | Q20,9701_w25_qp_12.pdf Q20,B,,False,False,339
+10,Group 2,2025 Oct/Nov | Paper 14 | Q19,9701_w25_qp_14.pdf Q19,A,,False,False,340
+10,Group 2,2025 Oct/Nov | Paper 14 | Q20,9701_w25_qp_14.pdf Q20,B,,False,False,340
+10,Group 2,2026 Feb/March | Paper 12 | Q19,9701_m26_qp_12.pdf Q19,A,,False,False,340
+10,Group 2,2026 Feb/March | Paper 12 | Q20,9701_m26_qp_12.pdf Q20,D,,False,False,341
+10,Group 2,2026 May/June | Paper 11 | Q20,9701_s26_qp_11.pdf Q20,B,,False,False,341
+10,Group 2,2026 May/June | Paper 12 | Q20,9701_s26_qp_12.pdf Q20,A,,False,False,341
+10,Group 2,2026 May/June | Paper 12 | Q21,9701_s26_qp_12.pdf Q21,C,,False,False,342
+10,Group 2,2026 May/June | Paper 13 | Q18,9701_s26_qp_13.pdf Q18,D,,False,False,342
+10,Group 2,2026 May/June | Paper 13 | Q19,9701_s26_qp_13.pdf Q19,D,,False,False,342
+10,Group 2,2026 May/June | Paper 13 | Q20,9701_s26_qp_13.pdf Q20,B,,False,False,342
+10,Group 2,2026 May/June | Paper 14 | Q19,9701_s26_qp_14.pdf Q19,D,,False,False,343
+10,Group 2,2026 May/June | Paper 14 | Q20,9701_s26_qp_14.pdf Q20,B,,False,False,343
+10,Group 2,2026 May/June | Paper 14 | Q21,9701_s26_qp_14.pdf Q21,D,,False,False,343
+11,Group 17,2020 Feb/March | Paper 12 | Q14,9701_m20_qp_12.pdf Q14,C,,False,False,346
+11,Group 17,2020 Feb/March | Paper 12 | Q18,9701_m20_qp_12.pdf Q18,A,,False,False,346
+11,Group 17,2020 Feb/March | Paper 12 | Q35,9701_m20_qp_12.pdf Q35,D,,False,True,346
+11,Group 17,2020 May/June | Paper 11 | Q12,9701_s20_qp_11.pdf Q12,D,,False,False,346
+11,Group 17,2020 May/June | Paper 11 | Q18,9701_s20_qp_11.pdf Q18,D,,False,False,347
+11,Group 17,2020 May/June | Paper 11 | Q36,9701_s20_qp_11.pdf Q36,B,,False,True,347
+11,Group 17,2020 May/June | Paper 12 | Q14,9701_s20_qp_12.pdf Q14,B,,False,False,347
+11,Group 17,2020 May/June | Paper 12 | Q18,9701_s20_qp_12.pdf Q18,D,,False,False,348
+11,Group 17,2020 May/June | Paper 12 | Q36,9701_s20_qp_12.pdf Q36,A,,False,True,348
+11,Group 17,2020 May/June | Paper 13 | Q13,9701_s20_qp_13.pdf Q13,D,,False,False,348
+11,Group 17,2020 May/June | Paper 13 | Q17,9701_s20_qp_13.pdf Q17,A,,False,False,348
+11,Group 17,2020 Oct/Nov | Paper 11/13 | Q14,9701_w20_qp_11.pdf Q14;9701_w20_qp_13.pdf Q14,A,,False,False,349
+11,Group 17,2020 Oct/Nov | Paper 11/13 | Q16,9701_w20_qp_11.pdf Q16;9701_w20_qp_13.pdf Q16,C,,False,False,349
+11,Group 17,2020 Oct/Nov | Paper 12 | Q14,9701_w20_qp_12.pdf Q14,B,,False,False,349
+11,Group 17,2020 Oct/Nov | Paper 12 | Q17,9701_w20_qp_12.pdf Q17,C,,False,False,349
+11,Group 17,2021 Feb/March | Paper 12 | Q16,9701_m21_qp_12.pdf Q16,A,,False,False,350
+11,Group 17,2021 Feb/March | Paper 12 | Q17,9701_m21_qp_12.pdf Q17,A,,False,False,350
+11,Group 17,2021 May/June | Paper 11 | Q16,9701_s21_qp_11.pdf Q16,C,,False,False,350
+11,Group 17,2021 May/June | Paper 11 | Q17,9701_s21_qp_11.pdf Q17,D,,False,False,351
+11,Group 17,2021 May/June | Paper 12 | Q16,9701_s21_qp_12.pdf Q16,D,,False,False,351
+11,Group 17,2021 May/June | Paper 12 | Q17,9701_s21_qp_12.pdf Q17,D,,False,False,351
+11,Group 17,2021 May/June | Paper 13 | Q15,9701_s21_qp_13.pdf Q15,C,,False,False,351
+11,Group 17,2021 May/June | Paper 13 | Q16,9701_s21_qp_13.pdf Q16,D,,False,False,352
+11,Group 17,2021 May/June | Paper 13 | Q35,9701_s21_qp_13.pdf Q35,D,,False,True,352
+11,Group 17,2021 Oct/Nov | Paper 11/13 | Q16,9701_w21_qp_11.pdf Q16;9701_w21_qp_13.pdf Q16,D,,False,False,352
+11,Group 17,2021 Oct/Nov | Paper 11/13 | Q17,9701_w21_qp_11.pdf Q17;9701_w21_qp_13.pdf Q17,D,,False,False,353
+11,Group 17,2021 Oct/Nov | Paper 12 | Q15,9701_w21_qp_12.pdf Q15,A,,False,False,353
+11,Group 17,2021 Oct/Nov | Paper 12 | Q16,9701_w21_qp_12.pdf Q16,C,,False,False,354
+11,Group 17,2021 Oct/Nov | Paper 12 | Q17,9701_w21_qp_12.pdf Q17,D,,False,False,354
+11,Group 17,2022 Feb/March | Paper 12 | Q22,9701_m22_qp_12.pdf Q22,D,,False,False,354
+11,Group 17,2022 Feb/March | Paper 12 | Q23,9701_m22_qp_12.pdf Q23,B,,False,False,355
+11,Group 17,2022 May/June | Paper 11 | Q17,9701_s22_qp_11.pdf Q17,A,,False,False,355
+11,Group 17,2022 May/June | Paper 11 | Q25,9701_s22_qp_11.pdf Q25,C,,False,False,355
+11,Group 17,2022 May/June | Paper 12 | Q22,9701_s22_qp_12.pdf Q22,D,,False,False,355
+11,Group 17,2022 May/June | Paper 12 | Q23,9701_s22_qp_12.pdf Q23,D,,False,False,356
+11,Group 17,2022 May/June | Paper 13 | Q22,9701_s22_qp_13.pdf Q22,A,,False,False,356
+11,Group 17,2022 May/June | Paper 13 | Q23,9701_s22_qp_13.pdf Q23,C,,False,False,357
+11,Group 17,2022 Oct/Nov | Paper 11/13 | Q21,9701_w22_qp_11.pdf Q21;9701_w22_qp_13.pdf Q21,C,,False,False,357
+11,Group 17,2022 Oct/Nov | Paper 11/13 | Q22,9701_w22_qp_11.pdf Q22;9701_w22_qp_13.pdf Q22,B,,False,False,357
+11,Group 17,2022 Oct/Nov | Paper 12 | Q21,9701_w22_qp_12.pdf Q21,B,,False,False,358
+11,Group 17,2022 Oct/Nov | Paper 12 | Q22,9701_w22_qp_12.pdf Q22,C,,False,False,358
+11,Group 17,2023 Feb/March | Paper 12 | Q18,9701_m23_qp_12.pdf Q18,B,,False,False,358
+11,Group 17,2023 May/June | Paper 11 | Q17,9701_s23_qp_11.pdf Q17,C,,False,False,359
+11,Group 17,2023 May/June | Paper 13 | Q17,9701_s23_qp_13.pdf Q17,C,,False,False,359
+11,Group 17,2023 May/June | Paper 13 | Q24,9701_s23_qp_13.pdf Q24,C,,False,False,359
+11,Group 17,2023 May/June | Paper 13 | Q25,9701_s23_qp_13.pdf Q25,D,,False,False,360
+11,Group 17,2023 Oct/Nov | Paper 11/13 | Q11,9701_w23_qp_11.pdf Q11;9701_w23_qp_13.pdf Q11,A,,False,False,360
+11,Group 17,2023 Oct/Nov | Paper 11/13 | Q22,9701_w23_qp_11.pdf Q22;9701_w23_qp_13.pdf Q22,A,,False,False,360
+11,Group 17,2023 Oct/Nov | Paper 11/13 | Q23,9701_w23_qp_11.pdf Q23;9701_w23_qp_13.pdf Q23;9701_s26_qp_11.pdf Q21,B,,False,False,361
+11,Group 17,2023 Oct/Nov | Paper 12 | Q12,9701_w23_qp_12.pdf Q12,B,,False,False,361
+11,Group 17,2023 Oct/Nov | Paper 12 | Q24,9701_w23_qp_12.pdf Q24,D,,False,False,361
+11,Group 17,2023 Oct/Nov | Paper 12 | Q25,9701_w23_qp_12.pdf Q25,B,,False,False,362
+11,Group 17,2024 Feb/March | Paper 12 | Q21,9701_m24_qp_12.pdf Q21,C,,False,False,362
+11,Group 17,2024 Feb/March | Paper 12 | Q23,9701_m24_qp_12.pdf Q23,D,,False,False,363
+11,Group 17,2024 May/June | Paper 11 | Q21,9701_s24_qp_11.pdf Q21,B,,False,False,363
+11,Group 17,2024 May/June | Paper 11 | Q22,9701_s24_qp_11.pdf Q22,C,,False,False,363
+11,Group 17,2024 May/June | Paper 12 | Q19,9701_s24_qp_12.pdf Q19,A,,False,False,364
+11,Group 17,2024 May/June | Paper 12 | Q21,9701_s24_qp_12.pdf Q21,D,,False,False,364
+11,Group 17,2024 May/June | Paper 13 | Q21,9701_s24_qp_13.pdf Q21,A,,False,False,364
+11,Group 17,2024 Oct/Nov | Paper 11/13 | Q21,9701_w24_qp_11.pdf Q21;9701_w24_qp_13.pdf Q21,C,,False,False,365
+11,Group 17,2024 Oct/Nov | Paper 11/13 | Q22,9701_w24_qp_11.pdf Q22;9701_w24_qp_13.pdf Q22,C,,False,False,365
+11,Group 17,2024 Oct/Nov | Paper 12 | Q22,9701_w24_qp_12.pdf Q22,A,,False,False,365
+11,Group 17,2025 Feb/March | Paper 12 | Q19,9701_m25_qp_12.pdf Q19,B,,False,False,366
+11,Group 17,2025 Feb/March | Paper 12 | Q23,9701_m25_qp_12.pdf Q23,B,,False,False,366
+11,Group 17,2025 May/June | Paper 11 | Q18,9701_s25_qp_11.pdf Q18,D,,False,False,367
+11,Group 17,2025 May/June | Paper 11 | Q19,9701_s25_qp_11.pdf Q19,D,,False,False,367
+11,Group 17,2025 May/June | Paper 12 | Q17,9701_s25_qp_12.pdf Q17,C,,False,False,367
+11,Group 17,2025 May/June | Paper 12 | Q20,9701_s25_qp_12.pdf Q20,B,,False,False,368
+11,Group 17,2025 May/June | Paper 13 | Q17,9701_s25_qp_13.pdf Q17,A,,False,False,368
+11,Group 17,2025 May/June | Paper 13 | Q19,9701_s25_qp_13.pdf Q19,C,,False,False,368
+11,Group 17,2025 May/June | Paper 14 | Q18,9701_s25_qp_14.pdf Q18,C,,False,False,369
+11,Group 17,2025 May/June | Paper 14 | Q23,9701_s25_qp_14.pdf Q23,A,,False,False,369
+11,Group 17,2025 Oct/Nov | Paper 11/13 | Q21,9701_w25_qp_11.pdf Q21;9701_w25_qp_13.pdf Q21,B,,False,False,369
+11,Group 17,2025 Oct/Nov | Paper 11/13 | Q22,9701_w25_qp_11.pdf Q22;9701_w25_qp_13.pdf Q22,D,,False,False,369
+11,Group 17,2025 Oct/Nov | Paper 12 | Q21,9701_w25_qp_12.pdf Q21,A,,False,False,370
+11,Group 17,2025 Oct/Nov | Paper 12 | Q22,9701_w25_qp_12.pdf Q22,A,,False,False,370
+11,Group 17,2025 Oct/Nov | Paper 14 | Q21,9701_w25_qp_14.pdf Q21,B,,False,False,370
+11,Group 17,2025 Oct/Nov | Paper 14 | Q22,9701_w25_qp_14.pdf Q22,B,,False,False,371
+11,Group 17,2026 Feb/March | Paper 12 | Q21,9701_m26_qp_12.pdf Q21,B,,False,False,371
+11,Group 17,2026 Feb/March | Paper 12 | Q22,9701_m26_qp_12.pdf Q22,B,,False,False,371
+11,Group 17,2026 May/June | Paper 11 | Q22,9701_s26_qp_11.pdf Q22,C,,False,False,372
+11,Group 17,2026 May/June | Paper 11 | Q23,9701_s26_qp_11.pdf Q23,D,,False,False,372
+11,Group 17,2026 May/June | Paper 12 | Q22,9701_s26_qp_12.pdf Q22,D,,False,False,372
+11,Group 17,2026 May/June | Paper 12 | Q23,9701_s26_qp_12.pdf Q23,A,,False,False,372
+11,Group 17,2026 May/June | Paper 13 | Q21,9701_s26_qp_13.pdf Q21,C,,False,False,373
+11,Group 17,2026 May/June | Paper 13 | Q22,9701_s26_qp_13.pdf Q22,C,,False,False,373
+11,Group 17,2026 May/June | Paper 14 | Q22,9701_s26_qp_14.pdf Q22,D,,False,False,373
+11,Group 17,2026 May/June | Paper 14 | Q23,9701_s26_qp_14.pdf Q23,A,,False,False,374
+12,Nitrogen and sulfur,2020 Feb/March | Paper 12 | Q15,9701_m20_qp_12.pdf Q15,B,,False,False,377
+12,Nitrogen and sulfur,2020 Feb/March | Paper 12 | Q19,9701_m20_qp_12.pdf Q19,C,,False,False,377
+12,Nitrogen and sulfur,2020 May/June | Paper 12 | Q35,9701_s20_qp_12.pdf Q35,D,,False,True,377
+12,Nitrogen and sulfur,2020 May/June | Paper 13 | Q12,9701_s20_qp_13.pdf Q12,B,,False,False,378
+12,Nitrogen and sulfur,2020 May/June | Paper 13 | Q16,9701_s20_qp_13.pdf Q16,A,,False,False,378
+12,Nitrogen and sulfur,2020 Oct/Nov | Paper 11/13 | Q17,9701_w20_qp_11.pdf Q17;9701_w20_qp_13.pdf Q17,D,,False,False,378
+12,Nitrogen and sulfur,2020 Oct/Nov | Paper 12 | Q15,9701_w20_qp_12.pdf Q15,D,,False,False,379
+12,Nitrogen and sulfur,2020 Oct/Nov | Paper 12 | Q18,9701_w20_qp_12.pdf Q18,D,,False,False,379
+12,Nitrogen and sulfur,2021 Feb/March | Paper 12 | Q36,9701_m21_qp_12.pdf Q36,C,,False,True,379
+12,Nitrogen and sulfur,2021 May/June | Paper 11 | Q13,9701_s21_qp_11.pdf Q13,B,,False,False,379
+12,Nitrogen and sulfur,2021 May/June | Paper 11 | Q18,9701_s21_qp_11.pdf Q18,C,,False,False,380
+12,Nitrogen and sulfur,2021 May/June | Paper 12 | Q18,9701_s21_qp_12.pdf Q18,B,,False,False,380
+12,Nitrogen and sulfur,2021 May/June | Paper 12 | Q19,9701_s21_qp_12.pdf Q19,C,,False,False,380
+12,Nitrogen and sulfur,2021 May/June | Paper 13 | Q14,9701_s21_qp_13.pdf Q14,C,,False,False,381
+12,Nitrogen and sulfur,2021 May/June | Paper 13 | Q34,9701_s21_qp_13.pdf Q34,A,,False,True,381
+12,Nitrogen and sulfur,2021 Oct/Nov | Paper 11/13 | Q19,9701_w21_qp_11.pdf Q19;9701_w21_qp_13.pdf Q19,B,,False,False,381
+12,Nitrogen and sulfur,2021 Oct/Nov | Paper 12 | Q11,9701_w21_qp_12.pdf Q11,D,,False,False,382
+12,Nitrogen and sulfur,2021 Oct/Nov | Paper 12 | Q18,9701_w21_qp_12.pdf Q18,A,,False,False,382
+12,Nitrogen and sulfur,2021 Oct/Nov | Paper 12 | Q19,9701_w21_qp_12.pdf Q19,D,,False,False,382
+12,Nitrogen and sulfur,2021 Oct/Nov | Paper 12 | Q36,9701_w21_qp_12.pdf Q36,B,,False,True,383
+12,Nitrogen and sulfur,2022 Feb/March | Paper 12 | Q24,9701_m22_qp_12.pdf Q24,C,,False,False,383
+12,Nitrogen and sulfur,2022 May/June | Paper 11 | Q22,9701_s22_qp_11.pdf Q22,D,,False,False,383
+12,Nitrogen and sulfur,2022 May/June | Paper 11 | Q29,9701_s22_qp_11.pdf Q29,B,,False,False,384
+12,Nitrogen and sulfur,2022 May/June | Paper 12 | Q25,9701_s22_qp_12.pdf Q25,C,,False,False,384
+12,Nitrogen and sulfur,2022 May/June | Paper 13 | Q24,9701_s22_qp_13.pdf Q24,A,,False,False,384
+12,Nitrogen and sulfur,2022 Oct/Nov | Paper 11/13 | Q23,9701_w22_qp_11.pdf Q23;9701_w22_qp_13.pdf Q23,C,,False,False,384
+12,Nitrogen and sulfur,2022 Oct/Nov | Paper 11/13 | Q24,9701_w22_qp_11.pdf Q24;9701_w22_qp_13.pdf Q24,D,,False,False,385
+12,Nitrogen and sulfur,2022 Oct/Nov | Paper 12 | Q23,9701_w22_qp_12.pdf Q23,B,,False,False,385
+12,Nitrogen and sulfur,2022 Oct/Nov | Paper 12 | Q24,9701_w22_qp_12.pdf Q24,C,,False,False,385
+12,Nitrogen and sulfur,2023 Feb/March | Paper 12 | Q17,9701_m23_qp_12.pdf Q17;9701_s26_qp_12.pdf Q18,A,,False,False,385
+12,Nitrogen and sulfur,2023 May/June | Paper 11 | Q20,9701_s23_qp_11.pdf Q20,C,,False,False,386
+12,Nitrogen and sulfur,2023 May/June | Paper 12 | Q22,9701_s23_qp_12.pdf Q22,A,,False,False,386
+12,Nitrogen and sulfur,2023 May/June | Paper 12 | Q23,9701_s23_qp_12.pdf Q23,A,,False,False,386
+12,Nitrogen and sulfur,2023 May/June | Paper 13 | Q26,9701_s23_qp_13.pdf Q26,A,,False,False,387
+12,Nitrogen and sulfur,2023 Oct/Nov | Paper 12 | Q26,9701_w23_qp_12.pdf Q26,B,,False,False,387
+12,Nitrogen and sulfur,2024 Feb/March | Paper 12 | Q24,9701_m24_qp_12.pdf Q24,C,,False,False,387
+12,Nitrogen and sulfur,2024 May/June | Paper 11 | Q23,9701_s24_qp_11.pdf Q23,A,,False,False,388
+12,Nitrogen and sulfur,2024 May/June | Paper 12 | Q22,9701_s24_qp_12.pdf Q22,D,,False,False,388
+12,Nitrogen and sulfur,2024 May/June | Paper 12 | Q23,9701_s24_qp_12.pdf Q23,D,,False,False,388
+12,Nitrogen and sulfur,2024 May/June | Paper 13 | Q23,9701_s24_qp_13.pdf Q23,A,,False,False,389
+12,Nitrogen and sulfur,2024 Oct/Nov | Paper 11/13 | Q20,9701_w24_qp_11.pdf Q20;9701_w24_qp_13.pdf Q20,B,,False,False,389
+12,Nitrogen and sulfur,2024 Oct/Nov | Paper 11/13 | Q24,9701_w24_qp_11.pdf Q24;9701_w24_qp_13.pdf Q24,C,,False,False,389
+12,Nitrogen and sulfur,2024 Oct/Nov | Paper 12 | Q4,9701_w24_qp_12.pdf Q4,C,,False,False,389
+12,Nitrogen and sulfur,2024 Oct/Nov | Paper 12 | Q24,9701_w24_qp_12.pdf Q24,C,,False,False,390
+12,Nitrogen and sulfur,2025 Feb/March | Paper 12 | Q22,9701_m25_qp_12.pdf Q22,A,,False,False,390
+12,Nitrogen and sulfur,2025 Feb/March | Paper 12 | Q24,9701_m25_qp_12.pdf Q24,C,,False,False,390
+12,Nitrogen and sulfur,2025 Feb/March | Paper 12 | Q25,9701_m25_qp_12.pdf Q25,A,,False,False,391
+12,Nitrogen and sulfur,2025 May/June | Paper 11 | Q16,9701_s25_qp_11.pdf Q16,C,,False,False,391
+12,Nitrogen and sulfur,2025 May/June | Paper 11 | Q17,9701_s25_qp_11.pdf Q17,C,,False,False,392
+12,Nitrogen and sulfur,2025 May/June | Paper 12 | Q21,9701_s25_qp_12.pdf Q21,A,,False,False,392
+12,Nitrogen and sulfur,2025 May/June | Paper 12 | Q24,9701_s25_qp_12.pdf Q24,C,,False,False,392
+12,Nitrogen and sulfur,2025 May/June | Paper 13 | Q16,9701_s25_qp_13.pdf Q16,B,,False,False,393
+12,Nitrogen and sulfur,2025 May/June | Paper 13 | Q21,9701_s25_qp_13.pdf Q21,D,,False,False,393
+12,Nitrogen and sulfur,2025 May/June | Paper 14 | Q20,9701_s25_qp_14.pdf Q20,D,,False,False,394
+12,Nitrogen and sulfur,2025 Oct/Nov | Paper 11/13 | Q23,9701_w25_qp_11.pdf Q23;9701_w25_qp_13.pdf Q23,B,,False,False,394
+12,Nitrogen and sulfur,2025 Oct/Nov | Paper 11/13 | Q24,9701_w25_qp_11.pdf Q24;9701_w25_qp_13.pdf Q24,C,,False,False,394
+12,Nitrogen and sulfur,2025 Oct/Nov | Paper 12 | Q16,9701_w25_qp_12.pdf Q16,A,,False,False,395
+12,Nitrogen and sulfur,2025 Oct/Nov | Paper 12 | Q24,9701_w25_qp_12.pdf Q24,A,,False,False,395
+12,Nitrogen and sulfur,2025 Oct/Nov | Paper 14 | Q23,9701_w25_qp_14.pdf Q23,C,,False,False,395
+12,Nitrogen and sulfur,2025 Oct/Nov | Paper 14 | Q24,9701_w25_qp_14.pdf Q24,C,,False,False,396
+12,Nitrogen and sulfur,2026 Feb/March | Paper 12 | Q23,9701_m26_qp_12.pdf Q23,A,,False,False,396
+12,Nitrogen and sulfur,2026 May/June | Paper 11 | Q16,9701_s26_qp_11.pdf Q16,D,,False,False,396
+12,Nitrogen and sulfur,2026 May/June | Paper 12 | Q24,9701_s26_qp_12.pdf Q24,A,,False,False,397
+12,Nitrogen and sulfur,2026 May/June | Paper 13 | Q23,9701_s26_qp_13.pdf Q23,D,,False,False,397
+12,Nitrogen and sulfur,2026 May/June | Paper 13 | Q24,9701_s26_qp_13.pdf Q24,C,,False,False,397
+12,Nitrogen and sulfur,2026 May/June | Paper 14 | Q16,9701_s26_qp_14.pdf Q16,A,,False,False,398
+12,Nitrogen and sulfur,2026 May/June | Paper 14 | Q24,9701_s26_qp_14.pdf Q24,D,,False,False,398
+13,An introduction to AS Level organic chemistry,2020 Feb/March | Paper 12 | Q20,9701_m20_qp_12.pdf Q20,B,,False,False,401
+13,An introduction to AS Level organic chemistry,2020 Feb/March | Paper 12 | Q25,9701_m20_qp_12.pdf Q25,D,,False,False,401
+13,An introduction to AS Level organic chemistry,2020 Feb/March | Paper 12 | Q30,9701_m20_qp_12.pdf Q30,D,,False,False,401
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 11 | Q21,9701_s20_qp_11.pdf Q21,C,,False,False,402
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 11 | Q28,9701_s20_qp_11.pdf Q28,D,,False,False,402
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 12 | Q22,9701_s20_qp_12.pdf Q22,D,,False,False,402
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 12 | Q26,9701_s20_qp_12.pdf Q26,B,,False,False,403
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 12 | Q27,9701_s20_qp_12.pdf Q27;9701_s22_qp_11.pdf Q28,C,,False,False,403
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 13 | Q30,9701_s20_qp_13.pdf Q30,D,,False,False,403
+13,An introduction to AS Level organic chemistry,2020 May/June | Paper 13 | Q40,9701_s20_qp_13.pdf Q40,B,,False,True,404
+13,An introduction to AS Level organic chemistry,2020 Oct/Nov | Paper 11/13 | Q20,9701_w20_qp_11.pdf Q20;9701_w20_qp_13.pdf Q20,D,,False,False,404
+13,An introduction to AS Level organic chemistry,2020 Oct/Nov | Paper 11/13 | Q30,9701_w20_qp_11.pdf Q30;9701_w20_qp_13.pdf Q30,A,,False,False,404
+13,An introduction to AS Level organic chemistry,2020 Oct/Nov | Paper 12 | Q4,9701_w20_qp_12.pdf Q4,D,,False,False,405
+13,An introduction to AS Level organic chemistry,2020 Oct/Nov | Paper 12 | Q20,9701_w20_qp_12.pdf Q20,B,,False,False,405
+13,An introduction to AS Level organic chemistry,2020 Oct/Nov | Paper 12 | Q21,9701_w20_qp_12.pdf Q21,C,,False,False,405
+13,An introduction to AS Level organic chemistry,2020 Oct/Nov | Paper 12 | Q39,9701_w20_qp_12.pdf Q39,A,,False,True,406
+13,An introduction to AS Level organic chemistry,2021 Feb/March | Paper 12 | Q20,9701_m21_qp_12.pdf Q20,D,,False,False,406
+13,An introduction to AS Level organic chemistry,2021 Feb/March | Paper 12 | Q21,9701_m21_qp_12.pdf Q21,C,,False,False,406
+13,An introduction to AS Level organic chemistry,2021 May/June | Paper 11 | Q22,9701_s21_qp_11.pdf Q22,B,,False,False,407
+13,An introduction to AS Level organic chemistry,2021 May/June | Paper 11 | Q23,9701_s21_qp_11.pdf Q23,C,,False,False,407
+13,An introduction to AS Level organic chemistry,2021 May/June | Paper 12 | Q20,9701_s21_qp_12.pdf Q20,B,,False,False,407
+13,An introduction to AS Level organic chemistry,2021 May/June | Paper 12 | Q21,9701_s21_qp_12.pdf Q21,D,,False,False,408
+13,An introduction to AS Level organic chemistry,2021 May/June | Paper 13 | Q20,9701_s21_qp_13.pdf Q20,B,,False,False,408
+13,An introduction to AS Level organic chemistry,2021 May/June | Paper 13 | Q37,9701_s21_qp_13.pdf Q37,D,,False,True,409
+13,An introduction to AS Level organic chemistry,2021 Oct/Nov | Paper 12 | Q20,9701_w21_qp_12.pdf Q20,C,,False,False,409
+13,An introduction to AS Level organic chemistry,2021 Oct/Nov | Paper 12 | Q21,9701_w21_qp_12.pdf Q21,A,,False,False,410
+13,An introduction to AS Level organic chemistry,2021 Oct/Nov | Paper 12 | Q22,9701_w21_qp_12.pdf Q22,C,,False,False,410
+13,An introduction to AS Level organic chemistry,2021 Oct/Nov | Paper 12 | Q37,9701_w21_qp_12.pdf Q37,A,,False,True,410
+13,An introduction to AS Level organic chemistry,2022 Feb/March | Paper 12 | Q26,9701_m22_qp_12.pdf Q26;9701_m26_qp_12.pdf Q25,C,,False,False,410
+13,An introduction to AS Level organic chemistry,2022 Feb/March | Paper 12 | Q36,9701_m22_qp_12.pdf Q36;9701_s26_qp_12.pdf Q25,A,,False,False,411
+13,An introduction to AS Level organic chemistry,2022 Feb/March | Paper 12 | Q39,9701_m22_qp_12.pdf Q39,C,,False,False,411
+13,An introduction to AS Level organic chemistry,2022 May/June | Paper 12 | Q26,9701_s22_qp_12.pdf Q26,C,,False,False,411
+13,An introduction to AS Level organic chemistry,2022 May/June | Paper 12 | Q27,9701_s22_qp_12.pdf Q27,A,,False,False,412
+13,An introduction to AS Level organic chemistry,2022 May/June | Paper 13 | Q26,9701_s22_qp_13.pdf Q26,D,,False,False,412
+13,An introduction to AS Level organic chemistry,2022 May/June | Paper 13 | Q27,9701_s22_qp_13.pdf Q27,A,,False,False,413
+13,An introduction to AS Level organic chemistry,2022 May/June | Paper 13 | Q29,9701_s22_qp_13.pdf Q29,C,,False,False,413
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 11/13 | Q5,9701_w22_qp_11.pdf Q5;9701_w22_qp_13.pdf Q5,C,,False,False,413
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 11/13 | Q26,9701_w22_qp_11.pdf Q26;9701_w22_qp_13.pdf Q26,B,,False,False,413
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 11/13 | Q27,9701_w22_qp_11.pdf Q27;9701_w22_qp_13.pdf Q27,B,,False,False,413
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 11/13 | Q28,9701_w22_qp_11.pdf Q28;9701_w22_qp_13.pdf Q28,A,,False,False,414
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 11/13 | Q35,9701_w22_qp_11.pdf Q35;9701_w22_qp_13.pdf Q35,C,,False,False,414
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 12 | Q26,9701_w22_qp_12.pdf Q26,D,,False,False,414
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 12 | Q27,9701_w22_qp_12.pdf Q27,A,,False,False,414
+13,An introduction to AS Level organic chemistry,2022 Oct/Nov | Paper 12 | Q28,9701_w22_qp_12.pdf Q28,D,,False,False,415
+13,An introduction to AS Level organic chemistry,2023 Feb/March | Paper 12 | Q25,9701_m23_qp_12.pdf Q25,D,,False,False,415
+13,An introduction to AS Level organic chemistry,2023 Feb/March | Paper 12 | Q29,9701_m23_qp_12.pdf Q29,D,,False,False,415
+13,An introduction to AS Level organic chemistry,2023 May/June | Paper 11 | Q24,9701_s23_qp_11.pdf Q24,C,,False,False,416
+13,An introduction to AS Level organic chemistry,2023 May/June | Paper 11 | Q32,9701_s23_qp_11.pdf Q32,C,,False,False,416
+13,An introduction to AS Level organic chemistry,2023 May/June | Paper 12 | Q25,9701_s23_qp_12.pdf Q25,A,,False,False,416
+13,An introduction to AS Level organic chemistry,2023 May/June | Paper 12 | Q26,9701_s23_qp_12.pdf Q26,B,,False,False,416
+13,An introduction to AS Level organic chemistry,2023 Oct/Nov | Paper 11/13 | Q25,9701_w23_qp_11.pdf Q25;9701_w23_qp_13.pdf Q25;9701_s26_qp_13.pdf Q25,B,,False,False,417
+13,An introduction to AS Level organic chemistry,2023 Oct/Nov | Paper 11/13 | Q26,9701_w23_qp_11.pdf Q26;9701_w23_qp_13.pdf Q26,B,,False,False,417
+13,An introduction to AS Level organic chemistry,2023 Oct/Nov | Paper 11/13 | Q27,9701_w23_qp_11.pdf Q27;9701_w23_qp_13.pdf Q27,D,,False,False,417
+13,An introduction to AS Level organic chemistry,2023 Oct/Nov | Paper 12 | Q27,9701_w23_qp_12.pdf Q27,C,,False,False,418
+13,An introduction to AS Level organic chemistry,2023 Oct/Nov | Paper 12 | Q29,9701_w23_qp_12.pdf Q29,C,,False,False,418
+13,An introduction to AS Level organic chemistry,2024 Feb/March | Paper 12 | Q5,9701_m24_qp_12.pdf Q5,C,,False,False,418
+13,An introduction to AS Level organic chemistry,2024 Feb/March | Paper 12 | Q25,9701_m24_qp_12.pdf Q25,B,,False,False,419
+13,An introduction to AS Level organic chemistry,2024 Feb/March | Paper 12 | Q26,9701_m24_qp_12.pdf Q26,D,,False,False,419
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 11 | Q26,9701_s24_qp_11.pdf Q26,C,,False,False,420
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 11 | Q27,9701_s24_qp_11.pdf Q27,A,,False,False,420
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 12 | Q24,9701_s24_qp_12.pdf Q24,A,,False,False,420
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 12 | Q32,9701_s24_qp_12.pdf Q32,D,,False,False,421
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 12 | Q33,9701_s24_qp_12.pdf Q33,D,,False,False,421
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 12 | Q36,9701_s24_qp_12.pdf Q36,C,,False,False,421
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 12 | Q37,9701_s24_qp_12.pdf Q37,C,,False,False,422
+13,An introduction to AS Level organic chemistry,2024 May/June | Paper 13 | Q25,9701_s24_qp_13.pdf Q25,B,,False,False,422
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 11/13 | Q27,9701_w24_qp_11.pdf Q27;9701_w24_qp_13.pdf Q27,B,,False,False,422
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 11/13 | Q28,9701_w24_qp_11.pdf Q28;9701_w24_qp_13.pdf Q28,C,,False,False,423
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 11/13 | Q30,9701_w24_qp_11.pdf Q30;9701_w24_qp_13.pdf Q30,B,,False,False,423
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 12 | Q25,9701_w24_qp_12.pdf Q25,B,,False,False,423
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 12 | Q26,9701_w24_qp_12.pdf Q26,D,,False,False,424
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 12 | Q27,9701_w24_qp_12.pdf Q27,A,,False,False,424
+13,An introduction to AS Level organic chemistry,2024 Oct/Nov | Paper 12 | Q28,9701_w24_qp_12.pdf Q28,B,,False,False,424
+13,An introduction to AS Level organic chemistry,2025 Feb/March | Paper 12 | Q36,9701_m25_qp_12.pdf Q36,D,,False,False,424
+13,An introduction to AS Level organic chemistry,2025 Feb/March | Paper 12 | Q39,9701_m25_qp_12.pdf Q39,D,,False,False,425
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 11 | Q31,9701_s25_qp_11.pdf Q31,C,,False,False,425
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 11 | Q38,9701_s25_qp_11.pdf Q38,D,,False,False,425
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 11 | Q39,9701_s25_qp_11.pdf Q39,A,,False,False,425
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 12 | Q15,9701_s25_qp_12.pdf Q15,A,,False,False,426
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 12 | Q38,9701_s25_qp_12.pdf Q38,B,,False,False,426
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 12 | Q39,9701_s25_qp_12.pdf Q39,C,,False,False,426
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 13 | Q3,9701_s25_qp_13.pdf Q3,B,,False,False,427
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 13 | Q8,9701_s25_qp_13.pdf Q8,B,,False,False,428
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 13 | Q38,9701_s25_qp_13.pdf Q38,B,,False,False,428
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 13 | Q39,9701_s25_qp_13.pdf Q39,C,,False,False,429
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 14 | Q31,9701_s25_qp_14.pdf Q31,B,,False,False,429
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 14 | Q32,9701_s25_qp_14.pdf Q32,D,,False,False,429
+13,An introduction to AS Level organic chemistry,2025 May/June | Paper 14 | Q36,9701_s25_qp_14.pdf Q36,D,,False,False,430
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 11/13 | Q25,9701_w25_qp_11.pdf Q25;9701_w25_qp_13.pdf Q25,B,,False,False,430
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 11/13 | Q26,9701_w25_qp_11.pdf Q26;9701_w25_qp_13.pdf Q26,D,,False,False,431
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 12 | Q25,9701_w25_qp_12.pdf Q25,A,,False,False,431
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 12 | Q26,9701_w25_qp_12.pdf Q26,A,,False,False,432
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 14 | Q6,9701_w25_qp_14.pdf Q6,B,,False,False,432
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 14 | Q26,9701_w25_qp_14.pdf Q26,C,,False,False,432
+13,An introduction to AS Level organic chemistry,2025 Oct/Nov | Paper 14 | Q28,9701_w25_qp_14.pdf Q28,A,,False,False,433
+13,An introduction to AS Level organic chemistry,2026 Feb/March | Paper 12 | Q26,9701_m26_qp_12.pdf Q26,B,,False,False,433
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 11 | Q25,9701_s26_qp_11.pdf Q25,A,,False,False,434
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 11 | Q26,9701_s26_qp_11.pdf Q26,C,,False,False,434
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 11 | Q27,9701_s26_qp_11.pdf Q27,B,,False,False,435
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 11 | Q34,9701_s26_qp_11.pdf Q34,D,,False,False,436
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 12 | Q39,9701_s26_qp_12.pdf Q39,C,,False,False,436
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 13 | Q26,9701_s26_qp_13.pdf Q26,A,,False,False,437
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 13 | Q33,9701_s26_qp_13.pdf Q33,A,,False,False,437
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 14 | Q5,9701_s26_qp_14.pdf Q5,A,,False,False,437
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 14 | Q25,9701_s26_qp_14.pdf Q25,D,,False,False,438
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 14 | Q26,9701_s26_qp_14.pdf Q26,B,,False,False,438
+13,An introduction to AS Level organic chemistry,2026 May/June | Paper 14 | Q27,9701_s26_qp_14.pdf Q27,B,,False,False,439
+14,Hydrocarbons,2020 Feb/March | Paper 12 | Q26,9701_m20_qp_12.pdf Q26,C,,False,False,442
+14,Hydrocarbons,2020 Feb/March | Paper 12 | Q40,9701_m20_qp_12.pdf Q40,A,,False,True,442
+14,Hydrocarbons,2020 May/June | Paper 11 | Q22,9701_s20_qp_11.pdf Q22,C,,False,False,443
+14,Hydrocarbons,2020 May/June | Paper 11 | Q27,9701_s20_qp_11.pdf Q27,B,,False,False,443
+14,Hydrocarbons,2020 May/June | Paper 11 | Q35,9701_s20_qp_11.pdf Q35,C,,False,True,444
+14,Hydrocarbons,2020 May/June | Paper 12 | Q19,9701_s20_qp_12.pdf Q19,A,,False,False,444
+14,Hydrocarbons,2020 May/June | Paper 12 | Q25,9701_s20_qp_12.pdf Q25,A,,False,False,444
+14,Hydrocarbons,2020 May/June | Paper 12 | Q28,9701_s20_qp_12.pdf Q28,C,,False,False,444
+14,Hydrocarbons,2020 May/June | Paper 12 | Q30,9701_s20_qp_12.pdf Q30,C,,False,False,445
+14,Hydrocarbons,2020 May/June | Paper 13 | Q20,9701_s20_qp_13.pdf Q20,C,,False,False,445
+14,Hydrocarbons,2020 May/June | Paper 13 | Q28,9701_s20_qp_13.pdf Q28,A,,False,False,445
+14,Hydrocarbons,2020 Oct/Nov | Paper 11/13 | Q21,9701_w20_qp_11.pdf Q21;9701_w20_qp_13.pdf Q21,D,,False,False,446
+14,Hydrocarbons,2020 Oct/Nov | Paper 11/13 | Q38,9701_w20_qp_11.pdf Q38;9701_w20_qp_13.pdf Q38,C,,False,True,446
+14,Hydrocarbons,2020 Oct/Nov | Paper 12 | Q28,9701_w20_qp_12.pdf Q28,D,,False,False,446
+14,Hydrocarbons,2020 Oct/Nov | Paper 12 | Q38,9701_w20_qp_12.pdf Q38,C,,False,True,446
+14,Hydrocarbons,2021 Feb/March | Paper 12 | Q18,9701_m21_qp_12.pdf Q18,C,,False,False,447
+14,Hydrocarbons,2021 Feb/March | Paper 12 | Q22,9701_m21_qp_12.pdf Q22,D,,False,False,447
+14,Hydrocarbons,2021 May/June | Paper 11 | Q21,9701_s21_qp_11.pdf Q21,B,,False,False,447
+14,Hydrocarbons,2021 May/June | Paper 11 | Q29,9701_s21_qp_11.pdf Q29,C,,False,False,448
+14,Hydrocarbons,2021 May/June | Paper 12 | Q22,9701_s21_qp_12.pdf Q22,A,,False,False,448
+14,Hydrocarbons,2021 May/June | Paper 12 | Q23,9701_s21_qp_12.pdf Q23,B,,False,False,448
+14,Hydrocarbons,2021 May/June | Paper 13 | Q21,9701_s21_qp_13.pdf Q21,B,,False,False,449
+14,Hydrocarbons,2021 May/June | Paper 13 | Q22,9701_s21_qp_13.pdf Q22,B,,False,False,449
+14,Hydrocarbons,2021 Oct/Nov | Paper 11/13 | Q21,9701_w21_qp_11.pdf Q21;9701_w21_qp_13.pdf Q21,B,,False,False,450
+14,Hydrocarbons,2021 Oct/Nov | Paper 11/13 | Q37,9701_w21_qp_11.pdf Q37;9701_w21_qp_13.pdf Q37,B,,False,True,450
+14,Hydrocarbons,2021 Oct/Nov | Paper 11/13 | Q38,9701_w21_qp_11.pdf Q38;9701_w21_qp_13.pdf Q38,D,,False,True,451
+14,Hydrocarbons,2021 Oct/Nov | Paper 12 | Q23,9701_w21_qp_12.pdf Q23,A,,False,False,451
+14,Hydrocarbons,2022 Feb/March | Paper 12 | Q27,9701_m22_qp_12.pdf Q27,C,,False,False,451
+14,Hydrocarbons,2022 Feb/March | Paper 12 | Q28,9701_m22_qp_12.pdf Q28,A,,False,False,451
+14,Hydrocarbons,2022 May/June | Paper 11 | Q30,9701_s22_qp_11.pdf Q30,A,,False,False,452
+14,Hydrocarbons,2022 May/June | Paper 12 | Q24,9701_s22_qp_12.pdf Q24,B,,False,False,452
+14,Hydrocarbons,2022 May/June | Paper 12 | Q29,9701_s22_qp_12.pdf Q29,B,,False,False,452
+14,Hydrocarbons,2022 May/June | Paper 12 | Q30,9701_s22_qp_12.pdf Q30,B,,False,False,453
+14,Hydrocarbons,2022 May/June | Paper 13 | Q30,9701_s22_qp_13.pdf Q30,C,,False,False,453
+14,Hydrocarbons,2022 Oct/Nov | Paper 12 | Q29,9701_w22_qp_12.pdf Q29,A,,False,False,454
+14,Hydrocarbons,2022 Oct/Nov | Paper 12 | Q30,9701_w22_qp_12.pdf Q30,B,,False,False,454
+14,Hydrocarbons,2023 Feb/March | Paper 12 | Q30,9701_m23_qp_12.pdf Q30,A,,False,False,455
+14,Hydrocarbons,2023 Feb/March | Paper 12 | Q39,9701_m23_qp_12.pdf Q39,B,,False,False,455
+14,Hydrocarbons,2023 Feb/March | Paper 12 | Q40,9701_m23_qp_12.pdf Q40,B,,False,False,456
+14,Hydrocarbons,2023 May/June | Paper 11 | Q27,9701_s23_qp_11.pdf Q27,A,,False,False,456
+14,Hydrocarbons,2023 May/June | Paper 11 | Q28,9701_s23_qp_11.pdf Q28,C,,False,False,456
+14,Hydrocarbons,2023 May/June | Paper 12 | Q24,9701_s23_qp_12.pdf Q24,C,,False,False,457
+14,Hydrocarbons,2023 May/June | Paper 12 | Q28,9701_s23_qp_12.pdf Q28,D,,False,False,457
+14,Hydrocarbons,2023 May/June | Paper 12 | Q30,9701_s23_qp_12.pdf Q30,D,,False,False,457
+14,Hydrocarbons,2023 May/June | Paper 12 | Q31,9701_s23_qp_12.pdf Q31,C,,False,False,458
+14,Hydrocarbons,2023 May/June | Paper 13 | Q31,9701_s23_qp_13.pdf Q31,B,,False,False,458
+14,Hydrocarbons,2023 May/June | Paper 13 | Q32,9701_s23_qp_13.pdf Q32,C,,False,False,458
+14,Hydrocarbons,2023 Oct/Nov | Paper 11/13 | Q28,9701_w23_qp_11.pdf Q28;9701_w23_qp_13.pdf Q28,D,,False,False,458
+14,Hydrocarbons,2023 Oct/Nov | Paper 11/13 | Q29,9701_w23_qp_11.pdf Q29;9701_w23_qp_13.pdf Q29,D,,False,False,459
+14,Hydrocarbons,2023 Oct/Nov | Paper 11/13 | Q30,9701_w23_qp_11.pdf Q30;9701_w23_qp_13.pdf Q30,B,,False,False,459
+14,Hydrocarbons,2023 Oct/Nov | Paper 12 | Q30,9701_w23_qp_12.pdf Q30;9701_s26_qp_11.pdf Q30,A,,False,False,460
+14,Hydrocarbons,2023 Oct/Nov | Paper 12 | Q32,9701_w23_qp_12.pdf Q32,D,,False,False,460
+14,Hydrocarbons,2024 Feb/March | Paper 12 | Q27,9701_m24_qp_12.pdf Q27,B,,False,False,460
+14,Hydrocarbons,2024 May/June | Paper 11 | Q25,9701_s24_qp_11.pdf Q25,B,,False,False,461
+14,Hydrocarbons,2024 May/June | Paper 11 | Q28,9701_s24_qp_11.pdf Q28,B,,False,False,461
+14,Hydrocarbons,2024 May/June | Paper 11 | Q29,9701_s24_qp_11.pdf Q29,A,,False,False,462
+14,Hydrocarbons,2024 May/June | Paper 12 | Q26,9701_s24_qp_12.pdf Q26,D,,False,False,462
+14,Hydrocarbons,2024 May/June | Paper 12 | Q34,9701_s24_qp_12.pdf Q34,C,,False,False,462
+14,Hydrocarbons,2024 May/June | Paper 13 | Q26,9701_s24_qp_13.pdf Q26,A,,False,False,463
+14,Hydrocarbons,2024 May/June | Paper 13 | Q27,9701_s24_qp_13.pdf Q27,C,,False,False,463
+14,Hydrocarbons,2024 May/June | Paper 13 | Q29,9701_s24_qp_13.pdf Q29,C,,False,False,463
+14,Hydrocarbons,2024 Oct/Nov | Paper 11/13 | Q25,9701_w24_qp_11.pdf Q25;9701_w24_qp_13.pdf Q25,B,,False,False,463
+14,Hydrocarbons,2024 Oct/Nov | Paper 11/13 | Q29,9701_w24_qp_11.pdf Q29;9701_w24_qp_13.pdf Q29,D,,False,False,464
+14,Hydrocarbons,2024 Oct/Nov | Paper 11/13 | Q31,9701_w24_qp_11.pdf Q31;9701_w24_qp_13.pdf Q31,B,,False,False,464
+14,Hydrocarbons,2025 Feb/March | Paper 12 | Q28,9701_m25_qp_12.pdf Q28,B,,False,False,464
+14,Hydrocarbons,2025 Feb/March | Paper 12 | Q37,9701_m25_qp_12.pdf Q37,B,,False,False,465
+14,Hydrocarbons,2025 May/June | Paper 11 | Q36,9701_s25_qp_11.pdf Q36,A,,False,False,465
+14,Hydrocarbons,2025 May/June | Paper 11 | Q37,9701_s25_qp_11.pdf Q37,C,,False,False,465
+14,Hydrocarbons,2025 May/June | Paper 12 | Q35,9701_s25_qp_12.pdf Q35,C,,False,False,465
+14,Hydrocarbons,2025 May/June | Paper 12 | Q36,9701_s25_qp_12.pdf Q36,D,,False,False,466
+14,Hydrocarbons,2025 May/June | Paper 12 | Q37,9701_s25_qp_12.pdf Q37,B,,False,False,466
+14,Hydrocarbons,2025 May/June | Paper 13 | Q35,9701_s25_qp_13.pdf Q35,A,,False,False,467
+14,Hydrocarbons,2025 May/June | Paper 13 | Q36,9701_s25_qp_13.pdf Q36,D,,False,False,467
+14,Hydrocarbons,2025 May/June | Paper 14 | Q29,9701_s25_qp_14.pdf Q29,C,,False,False,468
+14,Hydrocarbons,2025 May/June | Paper 14 | Q30,9701_s25_qp_14.pdf Q30,D,,False,False,468
+14,Hydrocarbons,2025 Oct/Nov | Paper 11/13 | Q27,9701_w25_qp_11.pdf Q27;9701_w25_qp_13.pdf Q27,A,,False,False,469
+14,Hydrocarbons,2025 Oct/Nov | Paper 11/13 | Q28,9701_w25_qp_11.pdf Q28;9701_w25_qp_13.pdf Q28,C,,False,False,469
+14,Hydrocarbons,2025 Oct/Nov | Paper 11/13 | Q29,9701_w25_qp_11.pdf Q29;9701_w25_qp_13.pdf Q29,C,,False,False,469
+14,Hydrocarbons,2025 Oct/Nov | Paper 12 | Q27,9701_w25_qp_12.pdf Q27,B,,False,False,470
+14,Hydrocarbons,2025 Oct/Nov | Paper 12 | Q28,9701_w25_qp_12.pdf Q28,A,,False,False,470
+14,Hydrocarbons,2025 Oct/Nov | Paper 12 | Q29,9701_w25_qp_12.pdf Q29,D,,False,False,470
+14,Hydrocarbons,2025 Oct/Nov | Paper 14 | Q25,9701_w25_qp_14.pdf Q25,A,,False,False,471
+14,Hydrocarbons,2025 Oct/Nov | Paper 14 | Q29,9701_w25_qp_14.pdf Q29,A,,False,False,471
+14,Hydrocarbons,2026 Feb/March | Paper 12 | Q24,9701_m26_qp_12.pdf Q24,B,,False,False,472
+14,Hydrocarbons,2026 Feb/March | Paper 12 | Q28,9701_m26_qp_12.pdf Q28,B,,False,False,472
+14,Hydrocarbons,2026 Feb/March | Paper 12 | Q38,9701_m26_qp_12.pdf Q38,D,,False,False,472
+14,Hydrocarbons,2026 May/June | Paper 11 | Q29,9701_s26_qp_11.pdf Q29,C,,False,False,472
+14,Hydrocarbons,2026 May/June | Paper 12 | Q26,9701_s26_qp_12.pdf Q26,B,,False,False,473
+14,Hydrocarbons,2026 May/June | Paper 12 | Q28,9701_s26_qp_12.pdf Q28,C,,False,False,473
+14,Hydrocarbons,2026 May/June | Paper 13 | Q27,9701_s26_qp_13.pdf Q27,A,,False,False,473
+14,Hydrocarbons,2026 May/June | Paper 13 | Q28,9701_s26_qp_13.pdf Q28,B,,False,False,474
+14,Hydrocarbons,2026 May/June | Paper 14 | Q28,9701_s26_qp_14.pdf Q28,D,,False,False,474
+14,Hydrocarbons,2026 May/June | Paper 14 | Q36,9701_s26_qp_14.pdf Q36,A,,False,False,474
+15,Halogen compounds,2020 Feb/March | Paper 12 | Q21,9701_m20_qp_12.pdf Q21,B,,False,False,477
+15,Halogen compounds,2020 Feb/March | Paper 12 | Q39,9701_m20_qp_12.pdf Q39,C,,True,True,477
+15,Halogen compounds,2020 May/June | Paper 11 | Q23,9701_s20_qp_11.pdf Q23,B,,False,False,477
+15,Halogen compounds,2020 May/June | Paper 11 | Q39,9701_s20_qp_11.pdf Q39,D,,True,True,477
+15,Halogen compounds,2020 May/June | Paper 12 | Q40,9701_s20_qp_12.pdf Q40,B,,False,True,478
+15,Halogen compounds,2020 May/June | Paper 13 | Q38,9701_s20_qp_13.pdf Q38,A,,False,True,478
+15,Halogen compounds,2020 Oct/Nov | Paper 11/13 | Q23,9701_w20_qp_11.pdf Q23;9701_w20_qp_13.pdf Q23,D,,False,False,479
+15,Halogen compounds,2020 Oct/Nov | Paper 11/13 | Q25,9701_w20_qp_11.pdf Q25;9701_w20_qp_13.pdf Q25,D,,False,False,479
+15,Halogen compounds,2020 Oct/Nov | Paper 12 | Q25,9701_w20_qp_12.pdf Q25,A,,False,False,479
+15,Halogen compounds,2021 Feb/March | Paper 12 | Q25,9701_m21_qp_12.pdf Q25,A,,False,False,480
+15,Halogen compounds,2021 Feb/March | Paper 12 | Q37,9701_m21_qp_12.pdf Q37,B,,False,True,480
+15,Halogen compounds,2021 May/June | Paper 11 | Q20,9701_s21_qp_11.pdf Q20,A,,False,False,480
+15,Halogen compounds,2021 May/June | Paper 11 | Q37,9701_s21_qp_11.pdf Q37,A,,False,True,480
+15,Halogen compounds,2021 May/June | Paper 12 | Q24,9701_s21_qp_12.pdf Q24,C,,False,False,481
+15,Halogen compounds,2021 May/June | Paper 12 | Q25,9701_s21_qp_12.pdf Q25,A,,False,False,481
+15,Halogen compounds,2021 May/June | Paper 13 | Q23,9701_s21_qp_13.pdf Q23,A,,False,False,482
+15,Halogen compounds,2021 May/June | Paper 13 | Q38,9701_s21_qp_13.pdf Q38,C,,False,True,482
+15,Halogen compounds,2021 Oct/Nov | Paper 11/13 | Q20,9701_w21_qp_11.pdf Q20;9701_w21_qp_13.pdf Q20,A,,False,False,482
+15,Halogen compounds,2021 Oct/Nov | Paper 11/13 | Q22,9701_w21_qp_11.pdf Q22;9701_w21_qp_13.pdf Q22,D,,False,False,483
+15,Halogen compounds,2021 Oct/Nov | Paper 11/13 | Q23,9701_w21_qp_11.pdf Q23;9701_w21_qp_13.pdf Q23,B,,False,False,483
+15,Halogen compounds,2021 Oct/Nov | Paper 11/13 | Q39,9701_w21_qp_11.pdf Q39;9701_w21_qp_13.pdf Q39,C,,True,True,483
+15,Halogen compounds,2021 Oct/Nov | Paper 12 | Q25,9701_w21_qp_12.pdf Q25,D,,False,False,483
+15,Halogen compounds,2022 Feb/March | Paper 12 | Q29,9701_m22_qp_12.pdf Q29,B,,False,False,484
+15,Halogen compounds,2022 Feb/March | Paper 12 | Q30,9701_m22_qp_12.pdf Q30,A,,False,False,484
+15,Halogen compounds,2022 May/June | Paper 11 | Q31,9701_s22_qp_11.pdf Q31,C,,False,False,484
+15,Halogen compounds,2022 May/June | Paper 11 | Q32,9701_s22_qp_11.pdf Q32,C,,False,False,485
+15,Halogen compounds,2022 May/June | Paper 12 | Q28,9701_s22_qp_12.pdf Q28,A,,False,False,485
+15,Halogen compounds,2022 May/June | Paper 12 | Q31,9701_s22_qp_12.pdf Q31,A,,False,False,486
+15,Halogen compounds,2022 May/June | Paper 13 | Q31,9701_s22_qp_13.pdf Q31,D,,False,False,486
+15,Halogen compounds,2022 May/June | Paper 13 | Q32,9701_s22_qp_13.pdf Q32,A,,False,False,487
+15,Halogen compounds,2022 Oct/Nov | Paper 11/13 | Q37,9701_w22_qp_11.pdf Q37;9701_w22_qp_13.pdf Q37,D,,False,False,487
+15,Halogen compounds,2022 Oct/Nov | Paper 12 | Q31,9701_w22_qp_12.pdf Q31,D,,False,False,487
+15,Halogen compounds,2022 Oct/Nov | Paper 12 | Q32,9701_w22_qp_12.pdf Q32,D,,False,False,488
+15,Halogen compounds,2023 Feb/March | Paper 12 | Q26,9701_m23_qp_12.pdf Q26,B,,False,False,488
+15,Halogen compounds,2023 Feb/March | Paper 12 | Q27,9701_m23_qp_12.pdf Q27,A,,False,False,488
+15,Halogen compounds,2023 Feb/March | Paper 12 | Q31,9701_m23_qp_12.pdf Q31,D,,False,False,488
+15,Halogen compounds,2023 May/June | Paper 11 | Q29,9701_s23_qp_11.pdf Q29,A,,False,False,489
+15,Halogen compounds,2023 May/June | Paper 11 | Q31,9701_s23_qp_11.pdf Q31,C,,False,False,489
+15,Halogen compounds,2023 May/June | Paper 12 | Q29,9701_s23_qp_12.pdf Q29,C,,False,False,489
+15,Halogen compounds,2023 May/June | Paper 12 | Q32,9701_s23_qp_12.pdf Q32,D,,False,False,490
+15,Halogen compounds,2023 May/June | Paper 13 | Q27,9701_s23_qp_13.pdf Q27,C,,False,False,490
+15,Halogen compounds,2023 May/June | Paper 13 | Q30,9701_s23_qp_13.pdf Q30,D,,False,False,490
+15,Halogen compounds,2023 Oct/Nov | Paper 11/13 | Q31,9701_w23_qp_11.pdf Q31;9701_w23_qp_13.pdf Q31,D,,False,False,490
+15,Halogen compounds,2023 Oct/Nov | Paper 12 | Q28,9701_w23_qp_12.pdf Q28,B,,False,False,491
+15,Halogen compounds,2024 Feb/March | Paper 12 | Q29,9701_m24_qp_12.pdf Q29,D,,False,False,491
+15,Halogen compounds,2024 Feb/March | Paper 12 | Q30,9701_m24_qp_12.pdf Q30,D,,False,False,491
+15,Halogen compounds,2024 Feb/March | Paper 12 | Q36,9701_m24_qp_12.pdf Q36,A,,False,False,491
+15,Halogen compounds,2024 May/June | Paper 11 | Q30,9701_s24_qp_11.pdf Q30,B,,False,False,492
+15,Halogen compounds,2024 May/June | Paper 12 | Q28,9701_s24_qp_12.pdf Q28,A,,False,False,492
+15,Halogen compounds,2024 May/June | Paper 12 | Q35,9701_s24_qp_12.pdf Q35,A,,False,False,492
+15,Halogen compounds,2024 May/June | Paper 13 | Q28,9701_s24_qp_13.pdf Q28,A,,False,False,492
+15,Halogen compounds,2024 May/June | Paper 13 | Q30,9701_s24_qp_13.pdf Q30,C,,False,False,493
+15,Halogen compounds,2024 Oct/Nov | Paper 11/13 | Q32,9701_w24_qp_11.pdf Q32;9701_w24_qp_13.pdf Q32,D,,False,False,493
+15,Halogen compounds,2024 Oct/Nov | Paper 11/13 | Q33,9701_w24_qp_11.pdf Q33;9701_w24_qp_13.pdf Q33,D,,False,False,493
+15,Halogen compounds,2024 Oct/Nov | Paper 12 | Q31,9701_w24_qp_12.pdf Q31,A,,False,False,494
+15,Halogen compounds,2025 Feb/March | Paper 12 | Q32,9701_m25_qp_12.pdf Q32,C,,False,False,494
+15,Halogen compounds,2025 Feb/March | Paper 12 | Q35,9701_m25_qp_12.pdf Q35,B,,False,False,494
+15,Halogen compounds,2025 May/June | Paper 11 | Q30,9701_s25_qp_11.pdf Q30,C,,False,False,495
+15,Halogen compounds,2025 May/June | Paper 11 | Q33,9701_s25_qp_11.pdf Q33,B,,False,False,495
+15,Halogen compounds,2025 May/June | Paper 11 | Q35,9701_s25_qp_11.pdf Q35,C,,False,False,496
+15,Halogen compounds,2025 May/June | Paper 12 | Q25,9701_s25_qp_12.pdf Q25,C,,False,False,496
+15,Halogen compounds,2025 May/June | Paper 12 | Q28,9701_s25_qp_12.pdf Q28,B,,False,False,496
+15,Halogen compounds,2025 May/June | Paper 12 | Q33,9701_s25_qp_12.pdf Q33,A,,False,False,497
+15,Halogen compounds,2025 May/June | Paper 13 | Q33,9701_s25_qp_13.pdf Q33,D,,False,False,497
+15,Halogen compounds,2025 May/June | Paper 13 | Q34,9701_s25_qp_13.pdf Q34,B,,False,False,497
+15,Halogen compounds,2025 May/June | Paper 14 | Q28,9701_s25_qp_14.pdf Q28,A,,False,False,498
+15,Halogen compounds,2025 May/June | Paper 14 | Q33,9701_s25_qp_14.pdf Q33,D,,False,False,498
+15,Halogen compounds,2025 Oct/Nov | Paper 11/13 | Q30,9701_w25_qp_11.pdf Q30;9701_w25_qp_13.pdf Q30,D,,False,False,499
+15,Halogen compounds,2025 Oct/Nov | Paper 11/13 | Q31,9701_w25_qp_11.pdf Q31;9701_w25_qp_13.pdf Q31,A,,False,False,499
+15,Halogen compounds,2025 Oct/Nov | Paper 12 | Q31,9701_w25_qp_12.pdf Q31,C,,False,False,500
+15,Halogen compounds,2025 Oct/Nov | Paper 14 | Q27,9701_w25_qp_14.pdf Q27,C,,False,False,500
+15,Halogen compounds,2025 Oct/Nov | Paper 14 | Q30,9701_w25_qp_14.pdf Q30,A,,False,False,500
+15,Halogen compounds,2025 Oct/Nov | Paper 14 | Q31,9701_w25_qp_14.pdf Q31,D,,False,False,501
+15,Halogen compounds,2025 Oct/Nov | Paper 14 | Q38,9701_w25_qp_14.pdf Q38,B,,False,False,501
+15,Halogen compounds,2026 Feb/March | Paper 12 | Q29,9701_m26_qp_12.pdf Q29,A,,False,False,501
+15,Halogen compounds,2026 May/June | Paper 11 | Q31,9701_s26_qp_11.pdf Q31,C,,False,False,502
+15,Halogen compounds,2026 May/June | Paper 11 | Q32,9701_s26_qp_11.pdf Q32,A,,False,False,502
+15,Halogen compounds,2026 May/June | Paper 12 | Q29,9701_s26_qp_12.pdf Q29,A,,False,False,502
+15,Halogen compounds,2026 May/June | Paper 12 | Q30,9701_s26_qp_12.pdf Q30,A,,False,False,503
+15,Halogen compounds,2026 May/June | Paper 13 | Q14,9701_s26_qp_13.pdf Q14,A,,False,False,503
+15,Halogen compounds,2026 May/June | Paper 13 | Q29,9701_s26_qp_13.pdf Q29,A,,False,False,504
+15,Halogen compounds,2026 May/June | Paper 13 | Q30,9701_s26_qp_13.pdf Q30,D,,False,False,504
+15,Halogen compounds,2026 May/June | Paper 14 | Q31,9701_s26_qp_14.pdf Q31,D,,False,False,504
+15,Halogen compounds,2026 May/June | Paper 14 | Q32,9701_s26_qp_14.pdf Q32,D,,False,False,505
+16,Hydroxy compounds,2020 Feb/March | Paper 12 | Q29,9701_m20_qp_12.pdf Q29,B,,False,False,508
+16,Hydroxy compounds,2020 May/June | Paper 11 | Q25,9701_s20_qp_11.pdf Q25,C,,False,False,508
+16,Hydroxy compounds,2020 May/June | Paper 11 | Q38,9701_s20_qp_11.pdf Q38,B,,False,True,508
+16,Hydroxy compounds,2020 May/June | Paper 12 | Q24,9701_s20_qp_12.pdf Q24,A,,False,False,509
+16,Hydroxy compounds,2020 May/June | Paper 12 | Q39,9701_s20_qp_12.pdf Q39,D,,False,True,509
+16,Hydroxy compounds,2020 May/June | Paper 13 | Q22,9701_s20_qp_13.pdf Q22,C,,False,False,509
+16,Hydroxy compounds,2020 May/June | Paper 13 | Q26,9701_s20_qp_13.pdf Q26,C,,False,False,509
+16,Hydroxy compounds,2020 Oct/Nov | Paper 11/13 | Q26,9701_w20_qp_11.pdf Q26;9701_w20_qp_13.pdf Q26,B,,False,False,509
+16,Hydroxy compounds,2020 Oct/Nov | Paper 11/13 | Q39,9701_w20_qp_11.pdf Q39;9701_w20_qp_13.pdf Q39,A,,False,True,510
+16,Hydroxy compounds,2020 Oct/Nov | Paper 12 | Q24,9701_w20_qp_12.pdf Q24,B,,False,False,510
+16,Hydroxy compounds,2020 Oct/Nov | Paper 12 | Q26,9701_w20_qp_12.pdf Q26,D,,False,False,510
+16,Hydroxy compounds,2020 Oct/Nov | Paper 12 | Q37,9701_w20_qp_12.pdf Q37,B,,False,True,510
+16,Hydroxy compounds,2021 Feb/March | Paper 12 | Q24,9701_m21_qp_12.pdf Q24,D,,False,False,511
+16,Hydroxy compounds,2021 May/June | Paper 11 | Q25,9701_s21_qp_11.pdf Q25,A,,False,False,511
+16,Hydroxy compounds,2021 May/June | Paper 12 | Q26,9701_s21_qp_12.pdf Q26,A,,False,False,511
+16,Hydroxy compounds,2021 May/June | Paper 12 | Q27,9701_s21_qp_12.pdf Q27,C,,False,False,512
+16,Hydroxy compounds,2021 May/June | Paper 12 | Q37,9701_s21_qp_12.pdf Q37,A,,False,True,512
+16,Hydroxy compounds,2021 May/June | Paper 12 | Q39,9701_s21_qp_12.pdf Q39,C,,False,True,513
+16,Hydroxy compounds,2021 May/June | Paper 13 | Q25,9701_s21_qp_13.pdf Q25,A,,False,False,513
+16,Hydroxy compounds,2021 May/June | Paper 13 | Q29,9701_s21_qp_13.pdf Q29,B,,False,False,514
+16,Hydroxy compounds,2021 Oct/Nov | Paper 11/13 | Q24,9701_w21_qp_11.pdf Q24;9701_w21_qp_13.pdf Q24,C,,False,False,514
+16,Hydroxy compounds,2021 Oct/Nov | Paper 11/13 | Q25,9701_w21_qp_11.pdf Q25;9701_w21_qp_13.pdf Q25,A,,False,False,514
+16,Hydroxy compounds,2021 Oct/Nov | Paper 11/13 | Q40,9701_w21_qp_11.pdf Q40;9701_w21_qp_13.pdf Q40,A,,False,True,515
+16,Hydroxy compounds,2021 Oct/Nov | Paper 12 | Q26,9701_w21_qp_12.pdf Q26,D,,False,False,515
+16,Hydroxy compounds,2021 Oct/Nov | Paper 12 | Q27,9701_w21_qp_12.pdf Q27,A,,False,False,515
+16,Hydroxy compounds,2022 Feb/March | Paper 12 | Q31,9701_m22_qp_12.pdf Q31,C,,False,False,515
+16,Hydroxy compounds,2022 Feb/March | Paper 12 | Q34,9701_m22_qp_12.pdf Q34;9701_m26_qp_12.pdf Q35,C,,False,False,516
+16,Hydroxy compounds,2022 May/June | Paper 11 | Q34,9701_s22_qp_11.pdf Q34,D,,False,False,516
+16,Hydroxy compounds,2022 May/June | Paper 12 | Q33,9701_s22_qp_12.pdf Q33,C,,False,False,517
+16,Hydroxy compounds,2022 May/June | Paper 12 | Q34,9701_s22_qp_12.pdf Q34,A,,False,False,517
+16,Hydroxy compounds,2022 May/June | Paper 13 | Q28,9701_s22_qp_13.pdf Q28,B,,False,False,517
+16,Hydroxy compounds,2022 May/June | Paper 13 | Q34,9701_s22_qp_13.pdf Q34,D,,False,False,518
+16,Hydroxy compounds,2022 Oct/Nov | Paper 12 | Q33,9701_w22_qp_12.pdf Q33,B,,False,False,518
+16,Hydroxy compounds,2022 Oct/Nov | Paper 12 | Q34,9701_w22_qp_12.pdf Q34,C,,False,False,518
+16,Hydroxy compounds,2023 Feb/March | Paper 12 | Q28,9701_m23_qp_12.pdf Q28,B,,False,False,519
+16,Hydroxy compounds,2023 Feb/March | Paper 12 | Q35,9701_m23_qp_12.pdf Q35,C,,False,False,519
+16,Hydroxy compounds,2023 May/June | Paper 11 | Q25,9701_s23_qp_11.pdf Q25,B,,False,False,519
+16,Hydroxy compounds,2023 May/June | Paper 11 | Q30,9701_s23_qp_11.pdf Q30,C,,False,False,520
+16,Hydroxy compounds,2023 May/June | Paper 12 | Q33,9701_s23_qp_12.pdf Q33,C,,False,False,520
+16,Hydroxy compounds,2023 May/June | Paper 12 | Q34,9701_s23_qp_12.pdf Q34,B,,False,False,521
+16,Hydroxy compounds,2023 May/June | Paper 13 | Q28,9701_s23_qp_13.pdf Q28,B,,False,False,521
+16,Hydroxy compounds,2023 Oct/Nov | Paper 11/13 | Q33,9701_w23_qp_11.pdf Q33;9701_w23_qp_13.pdf Q33,D,,False,False,521
+16,Hydroxy compounds,2023 Oct/Nov | Paper 11/13 | Q34,9701_w23_qp_11.pdf Q34;9701_w23_qp_13.pdf Q34,B,,False,False,522
+16,Hydroxy compounds,2023 Oct/Nov | Paper 11/13 | Q35,9701_w23_qp_11.pdf Q35;9701_w23_qp_13.pdf Q35,D,,False,False,522
+16,Hydroxy compounds,2023 Oct/Nov | Paper 12 | Q34,9701_w23_qp_12.pdf Q34,C,,False,False,523
+16,Hydroxy compounds,2023 Oct/Nov | Paper 12 | Q35,9701_w23_qp_12.pdf Q35,A,,False,False,523
+16,Hydroxy compounds,2024 Feb/March | Paper 12 | Q38,9701_m24_qp_12.pdf Q38,B,,False,False,523
+16,Hydroxy compounds,2024 May/June | Paper 11 | Q32,9701_s24_qp_11.pdf Q32,D,,False,False,524
+16,Hydroxy compounds,2024 May/June | Paper 11 | Q37,9701_s24_qp_11.pdf Q37,D,,False,False,524
+16,Hydroxy compounds,2024 May/June | Paper 12 | Q27,9701_s24_qp_12.pdf Q27,B,,False,False,524
+16,Hydroxy compounds,2024 May/June | Paper 12 | Q31,9701_s24_qp_12.pdf Q31,D,,False,False,525
+16,Hydroxy compounds,2024 May/June | Paper 13 | Q32,9701_s24_qp_13.pdf Q32,C,,False,False,525
+16,Hydroxy compounds,2024 Oct/Nov | Paper 11/13 | Q34,9701_w24_qp_11.pdf Q34;9701_w24_qp_13.pdf Q34,D,,False,False,525
+16,Hydroxy compounds,2024 Oct/Nov | Paper 11/13 | Q35,9701_w24_qp_11.pdf Q35;9701_w24_qp_13.pdf Q35,B,,False,False,525
+16,Hydroxy compounds,2024 Oct/Nov | Paper 12 | Q32,9701_w24_qp_12.pdf Q32,B,,False,False,526
+16,Hydroxy compounds,2024 Oct/Nov | Paper 12 | Q33,9701_w24_qp_12.pdf Q33,C,,False,False,526
+16,Hydroxy compounds,2025 Feb/March | Paper 12 | Q31,9701_m25_qp_12.pdf Q31,B,,False,False,527
+16,Hydroxy compounds,2025 Feb/March | Paper 12 | Q38,9701_m25_qp_12.pdf Q38,A,,False,False,527
+16,Hydroxy compounds,2025 May/June | Paper 11 | Q26,9701_s25_qp_11.pdf Q26,D,,False,False,528
+16,Hydroxy compounds,2025 May/June | Paper 12 | Q30,9701_s25_qp_12.pdf Q30,A,,False,False,528
+16,Hydroxy compounds,2025 May/June | Paper 12 | Q32,9701_s25_qp_12.pdf Q32,D,,False,False,528
+16,Hydroxy compounds,2025 May/June | Paper 13 | Q31,9701_s25_qp_13.pdf Q31,D,,False,False,529
+16,Hydroxy compounds,2025 May/June | Paper 13 | Q32,9701_s25_qp_13.pdf Q32,C,,False,False,529
+16,Hydroxy compounds,2025 May/June | Paper 14 | Q26,9701_s25_qp_14.pdf Q26,C,,False,False,529
+16,Hydroxy compounds,2025 May/June | Paper 14 | Q27,9701_s25_qp_14.pdf Q27,D,,False,False,530
+16,Hydroxy compounds,2025 Oct/Nov | Paper 11/13 | Q33,9701_w25_qp_11.pdf Q33;9701_w25_qp_13.pdf Q33,A,,False,False,531
+16,Hydroxy compounds,2025 Oct/Nov | Paper 11/13 | Q39,9701_w25_qp_11.pdf Q39;9701_w25_qp_13.pdf Q39,B,,False,False,531
+16,Hydroxy compounds,2025 Oct/Nov | Paper 12 | Q32,9701_w25_qp_12.pdf Q32,C,,False,False,532
+16,Hydroxy compounds,2025 Oct/Nov | Paper 12 | Q33,9701_w25_qp_12.pdf Q33,C,,False,False,532
+16,Hydroxy compounds,2025 Oct/Nov | Paper 14 | Q32,9701_w25_qp_14.pdf Q32,A,,False,False,532
+16,Hydroxy compounds,2026 Feb/March | Paper 12 | Q30,9701_m26_qp_12.pdf Q30,A,,False,False,533
+16,Hydroxy compounds,2026 Feb/March | Paper 12 | Q31,9701_m26_qp_12.pdf Q31,B,,False,False,533
+16,Hydroxy compounds,2026 May/June | Paper 11 | Q36,9701_s26_qp_11.pdf Q36,A,,False,False,533
+16,Hydroxy compounds,2026 May/June | Paper 11 | Q39,9701_s26_qp_11.pdf Q39,D,,False,False,533
+16,Hydroxy compounds,2026 May/June | Paper 12 | Q31,9701_s26_qp_12.pdf Q31,C,,False,False,534
+16,Hydroxy compounds,2026 May/June | Paper 12 | Q32,9701_s26_qp_12.pdf Q32,B,,False,False,534
+16,Hydroxy compounds,2026 May/June | Paper 13 | Q31,9701_s26_qp_13.pdf Q31,A,,False,False,534
+16,Hydroxy compounds,2026 May/June | Paper 14 | Q29,9701_s26_qp_14.pdf Q29,B,,False,False,535
+17,Carbonyl compounds,2020 Feb/March | Paper 12 | Q28,9701_m20_qp_12.pdf Q28,D,,False,False,538
+17,Carbonyl compounds,2020 Feb/March | Paper 12 | Q37,9701_m20_qp_12.pdf Q37,A,,False,True,538
+17,Carbonyl compounds,2020 Feb/March | Paper 12 | Q38,9701_m20_qp_12.pdf Q38,C,,False,True,539
+17,Carbonyl compounds,2020 May/June | Paper 11 | Q20,9701_s20_qp_11.pdf Q20,A,,False,False,539
+17,Carbonyl compounds,2020 May/June | Paper 11 | Q37,9701_s20_qp_11.pdf Q37,C,,False,True,539
+17,Carbonyl compounds,2020 May/June | Paper 12 | Q37,9701_s20_qp_12.pdf Q37,C,,False,True,540
+17,Carbonyl compounds,2020 May/June | Paper 13 | Q24,9701_s20_qp_13.pdf Q24,B,,False,False,540
+17,Carbonyl compounds,2020 May/June | Paper 13 | Q37,9701_s20_qp_13.pdf Q37,D,,False,True,540
+17,Carbonyl compounds,2020 Oct/Nov | Paper 11/13 | Q27,9701_w20_qp_11.pdf Q27;9701_w20_qp_13.pdf Q27,C,,False,False,541
+17,Carbonyl compounds,2020 Oct/Nov | Paper 11/13 | Q28,9701_w20_qp_11.pdf Q28;9701_w20_qp_13.pdf Q28,A,,False,False,541
+17,Carbonyl compounds,2020 Oct/Nov | Paper 12 | Q23,9701_w20_qp_12.pdf Q23,A,,False,False,541
+17,Carbonyl compounds,2020 Oct/Nov | Paper 12 | Q27,9701_w20_qp_12.pdf Q27,D,,False,False,542
+17,Carbonyl compounds,2021 Feb/March | Paper 12 | Q26,9701_m21_qp_12.pdf Q26,C,,False,False,542
+17,Carbonyl compounds,2021 Feb/March | Paper 12 | Q27,9701_m21_qp_12.pdf Q27,A,,False,False,542
+17,Carbonyl compounds,2021 Feb/March | Paper 12 | Q39,9701_m21_qp_12.pdf Q39,A,,False,True,543
+17,Carbonyl compounds,2021 May/June | Paper 11 | Q28,9701_s21_qp_11.pdf Q28,B,,False,False,543
+17,Carbonyl compounds,2021 May/June | Paper 11 | Q38,9701_s21_qp_11.pdf Q38,B,,False,True,543
+17,Carbonyl compounds,2021 May/June | Paper 11 | Q39,9701_s21_qp_11.pdf Q39,D,,False,True,543
+17,Carbonyl compounds,2021 May/June | Paper 12 | Q28,9701_s21_qp_12.pdf Q28,D,,False,False,544
+17,Carbonyl compounds,2021 May/June | Paper 13 | Q26,9701_s21_qp_13.pdf Q26,A,,False,False,544
+17,Carbonyl compounds,2021 May/June | Paper 13 | Q27,9701_s21_qp_13.pdf Q27,D,,False,False,545
+17,Carbonyl compounds,2021 May/June | Paper 13 | Q39,9701_s21_qp_13.pdf Q39,A,,False,True,545
+17,Carbonyl compounds,2021 Oct/Nov | Paper 11/13 | Q26,9701_w21_qp_11.pdf Q26;9701_w21_qp_13.pdf Q26,D,,False,False,545
+17,Carbonyl compounds,2021 Oct/Nov | Paper 11/13 | Q27,9701_w21_qp_11.pdf Q27;9701_w21_qp_13.pdf Q27,A,,False,False,546
+17,Carbonyl compounds,2021 Oct/Nov | Paper 12 | Q28,9701_w21_qp_12.pdf Q28,C,,False,False,546
+17,Carbonyl compounds,2021 Oct/Nov | Paper 12 | Q39,9701_w21_qp_12.pdf Q39,B,,False,True,546
+17,Carbonyl compounds,2022 Feb/March | Paper 12 | Q33,9701_m22_qp_12.pdf Q33,D,,False,False,546
+17,Carbonyl compounds,2022 Feb/March | Paper 12 | Q38,9701_m22_qp_12.pdf Q38;9701_m26_qp_12.pdf Q33,C,,False,False,547
+17,Carbonyl compounds,2022 May/June | Paper 11 | Q27,9701_s22_qp_11.pdf Q27,A,,False,False,547
+17,Carbonyl compounds,2022 May/June | Paper 11 | Q35,9701_s22_qp_11.pdf Q35,B,,False,False,547
+17,Carbonyl compounds,2022 May/June | Paper 11 | Q36,9701_s22_qp_11.pdf Q36,D,,False,False,548
+17,Carbonyl compounds,2022 May/June | Paper 12 | Q35,9701_s22_qp_12.pdf Q35,D,,False,False,548
+17,Carbonyl compounds,2022 May/June | Paper 12 | Q36,9701_s22_qp_12.pdf Q36,B,,False,False,548
+17,Carbonyl compounds,2022 May/June | Paper 13 | Q33,9701_s22_qp_13.pdf Q33,B,,False,False,549
+17,Carbonyl compounds,2022 May/June | Paper 13 | Q35,9701_s22_qp_13.pdf Q35,C,,False,False,549
+17,Carbonyl compounds,2022 May/June | Paper 13 | Q36,9701_s22_qp_13.pdf Q36,D,,False,False,549
+17,Carbonyl compounds,2022 Oct/Nov | Paper 11/13 | Q33,9701_w22_qp_11.pdf Q33;9701_w22_qp_13.pdf Q33,A,,False,False,549
+17,Carbonyl compounds,2022 Oct/Nov | Paper 11/13 | Q34,9701_w22_qp_11.pdf Q34;9701_w22_qp_13.pdf Q34,B,,False,False,550
+17,Carbonyl compounds,2022 Oct/Nov | Paper 12 | Q35,9701_w22_qp_12.pdf Q35,A,,False,False,550
+17,Carbonyl compounds,2022 Oct/Nov | Paper 12 | Q36,9701_w22_qp_12.pdf Q36,C,,False,False,550
+17,Carbonyl compounds,2023 Feb/March | Paper 12 | Q34,9701_m23_qp_12.pdf Q34,D,,False,False,551
+17,Carbonyl compounds,2023 May/June | Paper 11 | Q33,9701_s23_qp_11.pdf Q33,B,,False,False,551
+17,Carbonyl compounds,2023 May/June | Paper 11 | Q34,9701_s23_qp_11.pdf Q34,A,,False,False,551
+17,Carbonyl compounds,2023 May/June | Paper 11 | Q35,9701_s23_qp_11.pdf Q35,D,,False,False,552
+17,Carbonyl compounds,2023 May/June | Paper 12 | Q35,9701_s23_qp_12.pdf Q35,D,,False,False,553
+17,Carbonyl compounds,2023 May/June | Paper 12 | Q36,9701_s23_qp_12.pdf Q36,A,,False,False,553
+17,Carbonyl compounds,2023 May/June | Paper 12 | Q37,9701_s23_qp_12.pdf Q37,D,,False,False,553
+17,Carbonyl compounds,2023 May/June | Paper 13 | Q33,9701_s23_qp_13.pdf Q33,D,,False,False,554
+17,Carbonyl compounds,2023 May/June | Paper 13 | Q34,9701_s23_qp_13.pdf Q34,D,,False,False,554
+17,Carbonyl compounds,2023 Oct/Nov | Paper 11/13 | Q36,9701_w23_qp_11.pdf Q36;9701_w23_qp_13.pdf Q36,D,,False,False,554
+17,Carbonyl compounds,2023 Oct/Nov | Paper 11/13 | Q37,9701_w23_qp_11.pdf Q37;9701_w23_qp_13.pdf Q37;9701_s26_qp_14.pdf Q34,C,,False,False,555
+17,Carbonyl compounds,2023 Oct/Nov | Paper 12 | Q31,9701_w23_qp_12.pdf Q31,D,,False,False,555
+17,Carbonyl compounds,2023 Oct/Nov | Paper 12 | Q36,9701_w23_qp_12.pdf Q36,C,,False,False,555
+17,Carbonyl compounds,2024 Feb/March | Paper 12 | Q33,9701_m24_qp_12.pdf Q33,D,,False,False,556
+17,Carbonyl compounds,2024 Feb/March | Paper 12 | Q34,9701_m24_qp_12.pdf Q34,A,,False,False,556
+17,Carbonyl compounds,2024 May/June | Paper 11 | Q34,9701_s24_qp_11.pdf Q34,B,,False,False,556
+17,Carbonyl compounds,2024 May/June | Paper 11 | Q35,9701_s24_qp_11.pdf Q35,C,,False,False,556
+17,Carbonyl compounds,2024 May/June | Paper 12 | Q29,9701_s24_qp_12.pdf Q29,A,,False,False,557
+17,Carbonyl compounds,2024 May/June | Paper 13 | Q34,9701_s24_qp_13.pdf Q34,B,,False,False,557
+17,Carbonyl compounds,2024 May/June | Paper 13 | Q38,9701_s24_qp_13.pdf Q38,A,,False,False,557
+17,Carbonyl compounds,2024 May/June | Paper 13 | Q39,9701_s24_qp_13.pdf Q39,B,,False,False,558
+17,Carbonyl compounds,2024 Oct/Nov | Paper 11/13 | Q36,9701_w24_qp_11.pdf Q36;9701_w24_qp_13.pdf Q36,A,,False,False,558
+17,Carbonyl compounds,2024 Oct/Nov | Paper 11/13 | Q37,9701_w24_qp_11.pdf Q37;9701_w24_qp_13.pdf Q37,B,,False,False,559
+17,Carbonyl compounds,2024 Oct/Nov | Paper 12 | Q34,9701_w24_qp_12.pdf Q34,B,,False,False,559
+17,Carbonyl compounds,2024 Oct/Nov | Paper 12 | Q35,9701_w24_qp_12.pdf Q35,B,,False,False,560
+17,Carbonyl compounds,2025 Feb/March | Paper 12 | Q27,9701_m25_qp_12.pdf Q27,C,,False,False,560
+17,Carbonyl compounds,2025 Feb/March | Paper 12 | Q30,9701_m25_qp_12.pdf Q30,D,,False,False,560
+17,Carbonyl compounds,2025 May/June | Paper 11 | Q27,9701_s25_qp_11.pdf Q27,B,,False,False,561
+17,Carbonyl compounds,2025 May/June | Paper 12 | Q27,9701_s25_qp_12.pdf Q27,D,,False,False,561
+17,Carbonyl compounds,2025 May/June | Paper 12 | Q31,9701_s25_qp_12.pdf Q31,D,,False,False,561
+17,Carbonyl compounds,2025 May/June | Paper 13 | Q29,9701_s25_qp_13.pdf Q29,C,,False,False,562
+17,Carbonyl compounds,2025 May/June | Paper 13 | Q30,9701_s25_qp_13.pdf Q30,A,,False,False,562
+17,Carbonyl compounds,2025 May/June | Paper 13 | Q37,9701_s25_qp_13.pdf Q37,D,,False,False,562
+17,Carbonyl compounds,2025 May/June | Paper 14 | Q34,9701_s25_qp_14.pdf Q34,C,,False,False,562
+17,Carbonyl compounds,2025 May/June | Paper 14 | Q35,9701_s25_qp_14.pdf Q35,C,,False,False,563
+17,Carbonyl compounds,2025 Oct/Nov | Paper 11/13 | Q36,9701_w25_qp_11.pdf Q36;9701_w25_qp_13.pdf Q36,D,,False,False,563
+17,Carbonyl compounds,2025 Oct/Nov | Paper 11/13 | Q38,9701_w25_qp_11.pdf Q38;9701_w25_qp_13.pdf Q38,C,,False,False,563
+17,Carbonyl compounds,2025 Oct/Nov | Paper 12 | Q34,9701_w25_qp_12.pdf Q34,B,,False,False,564
+17,Carbonyl compounds,2025 Oct/Nov | Paper 12 | Q35,9701_w25_qp_12.pdf Q35,B,,False,False,564
+17,Carbonyl compounds,2025 Oct/Nov | Paper 14 | Q34,9701_w25_qp_14.pdf Q34,B,,False,False,565
+17,Carbonyl compounds,2025 Oct/Nov | Paper 14 | Q35,9701_w25_qp_14.pdf Q35,D,,False,False,565
+17,Carbonyl compounds,2026 Feb/March | Paper 12 | Q32,9701_m26_qp_12.pdf Q32,D,,False,False,565
+17,Carbonyl compounds,2026 May/June | Paper 11 | Q33,9701_s26_qp_11.pdf Q33,D,,False,False,566
+17,Carbonyl compounds,2026 May/June | Paper 12 | Q27,9701_s26_qp_12.pdf Q27,B,,False,False,566
+17,Carbonyl compounds,2026 May/June | Paper 12 | Q33,9701_s26_qp_12.pdf Q33,A,,False,False,566
+17,Carbonyl compounds,2026 May/June | Paper 12 | Q38,9701_s26_qp_12.pdf Q38,B,,False,False,567
+17,Carbonyl compounds,2026 May/June | Paper 13 | Q34,9701_s26_qp_13.pdf Q34,C,,False,False,567
+17,Carbonyl compounds,2026 May/June | Paper 13 | Q35,9701_s26_qp_13.pdf Q35,C,,False,False,567
+17,Carbonyl compounds,2026 May/June | Paper 14 | Q33,9701_s26_qp_14.pdf Q33,C,,False,False,568
+18,Carboxylic acids and derivatives,2020 Feb/March | Paper 12 | Q22,9701_m20_qp_12.pdf Q22,B,,False,False,571
+18,Carboxylic acids and derivatives,2020 Feb/March | Paper 12 | Q27,9701_m20_qp_12.pdf Q27,A,,False,False,571
+18,Carboxylic acids and derivatives,2020 May/June | Paper 11 | Q26,9701_s20_qp_11.pdf Q26,D,,False,False,571
+18,Carboxylic acids and derivatives,2020 May/June | Paper 12 | Q20,9701_s20_qp_12.pdf Q20,A,,False,False,572
+18,Carboxylic acids and derivatives,2020 May/June | Paper 12 | Q23,9701_s20_qp_12.pdf Q23,B,,False,False,573
+18,Carboxylic acids and derivatives,2020 May/June | Paper 13 | Q21,9701_s20_qp_13.pdf Q21,D,,False,False,573
+18,Carboxylic acids and derivatives,2020 May/June | Paper 13 | Q29,9701_s20_qp_13.pdf Q29,C,,False,False,573
+18,Carboxylic acids and derivatives,2020 Oct/Nov | Paper 11/13 | Q29,9701_w20_qp_11.pdf Q29;9701_w20_qp_13.pdf Q29,D,,False,False,574
+18,Carboxylic acids and derivatives,2020 Oct/Nov | Paper 11/13 | Q40,9701_w20_qp_11.pdf Q40;9701_w20_qp_13.pdf Q40,B,,False,True,574
+18,Carboxylic acids and derivatives,2020 Oct/Nov | Paper 12 | Q29,9701_w20_qp_12.pdf Q29,A,,False,False,575
+18,Carboxylic acids and derivatives,2020 Oct/Nov | Paper 12 | Q40,9701_w20_qp_12.pdf Q40,C,,False,True,575
+18,Carboxylic acids and derivatives,2021 Feb/March | Paper 12 | Q23,9701_m21_qp_12.pdf Q23,A,,False,False,576
+18,Carboxylic acids and derivatives,2021 Feb/March | Paper 12 | Q29,9701_m21_qp_12.pdf Q29,C,,False,False,576
+18,Carboxylic acids and derivatives,2021 Feb/March | Paper 12 | Q38,9701_m21_qp_12.pdf Q38,B,,False,True,577
+18,Carboxylic acids and derivatives,2021 Feb/March | Paper 12 | Q40,9701_m21_qp_12.pdf Q40,B,,False,True,577
+18,Carboxylic acids and derivatives,2021 May/June | Paper 11 | Q24,9701_s21_qp_11.pdf Q24,D,,False,False,578
+18,Carboxylic acids and derivatives,2021 May/June | Paper 11 | Q27,9701_s21_qp_11.pdf Q27,C,,False,False,578
+18,Carboxylic acids and derivatives,2021 May/June | Paper 11 | Q40,9701_s21_qp_11.pdf Q40,C,,False,True,578
+18,Carboxylic acids and derivatives,2021 May/June | Paper 12 | Q40,9701_s21_qp_12.pdf Q40,B,,False,True,579
+18,Carboxylic acids and derivatives,2021 May/June | Paper 13 | Q40,9701_s21_qp_13.pdf Q40,C,,False,True,579
+18,Carboxylic acids and derivatives,2021 Oct/Nov | Paper 11/13 | Q28,9701_w21_qp_11.pdf Q28;9701_w21_qp_13.pdf Q28,C,,False,False,579
+18,Carboxylic acids and derivatives,2021 Oct/Nov | Paper 11/13 | Q29,9701_w21_qp_11.pdf Q29;9701_w21_qp_13.pdf Q29,B,,False,False,580
+18,Carboxylic acids and derivatives,2021 Oct/Nov | Paper 12 | Q29,9701_w21_qp_12.pdf Q29,B,,False,False,580
+18,Carboxylic acids and derivatives,2021 Oct/Nov | Paper 12 | Q40,9701_w21_qp_12.pdf Q40,D,,False,True,580
+18,Carboxylic acids and derivatives,2022 Feb/March | Paper 12 | Q32,9701_m22_qp_12.pdf Q32;9701_s26_qp_14.pdf Q35,A,,False,False,581
+18,Carboxylic acids and derivatives,2022 Feb/March | Paper 12 | Q35,9701_m22_qp_12.pdf Q35,A,,False,False,581
+18,Carboxylic acids and derivatives,2022 May/June | Paper 11 | Q37,9701_s22_qp_11.pdf Q37,B,,False,False,581
+18,Carboxylic acids and derivatives,2022 May/June | Paper 11 | Q38,9701_s22_qp_11.pdf Q38,B,,False,False,582
+18,Carboxylic acids and derivatives,2022 May/June | Paper 12 | Q37,9701_s22_qp_12.pdf Q37,C,,False,False,582
+18,Carboxylic acids and derivatives,2022 May/June | Paper 12 | Q38,9701_s22_qp_12.pdf Q38,A,,False,False,583
+18,Carboxylic acids and derivatives,2022 May/June | Paper 13 | Q37,9701_s22_qp_13.pdf Q37,B,,False,False,583
+18,Carboxylic acids and derivatives,2022 May/June | Paper 13 | Q38,9701_s22_qp_13.pdf Q38,A,,False,False,584
+18,Carboxylic acids and derivatives,2022 Oct/Nov | Paper 11/13 | Q29,9701_w22_qp_11.pdf Q29;9701_w22_qp_13.pdf Q29,D,,False,False,584
+18,Carboxylic acids and derivatives,2022 Oct/Nov | Paper 11/13 | Q31,9701_w22_qp_11.pdf Q31;9701_w22_qp_13.pdf Q31,C,,False,False,584
+18,Carboxylic acids and derivatives,2022 Oct/Nov | Paper 11/13 | Q32,9701_w22_qp_11.pdf Q32;9701_w22_qp_13.pdf Q32,A,,False,False,585
+18,Carboxylic acids and derivatives,2022 Oct/Nov | Paper 11/13 | Q36,9701_w22_qp_11.pdf Q36;9701_w22_qp_13.pdf Q36,D,,False,False,585
+18,Carboxylic acids and derivatives,2022 Oct/Nov | Paper 11/13 | Q38,9701_w22_qp_11.pdf Q38;9701_w22_qp_13.pdf Q38,B,,False,False,586
+18,Carboxylic acids and derivatives,2022 Oct/Nov | Paper 12 | Q38,9701_w22_qp_12.pdf Q38,D,,False,False,586
+18,Carboxylic acids and derivatives,2023 Feb/March | Paper 12 | Q32,9701_m23_qp_12.pdf Q32,B,,False,False,586
+18,Carboxylic acids and derivatives,2023 Feb/March | Paper 12 | Q36,9701_m23_qp_12.pdf Q36,A,,False,False,587
+18,Carboxylic acids and derivatives,2023 Feb/March | Paper 12 | Q37,9701_m23_qp_12.pdf Q37,B,,False,False,587
+18,Carboxylic acids and derivatives,2023 May/June | Paper 11 | Q36,9701_s23_qp_11.pdf Q36,A,,False,False,587
+18,Carboxylic acids and derivatives,2023 May/June | Paper 11 | Q37,9701_s23_qp_11.pdf Q37,B,,False,False,587
+18,Carboxylic acids and derivatives,2023 May/June | Paper 11 | Q38,9701_s23_qp_11.pdf Q38,C,,False,False,588
+18,Carboxylic acids and derivatives,2023 May/June | Paper 12 | Q27,9701_s23_qp_12.pdf Q27,B,,False,False,588
+18,Carboxylic acids and derivatives,2023 May/June | Paper 12 | Q38,9701_s23_qp_12.pdf Q38,C,,False,False,588
+18,Carboxylic acids and derivatives,2023 May/June | Paper 12 | Q39,9701_s23_qp_12.pdf Q39,C,,False,False,589
+18,Carboxylic acids and derivatives,2023 May/June | Paper 13 | Q1,9701_s23_qp_13.pdf Q1,B,,False,False,589
+18,Carboxylic acids and derivatives,2023 May/June | Paper 13 | Q36,9701_s23_qp_13.pdf Q36,B,,False,False,589
+18,Carboxylic acids and derivatives,2023 May/June | Paper 13 | Q37,9701_s23_qp_13.pdf Q37,A,,False,False,590
+18,Carboxylic acids and derivatives,2023 Oct/Nov | Paper 11/13 | Q38,9701_w23_qp_11.pdf Q38;9701_w23_qp_13.pdf Q38,C,,False,False,590
+18,Carboxylic acids and derivatives,2023 Oct/Nov | Paper 12 | Q37,9701_w23_qp_12.pdf Q37;9701_s26_qp_11.pdf Q37,C,,False,False,591
+18,Carboxylic acids and derivatives,2023 Oct/Nov | Paper 12 | Q38,9701_w23_qp_12.pdf Q38,C,,False,False,591
+18,Carboxylic acids and derivatives,2023 Oct/Nov | Paper 12 | Q39,9701_w23_qp_12.pdf Q39,C,,False,False,592
+18,Carboxylic acids and derivatives,2024 Feb/March | Paper 12 | Q31,9701_m24_qp_12.pdf Q31,D,,False,False,593
+18,Carboxylic acids and derivatives,2024 Feb/March | Paper 12 | Q35,9701_m24_qp_12.pdf Q35,C,,False,False,593
+18,Carboxylic acids and derivatives,2024 May/June | Paper 11 | Q38,9701_s24_qp_11.pdf Q38,A,,False,False,594
+18,Carboxylic acids and derivatives,2024 May/June | Paper 12 | Q30,9701_s24_qp_12.pdf Q30,D,,False,False,594
+18,Carboxylic acids and derivatives,2024 May/June | Paper 12 | Q38,9701_s24_qp_12.pdf Q38,B,,False,False,595
+18,Carboxylic acids and derivatives,2024 May/June | Paper 13 | Q33,9701_s24_qp_13.pdf Q33,D,,False,False,595
+18,Carboxylic acids and derivatives,2024 May/June | Paper 13 | Q35,9701_s24_qp_13.pdf Q35,B,,False,False,595
+18,Carboxylic acids and derivatives,2024 May/June | Paper 13 | Q36,9701_s24_qp_13.pdf Q36,C,,False,False,596
+18,Carboxylic acids and derivatives,2024 Oct/Nov | Paper 11/13 | Q26,9701_w24_qp_11.pdf Q26;9701_w24_qp_13.pdf Q26,D,,False,False,596
+18,Carboxylic acids and derivatives,2024 Oct/Nov | Paper 12 | Q36,9701_w24_qp_12.pdf Q36,D,,False,False,596
+18,Carboxylic acids and derivatives,2024 Oct/Nov | Paper 12 | Q37,9701_w24_qp_12.pdf Q37,A,,False,False,597
+18,Carboxylic acids and derivatives,2024 Oct/Nov | Paper 12 | Q38,9701_w24_qp_12.pdf Q38,D,,False,False,597
+18,Carboxylic acids and derivatives,2025 Feb/March | Paper 12 | Q26,9701_m25_qp_12.pdf Q26,D,,False,False,597
+18,Carboxylic acids and derivatives,2025 Feb/March | Paper 12 | Q34,9701_m25_qp_12.pdf Q34,C,,False,False,598
+18,Carboxylic acids and derivatives,2025 May/June | Paper 11 | Q6,9701_s25_qp_11.pdf Q6,D,,False,False,598
+18,Carboxylic acids and derivatives,2025 May/June | Paper 11 | Q25,9701_s25_qp_11.pdf Q25,B,,False,False,598
+18,Carboxylic acids and derivatives,2025 May/June | Paper 11 | Q28,9701_s25_qp_11.pdf Q28,A,,False,False,599
+18,Carboxylic acids and derivatives,2025 May/June | Paper 11 | Q29,9701_s25_qp_11.pdf Q29,B,,False,False,599
+18,Carboxylic acids and derivatives,2025 May/June | Paper 12 | Q29,9701_s25_qp_12.pdf Q29,B,,False,False,599
+18,Carboxylic acids and derivatives,2025 May/June | Paper 12 | Q34,9701_s25_qp_12.pdf Q34,B,,False,False,600
+18,Carboxylic acids and derivatives,2025 May/June | Paper 13 | Q27,9701_s25_qp_13.pdf Q27,A,,False,False,600
+18,Carboxylic acids and derivatives,2025 May/June | Paper 13 | Q28,9701_s25_qp_13.pdf Q28,B,,False,False,601
+18,Carboxylic acids and derivatives,2025 May/June | Paper 14 | Q37,9701_s25_qp_14.pdf Q37,B,,False,False,601
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 11/13 | Q34,9701_w25_qp_11.pdf Q34;9701_w25_qp_13.pdf Q34,D,,False,False,601
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 11/13 | Q35,9701_w25_qp_11.pdf Q35;9701_w25_qp_13.pdf Q35,A,,False,False,602
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 11/13 | Q37,9701_w25_qp_11.pdf Q37;9701_w25_qp_13.pdf Q37,C,,False,False,602
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 12 | Q36,9701_w25_qp_12.pdf Q36,C,,False,False,602
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 12 | Q37,9701_w25_qp_12.pdf Q37,C,,False,False,603
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 14 | Q36,9701_w25_qp_14.pdf Q36,C,,False,False,603
+18,Carboxylic acids and derivatives,2025 Oct/Nov | Paper 14 | Q37,9701_w25_qp_14.pdf Q37,D,,False,False,604
+18,Carboxylic acids and derivatives,2026 Feb/March | Paper 12 | Q27,9701_m26_qp_12.pdf Q27,C,,False,False,604
+18,Carboxylic acids and derivatives,2026 Feb/March | Paper 12 | Q34,9701_m26_qp_12.pdf Q34,C,,False,False,605
+18,Carboxylic acids and derivatives,2026 May/June | Paper 11 | Q35,9701_s26_qp_11.pdf Q35,D,,False,False,605
+18,Carboxylic acids and derivatives,2026 May/June | Paper 12 | Q34,9701_s26_qp_12.pdf Q34,D,,False,False,605
+18,Carboxylic acids and derivatives,2026 May/June | Paper 12 | Q35,9701_s26_qp_12.pdf Q35,B,,False,False,606
+18,Carboxylic acids and derivatives,2026 May/June | Paper 13 | Q36,9701_s26_qp_13.pdf Q36,C,,False,False,606
+18,Carboxylic acids and derivatives,2026 May/June | Paper 14 | Q37,9701_s26_qp_14.pdf Q37,B,,False,False,606
+18,Carboxylic acids and derivatives,2026 May/June | Paper 14 | Q38,9701_s26_qp_14.pdf Q38,C,,False,False,606
+19,Nitrogen compounds,2020 May/June | Paper 11 | Q30,9701_s20_qp_11.pdf Q30,A,,False,False,609
+19,Nitrogen compounds,2021 Feb/March | Paper 12 | Q19,9701_m21_qp_12.pdf Q19,D,,False,False,609
+19,Nitrogen compounds,2021 May/June | Paper 13 | Q28,9701_s21_qp_13.pdf Q28,C,,False,False,609
+19,Nitrogen compounds,2022 May/June | Paper 12 | Q32,9701_s22_qp_12.pdf Q32,D,,False,False,610
+19,Nitrogen compounds,2024 May/June | Paper 11 | Q36,9701_s24_qp_11.pdf Q36,D,,False,False,610
+19,Nitrogen compounds,2024 Oct/Nov | Paper 11/13 | Q38,9701_w24_qp_11.pdf Q38;9701_w24_qp_13.pdf Q38,C,,False,False,611
+19,Nitrogen compounds,2025 May/June | Paper 11 | Q34,9701_s25_qp_11.pdf Q34,D,,False,False,611
+19,Nitrogen compounds,2025 May/June | Paper 13 | Q26,9701_s25_qp_13.pdf Q26,B,,False,False,611
+19,Nitrogen compounds,2025 May/June | Paper 14 | Q38,9701_s25_qp_14.pdf Q38,B,,False,False,612
+19,Nitrogen compounds,2025 Oct/Nov | Paper 12 | Q30,9701_w25_qp_12.pdf Q30,A,,False,False,612
+19,Nitrogen compounds,2025 Oct/Nov | Paper 12 | Q38,9701_w25_qp_12.pdf Q38,D,,False,False,612
+19,Nitrogen compounds,2026 Feb/March | Paper 12 | Q37,9701_m26_qp_12.pdf Q37,D,,False,False,613
+19,Nitrogen compounds,2026 May/June | Paper 12 | Q36,9701_s26_qp_12.pdf Q36,D,,False,False,613
+19,Nitrogen compounds,2026 May/June | Paper 13 | Q37,9701_s26_qp_13.pdf Q37,D,,False,False,614
+20,Polymerisation,2020 Feb/March | Paper 12 | Q24,9701_m20_qp_12.pdf Q24,A,,False,False,617
+20,Polymerisation,2020 May/June | Paper 11 | Q24,9701_s20_qp_11.pdf Q24,A,,False,False,617
+20,Polymerisation,2020 May/June | Paper 11 | Q40,9701_s20_qp_11.pdf Q40,A,,False,True,617
+20,Polymerisation,2020 May/June | Paper 12 | Q29,9701_s20_qp_12.pdf Q29,D,,False,False,618
+20,Polymerisation,2020 Oct/Nov | Paper 11/13 | Q22,9701_w20_qp_11.pdf Q22;9701_w20_qp_13.pdf Q22,A,,False,False,618
+20,Polymerisation,2020 Oct/Nov | Paper 12 | Q22,9701_w20_qp_12.pdf Q22,B,,False,False,618
+20,Polymerisation,2021 May/June | Paper 12 | Q38,9701_s21_qp_12.pdf Q38,A,,False,True,618
+20,Polymerisation,2021 Oct/Nov | Paper 12 | Q38,9701_w21_qp_12.pdf Q38,A,,False,True,619
+20,Polymerisation,2022 Feb/March | Paper 12 | Q37,9701_m22_qp_12.pdf Q37,B,,False,False,619
+20,Polymerisation,2022 May/June | Paper 11 | Q39,9701_s22_qp_11.pdf Q39,D,,False,False,619
+20,Polymerisation,2022 May/June | Paper 12 | Q39,9701_s22_qp_12.pdf Q39,C,,False,False,620
+20,Polymerisation,2022 May/June | Paper 13 | Q40,9701_s22_qp_13.pdf Q40,C,,False,False,620
+20,Polymerisation,2022 Oct/Nov | Paper 11/13 | Q39,9701_w22_qp_11.pdf Q39;9701_w22_qp_13.pdf Q39,C,,False,False,621
+20,Polymerisation,2022 Oct/Nov | Paper 12 | Q39,9701_w22_qp_12.pdf Q39,C,,False,False,621
+20,Polymerisation,2023 May/June | Paper 11 | Q39,9701_s23_qp_11.pdf Q39,D,,False,False,621
+20,Polymerisation,2023 May/June | Paper 13 | Q39,9701_s23_qp_13.pdf Q39,B,,False,False,622
+20,Polymerisation,2024 Feb/March | Paper 12 | Q39,9701_m24_qp_12.pdf Q39,C,,False,False,622
+20,Polymerisation,2024 May/June | Paper 11 | Q39,9701_s24_qp_11.pdf Q39,B,,False,False,622
+20,Polymerisation,2024 May/June | Paper 12 | Q39,9701_s24_qp_12.pdf Q39,D,,False,False,623
+20,Polymerisation,2024 May/June | Paper 13 | Q37,9701_s24_qp_13.pdf Q37,B,,False,False,623
+20,Polymerisation,2024 Oct/Nov | Paper 11/13 | Q39,9701_w24_qp_11.pdf Q39;9701_w24_qp_13.pdf Q39,A,,False,False,624
+20,Polymerisation,2024 Oct/Nov | Paper 12 | Q39,9701_w24_qp_12.pdf Q39,B,,False,False,624
+20,Polymerisation,2025 Feb/March | Paper 12 | Q29,9701_m25_qp_12.pdf Q29,C,,False,False,625
+20,Polymerisation,2025 May/June | Paper 11 | Q32,9701_s25_qp_11.pdf Q32,A,,False,False,625
+20,Polymerisation,2025 May/June | Paper 12 | Q26,9701_s25_qp_12.pdf Q26,A,,False,False,626
+20,Polymerisation,2025 May/June | Paper 13 | Q25,9701_s25_qp_13.pdf Q25,D,,False,False,626
+20,Polymerisation,2025 May/June | Paper 14 | Q39,9701_s25_qp_14.pdf Q39,A,,False,False,627
+20,Polymerisation,2025 Oct/Nov | Paper 11/13 | Q32,9701_w25_qp_11.pdf Q32;9701_w25_qp_13.pdf Q32,D,,False,False,627
+20,Polymerisation,2025 Oct/Nov | Paper 12 | Q39,9701_w25_qp_12.pdf Q39,A,,False,False,628
+20,Polymerisation,2025 Oct/Nov | Paper 14 | Q39,9701_w25_qp_14.pdf Q39,D,,False,False,628
+20,Polymerisation,2026 Feb/March | Paper 12 | Q36,9701_m26_qp_12.pdf Q36,B,,False,False,629
+20,Polymerisation,2026 May/June | Paper 11 | Q38,9701_s26_qp_11.pdf Q38,A,,False,False,629
+20,Polymerisation,2026 May/June | Paper 12 | Q37,9701_s26_qp_12.pdf Q37,C,,False,False,629
+20,Polymerisation,2026 May/June | Paper 13 | Q38,9701_s26_qp_13.pdf Q38,C,,False,False,630
+20,Polymerisation,2026 May/June | Paper 14 | Q39,9701_s26_qp_14.pdf Q39,C,,False,False,631
+21,Organic synthesis,2020 May/June | Paper 13 | Q23,9701_s20_qp_13.pdf Q23,A,,False,False,634
+21,Organic synthesis,2020 May/June | Paper 13 | Q27,9701_s20_qp_13.pdf Q27,B,,False,False,634
+21,Organic synthesis,2020 Oct/Nov | Paper 11/13 | Q24,9701_w20_qp_11.pdf Q24;9701_w20_qp_13.pdf Q24,C,,False,False,634
+21,Organic synthesis,2021 May/June | Paper 11 | Q30,9701_s21_qp_11.pdf Q30,D,,False,False,635
+21,Organic synthesis,2021 May/June | Paper 12 | Q29,9701_s21_qp_12.pdf Q29,B,,False,False,635
+21,Organic synthesis,2021 Oct/Nov | Paper 12 | Q24,9701_w21_qp_12.pdf Q24,C,,False,False,635
+21,Organic synthesis,2022 May/June | Paper 11 | Q26,9701_s22_qp_11.pdf Q26,C,,False,False,636
+21,Organic synthesis,2022 Oct/Nov | Paper 11/13 | Q30,9701_w22_qp_11.pdf Q30;9701_w22_qp_13.pdf Q30,A,,False,False,636
+21,Organic synthesis,2022 Oct/Nov | Paper 12 | Q37,9701_w22_qp_12.pdf Q37,B,,False,False,637
+21,Organic synthesis,2023 Feb/March | Paper 12 | Q33,9701_m23_qp_12.pdf Q33,A,,False,False,637
+21,Organic synthesis,2023 May/June | Paper 13 | Q29,9701_s23_qp_13.pdf Q29,C,,False,False,638
+21,Organic synthesis,2023 May/June | Paper 13 | Q35,9701_s23_qp_13.pdf Q35,A,,False,False,638
+21,Organic synthesis,2023 May/June | Paper 13 | Q38,9701_s23_qp_13.pdf Q38,A,,False,False,638
+21,Organic synthesis,2023 Oct/Nov | Paper 11/13 | Q32,9701_w23_qp_11.pdf Q32;9701_w23_qp_13.pdf Q32,D,,False,False,639
+21,Organic synthesis,2023 Oct/Nov | Paper 12 | Q33,9701_w23_qp_12.pdf Q33;9701_s26_qp_13.pdf Q32,A,,False,False,639
+21,Organic synthesis,2024 Feb/March | Paper 12 | Q28,9701_m24_qp_12.pdf Q28,D,,False,False,639
+21,Organic synthesis,2024 Feb/March | Paper 12 | Q37,9701_m24_qp_12.pdf Q37,D,,False,False,640
+21,Organic synthesis,2024 May/June | Paper 11 | Q31,9701_s24_qp_11.pdf Q31,D,,False,False,640
+21,Organic synthesis,2024 May/June | Paper 11 | Q33,9701_s24_qp_11.pdf Q33,D,,False,False,640
+21,Organic synthesis,2024 May/June | Paper 13 | Q31,9701_s24_qp_13.pdf Q31,D,,False,False,641
+21,Organic synthesis,2024 Oct/Nov | Paper 12 | Q29,9701_w24_qp_12.pdf Q29,A,,False,False,641
+21,Organic synthesis,2024 Oct/Nov | Paper 12 | Q30,9701_w24_qp_12.pdf Q30,C,,False,False,642
+21,Organic synthesis,2025 Feb/March | Paper 12 | Q33,9701_m25_qp_12.pdf Q33,C,,False,False,642
+21,Organic synthesis,2025 Oct/Nov | Paper 14 | Q33,9701_w25_qp_14.pdf Q33,A,,False,False,643
+21,Organic synthesis,2026 Feb/March | Paper 12 | Q39,9701_m26_qp_12.pdf Q39,A,,False,False,643
+21,Organic synthesis,2026 May/June | Paper 11 | Q28,9701_s26_qp_11.pdf Q28,B,,False,False,643
+21,Organic synthesis,2026 May/June | Paper 14 | Q30,9701_s26_qp_14.pdf Q30,D,,False,False,644
+22,Analytical techniques,2020 Feb/March | Paper 12 | Q23,9701_m20_qp_12.pdf Q23,C,,False,False,647
+22,Analytical techniques,2020 May/June | Paper 11 | Q29,9701_s20_qp_11.pdf Q29,A,,False,False,648
+22,Analytical techniques,2020 May/June | Paper 12 | Q21,9701_s20_qp_12.pdf Q21,C,,False,False,648
+22,Analytical techniques,2020 May/June | Paper 12 | Q38,9701_s20_qp_12.pdf Q38,A,,False,True,649
+22,Analytical techniques,2020 May/June | Paper 13 | Q7,9701_s20_qp_13.pdf Q7,C,,False,False,649
+22,Analytical techniques,2020 May/June | Paper 13 | Q25,9701_s20_qp_13.pdf Q25,C,,False,False,650
+22,Analytical techniques,2020 Oct/Nov | Paper 11/13 | Q37,9701_w20_qp_11.pdf Q37;9701_w20_qp_13.pdf Q37,B,,False,True,650
+22,Analytical techniques,2020 Oct/Nov | Paper 12 | Q30,9701_w20_qp_12.pdf Q30,C,,False,False,651
+22,Analytical techniques,2021 Feb/March | Paper 12 | Q30,9701_m21_qp_12.pdf Q30,B,,False,False,652
+22,Analytical techniques,2021 May/June | Paper 11 | Q26,9701_s21_qp_11.pdf Q26,A,,False,False,653
+22,Analytical techniques,2021 May/June | Paper 12 | Q30,9701_s21_qp_12.pdf Q30,D,,False,False,654
+22,Analytical techniques,2021 May/June | Paper 13 | Q30,9701_s21_qp_13.pdf Q30,D,,False,False,655
+22,Analytical techniques,2021 Oct/Nov | Paper 11/13 | Q1,9701_w21_qp_11.pdf Q1;9701_w21_qp_13.pdf Q1,A,,False,False,656
+22,Analytical techniques,2021 Oct/Nov | Paper 11/13 | Q30,9701_w21_qp_11.pdf Q30;9701_w21_qp_13.pdf Q30,B,,False,False,657
+22,Analytical techniques,2021 Oct/Nov | Paper 12 | Q30,9701_w21_qp_12.pdf Q30,B,,False,False,658
+22,Analytical techniques,2022 Feb/March | Paper 12 | Q40,9701_m22_qp_12.pdf Q40,B,,False,False,659
+22,Analytical techniques,2022 May/June | Paper 11 | Q40,9701_s22_qp_11.pdf Q40,A,,False,False,660
+22,Analytical techniques,2022 May/June | Paper 12 | Q40,9701_s22_qp_12.pdf Q40,D,,False,False,660
+22,Analytical techniques,2022 May/June | Paper 13 | Q39,9701_s22_qp_13.pdf Q39,B,,False,False,660
+22,Analytical techniques,2022 Oct/Nov | Paper 11/13 | Q40,9701_w22_qp_11.pdf Q40;9701_w22_qp_13.pdf Q40,D,,False,False,660
+22,Analytical techniques,2022 Oct/Nov | Paper 12 | Q40,9701_w22_qp_12.pdf Q40,A,,False,False,661
+22,Analytical techniques,2023 Feb/March | Paper 12 | Q38,9701_m23_qp_12.pdf Q38,C,,False,False,662
+22,Analytical techniques,2023 May/June | Paper 11 | Q40,9701_s23_qp_11.pdf Q40,C,,False,False,663
+22,Analytical techniques,2023 May/June | Paper 12 | Q40,9701_s23_qp_12.pdf Q40,B,,False,False,663
+22,Analytical techniques,2023 May/June | Paper 13 | Q40,9701_s23_qp_13.pdf Q40,D,,False,False,663
+22,Analytical techniques,2023 Oct/Nov | Paper 11/13 | Q39,9701_w23_qp_11.pdf Q39;9701_w23_qp_13.pdf Q39,C,,False,False,664
+22,Analytical techniques,2023 Oct/Nov | Paper 11/13 | Q40,9701_w23_qp_11.pdf Q40;9701_w23_qp_13.pdf Q40,A,,False,False,665
+22,Analytical techniques,2023 Oct/Nov | Paper 12 | Q40,9701_w23_qp_12.pdf Q40,B,,False,False,665
+22,Analytical techniques,2024 Feb/March | Paper 12 | Q40,9701_m24_qp_12.pdf Q40,C,,False,False,666
+22,Analytical techniques,2024 May/June | Paper 11 | Q40,9701_s24_qp_11.pdf Q40,B,,False,False,667
+22,Analytical techniques,2024 May/June | Paper 12 | Q40,9701_s24_qp_12.pdf Q40,A,,False,False,668
+22,Analytical techniques,2024 May/June | Paper 13 | Q40,9701_s24_qp_13.pdf Q40,D,,False,False,669
+22,Analytical techniques,2024 Oct/Nov | Paper 11/13 | Q40,9701_w24_qp_11.pdf Q40;9701_w24_qp_13.pdf Q40,A,,False,False,670
+22,Analytical techniques,2024 Oct/Nov | Paper 12 | Q40,9701_w24_qp_12.pdf Q40,A,,False,False,670
+22,Analytical techniques,2025 Feb/March | Paper 12 | Q40,9701_m25_qp_12.pdf Q40,D,,False,False,671
+22,Analytical techniques,2025 May/June | Paper 11 | Q40,9701_s25_qp_11.pdf Q40,C,,False,False,671
+22,Analytical techniques,2025 May/June | Paper 12 | Q40,9701_s25_qp_12.pdf Q40,B,,False,False,671
+22,Analytical techniques,2025 May/June | Paper 13 | Q40,9701_s25_qp_13.pdf Q40,A,,False,False,672
+22,Analytical techniques,2025 May/June | Paper 14 | Q40,9701_s25_qp_14.pdf Q40,B,,False,False,672
+22,Analytical techniques,2025 Oct/Nov | Paper 11/13 | Q40,9701_w25_qp_11.pdf Q40;9701_w25_qp_13.pdf Q40,D,,False,False,673
+22,Analytical techniques,2025 Oct/Nov | Paper 12 | Q40,9701_w25_qp_12.pdf Q40,D,,False,False,673
+22,Analytical techniques,2025 Oct/Nov | Paper 14 | Q40,9701_w25_qp_14.pdf Q40,B,,False,False,673
+22,Analytical techniques,2026 Feb/March | Paper 12 | Q40,9701_m26_qp_12.pdf Q40,C,,False,False,674
+22,Analytical techniques,2026 May/June | Paper 11 | Q40,9701_s26_qp_11.pdf Q40,C,,False,False,675
+22,Analytical techniques,2026 May/June | Paper 12 | Q40,9701_s26_qp_12.pdf Q40,C,,False,False,676
+22,Analytical techniques,2026 May/June | Paper 13 | Q39,9701_s26_qp_13.pdf Q39,B,,False,False,677
+22,Analytical techniques,2026 May/June | Paper 13 | Q40,9701_s26_qp_13.pdf Q40,C,,False,False,678
+22,Analytical techniques,2026 May/June | Paper 14 | Q40,9701_s26_qp_14.pdf Q40,A,,False,False,678
