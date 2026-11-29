@@ -1,0 +1,51 @@
+{
+  "book_base": "9231_P1_Roots",
+  "period": "2024-2026",
+  "package_name": "CAIE_9231_P1_2024-2026",
+  "board_kicker": "CAMBRIDGE INTERNATIONAL AS &amp; A LEVEL",
+  "title_html": "Roots of<br/>polynomial equations",
+  "title_text": "Roots of polynomial equations",
+  "subtitle_html": "Further Mathematics 9231<br/>Paper 1 | 2024-2026",
+  "course_code": "9231",
+  "course_label": "CAIE 9231",
+  "paper_label": "Paper 1",
+  "unit_label": "Unit 1.1",
+  "checked_at": "2026-09-01",
+  "checked_label": "1 September 2026",
+  "sessions": {
+    "s24": "2024 May/June",
+    "w24": "2024 Oct/Nov",
+    "s25": "2025 May/June",
+    "w25": "2025 Oct/Nov",
+    "s26": "2026 May/June"
+  },
+  "coverage_html": "May/June and October/November 2024 and 2025; May/June 2026. All publicly listed Paper 1 variants for these sessions are included in the source archive.",
+  "cross_topic_html": "T06 includes summation of series in part (c). T07 uses a singular matrix in part (a). Both complete questions are retained; their full marks are included in 108.",
+  "scope_html": "Scope follows syllabus section 1.1. Questions that only locate a numerical root of a polar-curve equation, or mention a polynomial in an induction proof, are outside this selection. October/November 2026 is outside the cutoff date.",
+  "copyright_label": "Cambridge University Press & Assessment / UCLES",
+  "source_label": "PapaCambridge",
+  "attribution_html": "Original questions and marking content: Cambridge University Press &amp; Assessment / UCLES. Source files retrieved from PapaCambridge. This is an independently prepared topic index.",
+  "duplicate_note": "Duplicate groups: s24/11=12; w24/11=13; s25/11=12; w25/11=13; s26/11=12 (selected question content).",
+  "ms_header_rect": [
+    20,
+    49.5,
+    822,
+    75.5
+  ],
+  "html_title": "第一单元：多项式的根",
+  "html_intro": "覆盖 2024 年夏季、冬季，2025 年夏季、冬季，以及 2026 年夏季。2026 年冬季不在本次截止日期内。题册保留原题和作答空间；相同题目只收一次，所有原始 QP/MS 均留档。",
+  "html_notes": [
+    "T06 的 (c) 结合数列求和（5 分）；T07 的 (a) 结合矩阵行列式（4 分）。保留完整大题，总分包含交叉部分。",
+    "筛选按考纲 1.1：根与系数关系、对称式与幂和、未知系数，以及换元构造新根方程。仅在极坐标题中定位数值根，或在归纳证明中提及多项式，不归入本单元。"
+  ],
+  "references": [
+    {
+      "title": "官方考纲（1.1 节）",
+      "url": "https://www.cambridgeinternational.org/Images/697357-2026-2027-syllabus.pdf"
+    },
+    {
+      "title": "原卷下载目录",
+      "url": "https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-mathematics-9231"
+    }
+  ]
+}

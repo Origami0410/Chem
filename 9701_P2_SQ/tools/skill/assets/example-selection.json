@@ -1,0 +1,738 @@
+[
+  {
+    "id": "T01",
+    "session": "s24",
+    "variants": [
+      "11",
+      "12"
+    ],
+    "question": 1,
+    "qp_pages": [
+      2,
+      3
+    ],
+    "marks": 6,
+    "topic_en": "Pairwise-product roots; symmetric sums; parameter",
+    "topic_zh": "成对乘积新根；对称式；求参数",
+    "note": "",
+    "sources": [
+      {
+        "variant": "11",
+        "qp": {
+          "file_name": "9231_s24_qp_11.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s24_ms_11.pdf"
+        },
+        "ms_pages": [
+          6
+        ]
+      },
+      {
+        "variant": "12",
+        "qp": {
+          "file_name": "9231_s24_qp_12.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s24_ms_12.pdf"
+        },
+        "ms_pages": [
+          6
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 6,
+        "rect": [
+          20,
+          76.64,
+          822.0,
+          549
+        ],
+        "labels": [
+          "1(a)",
+          "1(b)",
+          "1(c)",
+          "1(d)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "session": "s24",
+    "variants": [
+      "13"
+    ],
+    "question": 2,
+    "qp_pages": [
+      4,
+      5
+    ],
+    "marks": 7,
+    "topic_en": "Squared roots plus one; second and third power sums",
+    "topic_zh": "平方加一的新根；二、三次幂和",
+    "note": "",
+    "sources": [
+      {
+        "variant": "13",
+        "qp": {
+          "file_name": "9231_s24_qp_13.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s24_ms_13.pdf"
+        },
+        "ms_pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 7,
+        "rect": [
+          20,
+          76.64,
+          822.0,
+          549
+        ],
+        "labels": [
+          "2(a)",
+          "2(b)"
+        ]
+      },
+      {
+        "page": 8,
+        "rect": [
+          20,
+          76.64,
+          822.0,
+          335.58
+        ],
+        "labels": [
+          "2(c)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "session": "w24",
+    "variants": [
+      "11",
+      "13"
+    ],
+    "question": 3,
+    "qp_pages": [
+      6,
+      7
+    ],
+    "marks": 10,
+    "topic_en": "Fourth-power roots; fourth, fifth and eighth power sums",
+    "topic_zh": "四次方新根；四、五、八次幂和",
+    "note": "",
+    "sources": [
+      {
+        "variant": "11",
+        "qp": {
+          "file_name": "9231_w24_qp_11.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w24_ms_11.pdf"
+        },
+        "ms_pages": [
+          8
+        ]
+      },
+      {
+        "variant": "13",
+        "qp": {
+          "file_name": "9231_w24_qp_13.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w24_ms_13.pdf"
+        },
+        "ms_pages": [
+          8
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 8,
+        "rect": [
+          20,
+          76.66,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "3(a)",
+          "3(b)",
+          "3(c)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "session": "w24",
+    "variants": [
+      "12"
+    ],
+    "question": 3,
+    "qp_pages": [
+      6,
+      7
+    ],
+    "marks": 10,
+    "topic_en": "Quartic symmetric sums and power sums",
+    "topic_zh": "四次方程对称式；四、五次幂和",
+    "note": "",
+    "sources": [
+      {
+        "variant": "12",
+        "qp": {
+          "file_name": "9231_w24_qp_12.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w24_ms_12.pdf"
+        },
+        "ms_pages": [
+          7
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 7,
+        "rect": [
+          20,
+          76.66,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "3(a)",
+          "3(b)",
+          "3(c)(i)",
+          "3(c)(ii)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "session": "s25",
+    "variants": [
+      "11",
+      "12"
+    ],
+    "question": 2,
+    "qp_pages": [
+      4,
+      5
+    ],
+    "marks": 7,
+    "topic_en": "Cubed roots minus one; second and third power sums",
+    "topic_zh": "三次方减一的新根；二、三次幂和",
+    "note": "",
+    "sources": [
+      {
+        "variant": "11",
+        "qp": {
+          "file_name": "9231_s25_qp_11.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s25_ms_11.pdf"
+        },
+        "ms_pages": [
+          10
+        ]
+      },
+      {
+        "variant": "12",
+        "qp": {
+          "file_name": "9231_s25_qp_12.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s25_ms_12.pdf"
+        },
+        "ms_pages": [
+          10
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 10,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "2(a)",
+          "2(b)",
+          "2(c)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "session": "s25",
+    "variants": [
+      "13"
+    ],
+    "question": 3,
+    "qp_pages": [
+      6,
+      7
+    ],
+    "marks": 9,
+    "topic_en": "Quartic power sums; finite summation",
+    "topic_zh": "四次方程幂和；有限数列求和",
+    "note": "Cross-topic: summation of series (part c, 5 marks).",
+    "sources": [
+      {
+        "variant": "13",
+        "qp": {
+          "file_name": "9231_s25_qp_13.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s25_ms_13.pdf"
+        },
+        "ms_pages": [
+          11,
+          12
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 11,
+        "rect": [
+          20,
+          309.87,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "3(a)",
+          "3(b)"
+        ]
+      },
+      {
+        "page": 12,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          312.31
+        ],
+        "labels": [
+          "3(c)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "session": "s25",
+    "variants": [
+      "14"
+    ],
+    "question": 4,
+    "qp_pages": [
+      8,
+      9
+    ],
+    "marks": 10,
+    "topic_en": "Singular determinant; symmetric sums; coefficients",
+    "topic_zh": "奇异矩阵行列式；对称式；求系数",
+    "note": "Cross-topic: matrices (part a, 4 marks).",
+    "sources": [
+      {
+        "variant": "14",
+        "qp": {
+          "file_name": "9231_s25_qp_14.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s25_ms_14.pdf"
+        },
+        "ms_pages": [
+          12
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 12,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          319.39
+        ],
+        "labels": [
+          "4(a)",
+          "4(b)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T08",
+    "session": "w25",
+    "variants": [
+      "11",
+      "13"
+    ],
+    "question": 4,
+    "qp_pages": [
+      8,
+      9
+    ],
+    "marks": 8,
+    "topic_en": "Linear root transformation; power-sum recurrence",
+    "topic_zh": "根的线性变换；幂和递推",
+    "note": "",
+    "sources": [
+      {
+        "variant": "11",
+        "qp": {
+          "file_name": "9231_w25_qp_11.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w25_ms_11.pdf"
+        },
+        "ms_pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "variant": "13",
+        "qp": {
+          "file_name": "9231_w25_qp_13.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w25_ms_13.pdf"
+        },
+        "ms_pages": [
+          11,
+          12
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 11,
+        "rect": [
+          20,
+          392.15,
+          821.5999755859375,
+          549
+        ],
+        "labels": [
+          "4(a)"
+        ]
+      },
+      {
+        "page": 12,
+        "rect": [
+          20,
+          76.52,
+          821.5999755859375,
+          281.4
+        ],
+        "labels": [
+          "4(b)",
+          "4(c)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T09",
+    "session": "w25",
+    "variants": [
+      "12"
+    ],
+    "question": 2,
+    "qp_pages": [
+      4,
+      5
+    ],
+    "marks": 8,
+    "topic_en": "Recover cubic coefficients from power sums",
+    "topic_zh": "由一次、二次和四次幂和反求系数",
+    "note": "",
+    "sources": [
+      {
+        "variant": "12",
+        "qp": {
+          "file_name": "9231_w25_qp_12.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w25_ms_12.pdf"
+        },
+        "ms_pages": [
+          10
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 10,
+        "rect": [
+          20,
+          76.52,
+          821.5999755859375,
+          549
+        ],
+        "labels": [
+          "2(a)",
+          "2(b)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "session": "w25",
+    "variants": [
+      "14"
+    ],
+    "question": 2,
+    "qp_pages": [
+      4,
+      5
+    ],
+    "marks": 9,
+    "topic_en": "Reciprocal pair of roots; coefficient relations",
+    "topic_zh": "一对互为倒数的根；系数关系",
+    "note": "",
+    "sources": [
+      {
+        "variant": "14",
+        "qp": {
+          "file_name": "9231_w25_qp_14.pdf"
+        },
+        "ms": {
+          "file_name": "9231_w25_ms_14.pdf"
+        },
+        "ms_pages": [
+          9,
+          10
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 9,
+        "rect": [
+          20,
+          311.22,
+          821.5999755859375,
+          549
+        ],
+        "labels": [
+          "2(a)"
+        ]
+      },
+      {
+        "page": 10,
+        "rect": [
+          20,
+          76.52,
+          821.5999755859375,
+          549
+        ],
+        "labels": [
+          "2(b)",
+          "2(c)(i)",
+          "2(c)(ii)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T11",
+    "session": "s26",
+    "variants": [
+      "11",
+      "12"
+    ],
+    "question": 4,
+    "qp_pages": [
+      8,
+      9
+    ],
+    "marks": 10,
+    "topic_en": "Reciprocal-square roots; higher power sums",
+    "topic_zh": "倒数平方新根；四、六、八次倒数幂和",
+    "note": "",
+    "sources": [
+      {
+        "variant": "11",
+        "qp": {
+          "file_name": "9231_s26_qp_11.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s26_ms_11.pdf"
+        },
+        "ms_pages": [
+          13,
+          14
+        ]
+      },
+      {
+        "variant": "12",
+        "qp": {
+          "file_name": "9231_s26_qp_12.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s26_ms_12.pdf"
+        },
+        "ms_pages": [
+          13,
+          14
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 13,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "4(a)"
+        ]
+      },
+      {
+        "page": 14,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "4(b)",
+          "4(c)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T12",
+    "session": "s26",
+    "variants": [
+      "13"
+    ],
+    "question": 1,
+    "qp_pages": [
+      2,
+      3
+    ],
+    "marks": 7,
+    "topic_en": "Coefficients from root sums, squares and reciprocals",
+    "topic_zh": "已知根的和、平方和与倒数和求系数",
+    "note": "",
+    "sources": [
+      {
+        "variant": "13",
+        "qp": {
+          "file_name": "9231_s26_qp_13.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s26_ms_13.pdf"
+        },
+        "ms_pages": [
+          9
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 9,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "1(a)",
+          "1(b)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T13",
+    "session": "s26",
+    "variants": [
+      "14"
+    ],
+    "question": 2,
+    "qp_pages": [
+      4
+    ],
+    "marks": 7,
+    "topic_en": "Reciprocal-cube roots of a quartic",
+    "topic_zh": "四次方程倒数三次方新根；倒数六次幂和",
+    "note": "",
+    "sources": [
+      {
+        "variant": "14",
+        "qp": {
+          "file_name": "9231_s26_qp_14.pdf"
+        },
+        "ms": {
+          "file_name": "9231_s26_ms_14.pdf"
+        },
+        "ms_pages": [
+          11,
+          12
+        ]
+      }
+    ],
+    "ms_clips": [
+      {
+        "page": 11,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "2(a)"
+        ]
+      },
+      {
+        "page": 12,
+        "rect": [
+          20,
+          76.54,
+          821.9199829101562,
+          549
+        ],
+        "labels": [
+          "2(a)",
+          "2(b)"
+        ]
+      }
+    ]
+  }
+]

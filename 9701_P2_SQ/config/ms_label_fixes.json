@@ -1,0 +1,15 @@
+{
+ "_note": "Official MS label typos, verified against QP order and marks. Keyed by MS file; page/y locate the printed label.",
+ "9701_s20_ms_22.pdf": [{"page": 10, "y": 105, "from": "4(b)(i)", "to": "4(b)(ii)"}, {"page": 12, "y": 134, "from": "5(b)(iii)", "to": "5(c)"}],
+ "9701_s20_ms_23.pdf": [{"page": 6, "y": 297, "from": "1(c)(ii)", "to": "1(c)(iii)"}],
+ "9701_m24_ms_22.pdf": [{"page": 10, "y": 80, "from": "4(c)(iv)", "to": "4(c)(iii)"}],
+ "9701_w23_ms_22.pdf": [{"page": 5, "y": 452, "from": "1(b)(i)(v)", "to": "1(b)(iv)"}],
+ "9701_w23_ms_21.pdf": [{"page": 13, "y": 320, "from": "4(a(i)", "to": "4(a)(i)"}],
+ "9701_w23_ms_23.pdf": [{"page": 13, "y": 320, "from": "4(a(i)", "to": "4(a)(i)"}],
+ "9701_w24_ms_21.pdf": [{"page": 5, "y": 325, "from": "1(c)", "to": "1(c)(i)"}],
+ "9701_w24_ms_23.pdf": [{"page": 5, "y": 325, "from": "1(c)", "to": "1(c)(i)"}],
+ "9701_w25_ms_21.pdf": [{"page": 11, "y": 143, "from": "4(a)(ii)", "to": "4(a)(iii)"}],
+ "9701_w25_ms_23.pdf": [{"page": 11, "y": 143, "from": "4(a)(ii)", "to": "4(a)(iii)"}],
+ "9701_s23_ms_21.pdf": [{"page": 7, "y": 81, "from": "1f(ii)", "to": "1(f)(ii)"}],
+ "9701_s26_ms_24.pdf": [{"page": 23, "y": 81, "from": "5f)", "to": "5(f)"}]
+}

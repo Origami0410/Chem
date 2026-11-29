@@ -1,0 +1,4 @@
+interface:
+  display_name: "真题分章整理·题号彩标版"
+  short_description: "完整保留专题题组与官方MS，在每个小题题号前加醒目重点或EXTRA彩标"
+  default_prompt: "使用 $compile-topic-pastpapers-marked，按指定章节整理真题；题号前用绿橙彩标区分重点与EXTRA，完整保留题干、作答空间及MS。"

@@ -1,0 +1,48 @@
+Q1 | Cobalt, rhodium, iridium: configuration, isotopes, Ar, hydrated RhCl3, but-2-ene isomers
+1(a)(i) 1.3
+1(a)(ii) 1.3
+1(a)(iii) 1.3
+1(b) 1.1
+1(c)(i) 2.1
+1(c)(ii) 22.2
+1(d)(i) 2.3
+1(d)(ii) 13.4
+1(d)(iii) 13.2
+1(d)(iv) 13.4
+Q2 | Chlorine: Group 17 trends, radical substitution, NaClO and disproportionation, CHCl3
+2(a)(i) 11.1
+2(a)(ii) 11.2
+2(a)(iii) 11.2
+2(a)(iv) 11.2
+2(b)(i) 13.2
+2(b)(ii) 14.1
+2(b)(iii) 14.1
+2(c)(i) 11.4
+2(c)(ii) 6.1
+2(c)(iii) 2.3
+2(c)(iv) 15.1
+Q3 | Group 14: structures, carbonates, ammonium carbonate acid-base, Si ionisation energies, hydrides, SiCl4
+3(a)(i) 4.2
+3(a)(ii) 4.2
+3(a)(iii) 3.3
+3(b)(i) 10.1
+3(b)(ii) 10.1
+3(b)(iii) 7.2
+3(c)(i) 1.4
+3(c)(ii) 1.4
+3(d)(i) 3.6
+3(d)(ii) 3.5
+3(e)(i) 9.2
+3(e)(ii) 9.2
+3(e)(iii) 4.2
+3(f) 9.3
+Q4 | Propanone: HCN mechanism, nitrile hydrolysis, reduction, tests, IR
+4(a)(i) 17.1
+4(a)(ii) 13.4
+4(b) 19.2
+4(c)(i) 17.1
+4(c)(ii) 13.1
+4(d) 17.1
+4(e) 17.1
+4(f)(i) 22.1
+4(f)(ii) 22.1
