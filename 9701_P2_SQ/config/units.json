@@ -1,0 +1,338 @@
+{
+ "1": {
+  "en": "Atomic structure",
+  "zh": "原子结构",
+  "subsections": {
+   "1.1": {
+    "en": "Particles in the atom and atomic radius",
+    "zh": "原子中的粒子与原子半径"
+   },
+   "1.2": {
+    "en": "Isotopes",
+    "zh": "同位素"
+   },
+   "1.3": {
+    "en": "Electrons, energy levels and atomic orbitals",
+    "zh": "电子、能级与原子轨道"
+   },
+   "1.4": {
+    "en": "Ionisation energy",
+    "zh": "电离能"
+   }
+  }
+ },
+ "2": {
+  "en": "Atoms, molecules and stoichiometry",
+  "zh": "原子、分子与化学计量",
+  "subsections": {
+   "2.1": {
+    "en": "Relative masses of atoms and molecules",
+    "zh": "相对原子/分子质量"
+   },
+   "2.2": {
+    "en": "The mole and the Avogadro constant",
+    "zh": "摩尔与阿伏伽德罗常数"
+   },
+   "2.3": {
+    "en": "Formulas and equations",
+    "zh": "化学式与方程式"
+   },
+   "2.4": {
+    "en": "Reacting masses and volumes",
+    "zh": "反应质量与体积计算"
+   }
+  }
+ },
+ "3": {
+  "en": "Chemical bonding",
+  "zh": "化学键",
+  "subsections": {
+   "3.1": {
+    "en": "Electronegativity and bonding",
+    "zh": "电负性与成键"
+   },
+   "3.2": {
+    "en": "Ionic bonding",
+    "zh": "离子键"
+   },
+   "3.3": {
+    "en": "Metallic bonding",
+    "zh": "金属键"
+   },
+   "3.4": {
+    "en": "Covalent and coordinate bonding",
+    "zh": "共价键与配位键"
+   },
+   "3.5": {
+    "en": "Shapes of molecules",
+    "zh": "分子形状"
+   },
+   "3.6": {
+    "en": "Intermolecular forces and bond properties",
+    "zh": "分子间作用力与键的性质"
+   },
+   "3.7": {
+    "en": "Dot-and-cross diagrams",
+    "zh": "点叉图"
+   }
+  }
+ },
+ "4": {
+  "en": "States of matter",
+  "zh": "物质状态",
+  "subsections": {
+   "4.1": {
+    "en": "The gaseous state and pV = nRT",
+    "zh": "气态与理想气体"
+   },
+   "4.2": {
+    "en": "Bonding and structure",
+    "zh": "晶体结构与物理性质"
+   }
+  }
+ },
+ "5": {
+  "en": "Chemical energetics",
+  "zh": "化学能量学",
+  "subsections": {
+   "5.1": {
+    "en": "Enthalpy change",
+    "zh": "焓变"
+   },
+   "5.2": {
+    "en": "Hess's law",
+    "zh": "盖斯定律"
+   }
+  }
+ },
+ "6": {
+  "en": "Electrochemistry",
+  "zh": "电化学",
+  "subsections": {
+   "6.1": {
+    "en": "Redox processes and oxidation numbers",
+    "zh": "氧化还原与氧化数"
+   }
+  }
+ },
+ "7": {
+  "en": "Equilibria",
+  "zh": "化学平衡",
+  "subsections": {
+   "7.1": {
+    "en": "Chemical equilibria",
+    "zh": "化学平衡"
+   },
+   "7.2": {
+    "en": "Brønsted–Lowry acids and bases",
+    "zh": "布朗斯特-劳里酸碱"
+   }
+  }
+ },
+ "8": {
+  "en": "Reaction kinetics",
+  "zh": "反应动力学",
+  "subsections": {
+   "8.1": {
+    "en": "Rate of reaction",
+    "zh": "反应速率"
+   },
+   "8.2": {
+    "en": "Temperature and activation energy",
+    "zh": "温度与活化能"
+   },
+   "8.3": {
+    "en": "Homogeneous and heterogeneous catalysts",
+    "zh": "均相与多相催化剂"
+   }
+  }
+ },
+ "9": {
+  "en": "The Periodic Table: chemical periodicity",
+  "zh": "元素周期性",
+  "subsections": {
+   "9.1": {
+    "en": "Physical properties across Period 3",
+    "zh": "第三周期物理性质"
+   },
+   "9.2": {
+    "en": "Chemical properties across Period 3",
+    "zh": "第三周期化学性质"
+   },
+   "9.3": {
+    "en": "Periodicity of other elements",
+    "zh": "其他元素的周期性"
+   }
+  }
+ },
+ "10": {
+  "en": "Group 2",
+  "zh": "第2族",
+  "subsections": {
+   "10.1": {
+    "en": "Group 2 metals and their compounds",
+    "zh": "第2族金属及其化合物"
+   }
+  }
+ },
+ "11": {
+  "en": "Group 17",
+  "zh": "第17族",
+  "subsections": {
+   "11.1": {
+    "en": "Physical properties of the halogens",
+    "zh": "卤素的物理性质"
+   },
+   "11.2": {
+    "en": "Halogens and hydrogen halides",
+    "zh": "卤素与卤化氢"
+   },
+   "11.3": {
+    "en": "Reactions of halide ions",
+    "zh": "卤离子的反应"
+   },
+   "11.4": {
+    "en": "Reactions of chlorine",
+    "zh": "氯气的反应"
+   }
+  }
+ },
+ "12": {
+  "en": "Nitrogen and sulfur",
+  "zh": "氮和硫",
+  "subsections": {
+   "12.1": {
+    "en": "Nitrogen and sulfur",
+    "zh": "氮与硫"
+   }
+  }
+ },
+ "13": {
+  "en": "An introduction to AS Level organic chemistry",
+  "zh": "有机化学导论",
+  "subsections": {
+   "13.1": {
+    "en": "Formulas, functional groups and naming",
+    "zh": "化学式、官能团与命名"
+   },
+   "13.2": {
+    "en": "Characteristic organic reactions",
+    "zh": "有机反应类型与术语"
+   },
+   "13.3": {
+    "en": "Shapes; sigma and pi bonds",
+    "zh": "有机分子形状与σ/π键"
+   },
+   "13.4": {
+    "en": "Isomerism",
+    "zh": "同分异构"
+   }
+  }
+ },
+ "14": {
+  "en": "Hydrocarbons",
+  "zh": "烃",
+  "subsections": {
+   "14.1": {
+    "en": "Alkanes",
+    "zh": "烷烃"
+   },
+   "14.2": {
+    "en": "Alkenes",
+    "zh": "烯烃"
+   }
+  }
+ },
+ "15": {
+  "en": "Halogen compounds",
+  "zh": "卤代化合物",
+  "subsections": {
+   "15.1": {
+    "en": "Halogenoalkanes",
+    "zh": "卤代烷"
+   }
+  }
+ },
+ "16": {
+  "en": "Hydroxy compounds",
+  "zh": "羟基化合物",
+  "subsections": {
+   "16.1": {
+    "en": "Alcohols",
+    "zh": "醇"
+   }
+  }
+ },
+ "17": {
+  "en": "Carbonyl compounds",
+  "zh": "羰基化合物",
+  "subsections": {
+   "17.1": {
+    "en": "Aldehydes and ketones",
+    "zh": "醛与酮"
+   }
+  }
+ },
+ "18": {
+  "en": "Carboxylic acids and derivatives",
+  "zh": "羧酸及其衍生物",
+  "subsections": {
+   "18.1": {
+    "en": "Carboxylic acids",
+    "zh": "羧酸"
+   },
+   "18.2": {
+    "en": "Esters",
+    "zh": "酯"
+   }
+  }
+ },
+ "19": {
+  "en": "Nitrogen compounds",
+  "zh": "含氮化合物",
+  "subsections": {
+   "19.1": {
+    "en": "Primary amines",
+    "zh": "伯胺"
+   },
+   "19.2": {
+    "en": "Nitriles and hydroxynitriles",
+    "zh": "腈与羟基腈"
+   }
+  }
+ },
+ "20": {
+  "en": "Polymerisation",
+  "zh": "聚合",
+  "subsections": {
+   "20.1": {
+    "en": "Addition polymerisation",
+    "zh": "加聚"
+   }
+  }
+ },
+ "21": {
+  "en": "Organic synthesis",
+  "zh": "有机合成",
+  "subsections": {
+   "21.1": {
+    "en": "Organic synthesis and functional-group tests",
+    "zh": "有机合成与官能团鉴别"
+   }
+  }
+ },
+ "22": {
+  "en": "Analytical techniques",
+  "zh": "分析技术",
+  "subsections": {
+   "22.1": {
+    "en": "Infrared spectroscopy",
+    "zh": "红外光谱"
+   },
+   "22.2": {
+    "en": "Mass spectrometry",
+    "zh": "质谱"
+   }
+  }
+ }
+}

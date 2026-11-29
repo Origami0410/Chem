@@ -1,0 +1,59 @@
+{
+ "book_base": "9701_P2_SQ_by_Unit",
+ "period": "2020-2026",
+ "package_name": "CAIE_9701_P2_SQ_by_Unit_2020-2026",
+ "board_kicker": "CAMBRIDGE INTERNATIONAL AS &amp; A LEVEL",
+ "title_html": "Paper 2 structured<br/>questions by unit",
+ "title_text": "Paper 2 structured questions by unit",
+ "subtitle_html": "Chemistry 9701<br/>Paper 2 | 2020-2026",
+ "course_code": "9701",
+ "course_label": "CAIE 9701",
+ "paper_label": "Paper 2",
+ "unit_label": "Units 1-22",
+ "checked_at": "2026-11-29",
+ "checked_label": "29 November 2026",
+ "sessions": {
+  "m20": "2020 Feb/March",
+  "s20": "2020 May/June",
+  "w20": "2020 Oct/Nov",
+  "m21": "2021 Feb/March",
+  "s21": "2021 May/June",
+  "w21": "2021 Oct/Nov",
+  "m22": "2022 Feb/March",
+  "s22": "2022 May/June",
+  "w22": "2022 Oct/Nov",
+  "m23": "2023 Feb/March",
+  "s23": "2023 May/June",
+  "w23": "2023 Oct/Nov",
+  "m24": "2024 Feb/March",
+  "s24": "2024 May/June",
+  "w24": "2024 Oct/Nov",
+  "m25": "2025 Feb/March",
+  "s25": "2025 May/June",
+  "w25": "2025 Oct/Nov",
+  "m26": "2026 Feb/March",
+  "s26": "2026 May/June"
+ },
+ "coverage_html": "Feb/March, May/June and Oct/Nov 2020-2025; Feb/March and May/June 2026. All 49 publicly listed Paper 2 variants (21-24) were reviewed part by part; Oct/Nov 2026 is not yet available.",
+ "copyright_label": "Cambridge University Press & Assessment / UCLES",
+ "source_label": "PapaCambridge",
+ "attribution_html": "Original questions and marking content: Cambridge University Press &amp; Assessment / UCLES. Source files retrieved from PapaCambridge. This is an independently prepared topic index; unit codes are an independent classification, not Cambridge's.",
+ "scope_html": "Units and subsection codes follow the 2025-2027 syllabus (same AS numbering as 2022-2024). 2020-2021 papers were set on the 2019-2021 syllabus and are mapped onto the current units by content. Each question appears once, in the unit with the largest share of its marks (ties go to the lower unit number).",
+ "ms_header_rect": [
+  62,
+  49,
+  781,
+  75
+ ],
+ "html_title": "CAIE 9701 Paper 2 结构题分单元整理（2020–2026）",
+ "references": [
+  {
+   "title": "官方考纲 2025–2027",
+   "url": "https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf"
+  },
+  {
+   "title": "原卷下载目录",
+   "url": "https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-chemistry-9701"
+  }
+ ]
+}

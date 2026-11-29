@@ -63,6 +63,8 @@ def parse(path):
         below = [y for y in ys if y >= head[3] - .5]
         if not above or not below:
             continue
+        while len(below) > 1 and below[1] - below[0] < 8:   # double rule under the header row
+            below = below[1:]
         seg = [h for h in hs if abs(h[2] - below[0]) < 1.3]
         left = min(h[0] for h in seg)
         right = max(h[1] for h in seg)
@@ -81,8 +83,17 @@ def parse(path):
                 elif t not in ('',):
                     labels.append({'label': t, 'q': None, 'rect': [round(v, 2) for v in w[:4]], 'odd': True})
         body_rows = [y for y in long_h if y >= below[0] - .5]
+        # a second table (new question) can start lower on the same page with its own header row
+        subheaders = []
+        for h2 in heads:
+            if h2[1] > head[3] + 5 and {'Answer'} <= {w[4] for w in words if abs(w[1] - h2[1]) < 3}:
+                tops = [y for y in ys if y <= h2[1] + .5]
+                bots = [y for y in ys if y >= h2[3] - .5]
+                if tops and bots:
+                    subheaders.append([round(tops[-1], 2), round(bots[0], 2)])
         pages.append({'page': pn + 1, 'size': [page.rect.width, page.rect.height], 'header': header,
-                      'rows': body_rows, 'left': left, 'right': right, 'qcol_right': qcol_right, 'labels': labels})
+                      'rows': body_rows, 'left': left, 'right': right, 'qcol_right': qcol_right, 'labels': labels,
+                      'subheaders': subheaders})
     fixes = json.loads((Path(__file__).resolve().parent.parent / 'config' / 'ms_label_fixes.json').read_text()).get(Path(path).name, [])
     for fx in fixes:
         hit = [l for pg in pages if pg['page'] == fx['page'] for l in pg['labels'] if l['label'] == fx['from'] and abs(l['rect'][1] - fx['y']) < 3]
@@ -111,8 +122,12 @@ def regions(ms):
         for l in labs:
             if not segs or segs[-1][0] != l['q']:
                 segs.append((l['q'], row_top(l['rect'][1])))
+        stops = [t for t, _ in pg.get('subheaders', [])]
         for i, (q, y0) in enumerate(segs):
             y1 = segs[i + 1][1] if i + 1 < len(segs) else bottom
+            for t in stops:
+                if y0 + 1 < t < y1 + .5:   # end at the previous table's own bottom rule, before the new header
+                    y1 = max([r for r in rows if y0 + 1 < r < t - 2] or [t])
             if y1 - y0 > 4:
                 out.setdefault(q, []).append([pg['page'], round(y0, 2), round(y1, 2)])
         if segs:
