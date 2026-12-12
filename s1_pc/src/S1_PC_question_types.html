@@ -44,6 +44,15 @@ tr { break-inside: avoid; }
 .part-title { font-weight: 700; color: #2f5d9e; margin-top: 4pt !important; }
 .pb { break-before: page; }
 .mono { font-family: 'DejaVu Sans Mono', monospace; font-size: 9.5pt; }
+.sum { border: 0.8pt solid #9db8de; border-left: 4pt solid #3d6db5; background: #eef4fc; padding: 4pt 9pt 4pt 9pt;
+  margin: 3pt 0 6pt 0; break-inside: avoid; font-size: 10pt; line-height: 1.55; }
+.sum { position: relative; padding-left: 42pt !important; }
+.sum .t { position: absolute; left: 8pt; top: 4.5pt; font-family: 'Liberation Sans', 'Noto Sans SC', sans-serif; font-weight: 700; font-size: 9pt;
+  color: #fff; background: #3d6db5; border-radius: 2pt; padding: 0 3pt; line-height: 1.5; }
+.sum .r { display: flex; gap: 6pt; }
+.sum .k { flex: 0 0 auto; min-width: 30pt; font-family: 'Liberation Sans', 'Noto Sans SC', sans-serif; font-weight: 700; font-size: 9pt; color: #3d6db5; padding-top: 0.6pt; }
+.sum .v { flex: 1 1 auto; }
+h3 + .sum { break-before: avoid; }
 </style>
 </head>
 <body>
@@ -55,6 +64,7 @@ tr { break-inside: avoid; }
 <tr><td><b>T001–T038</b></td><td>新 QP/MS 册编号（2020–2023 只含 /52；2024–2026 含 /51 /52 /53 /55 全部卷别）。</td></tr>
 <tr><td><b>【全】【U5】【概】</b></td><td>你做手写练习的旧册编号，写在括号里，方便回去对照手写。完整对照表见附录 B。</td></tr>
 <tr><td><span class="x">✗</span> / <span class="ok">✓</span> / <span class="todo">未做</span></td><td>你做错过（已订正）/ 你的做法正确，本文直接采用 / 手写册里还没作答。<span class="star">★</span> = 高频或重点。</td></tr>
+<tr><td><b>速记</b></td><td>每一类开头的蓝框是一两行的速记，熟悉的题型只看蓝框就能复习；需要细节再往下读。</td></tr>
 <tr><td><b>方法排序</b></td><td>一题多解时，你用过且正确的方法放在前面，MS 的其他方法放在“MS 另解”里。</td></tr>
 </table>
 
@@ -110,16 +120,18 @@ tr { break-inside: avoid; }
 <h2>一、排列（Arrangements）</h2>
 
 <h3>1. 基础排列（有重复就除）</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">公式</span><span class="v"><b>n!/(a!·b!·…)</b>，每组相同的各除一次</span></div><div class="r"><span class="k">注意</span><span class="v">只看颜色时同色算相同；答案写精确整数</span></div></div>
+
 <p class="src"><b>出处：</b>T003(a) T007(a) T011(a) T012(a) T014(a) T015(a) T016(a) T027(a) T031(a) T033(a) T034(a)，几乎都是 1–2 分</p>
 <ul>
-<li>n 个里有 a 个相同、b 个相同…… → <b>n!/(a!·b!·…)</b></li>
 <li>只看颜色时同色相同：T007(a) 10 本书 3 蓝 2 红 2 黄 → <b>10!/(3!2!2!) = 151200</b></li>
 <li>数字同理：1, 2, 2, 3, 4, 4, 4, 5 → <b>8!/(2!3!) = 3360</b></li>
 <li>例：CATERPILLAR 11!/(2!2!2!) = 4989600；REGENERATE 10!/(4!2!) = 75600；SEYCHELLES 10!/(2!3!2!) = 151200</li>
-<li>MS 写明 “Exact answer only”，要算出准确整数。</li>
 </ul>
 
 <h3>2. 两端固定 / 指定位置</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">先排两端，再排中间（中间照常除重复）</span></div><div class="r"><span class="k">注意</span><span class="v">两端是相同字母 → 不乘；两端从一类人里选 → <b>5P2</b>；两端固定后，其他条件只在中间算</span></div></div>
+
 <p class="src"><b>出处：</b>T002(a) T010(a) T004(c)；作为前提条件出现在 T003(b) T011(b) T012(b) T014(b) T016(b) T018(a) T021(b) T024(b) T029(b) T030(b) T034(c) T037(a)</p>
 <ul>
 <li><b>两端放相同字母：</b>先把两端拿走，剩下的照常排、照常除重复。
@@ -131,9 +143,10 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>3. 相邻 → 捆绑（block）</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">捆成 1 个单位 → <b>单位数! × 块内排列</b></span></div><div class="r"><span class="k">注意</span><span class="v">块内是人或不同字母要乘，相同字母不乘；两类各成一块 ×2，三类 ×3!</span></div></div>
+
 <p class="src"><b>出处：</b>T004(c) T005(a) T006(b) T013(b) T019(b) T028(a) T030(a)，并作为条件出现在第 4、5、9 类</p>
 <ul>
-<li>必须相邻的看成一个单位，和其他单位一起排；<b>block 内部：</b>人或不同字母 × 内部排列，相同字母不乘。</li>
 <li><b>两类人各自站在一起：</b>男块、女块左右 2 种。T006(b)：<b>6! × 4! × 2 = 34560</b> <span class="ok">✓</span>（你分“男在左 / 男在右”两种相加，等价于 ×2）；T019(b)：7! × 4! × 2 = 241920 <span class="todo">未做</span></li>
 <li><b>三类人各自站在一起：</b>3 个块再排 3!。T013(b)：<b>2! × 3! × 4! × 3! = 1728</b> <span class="ok">✓</span></li>
 <li><b>两个 block：</b>ALLIGATOR 的 AA、LL 各自相邻 → 7 个单位 AA, LL, I, G, T, O, R 都不同：<b>7! = 5040</b> <span class="ok">✓</span></li>
@@ -141,6 +154,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>4. 两个不相邻 <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v"><b>总数 − 两个捆在一起</b>（两项都保留其他条件）</span></div><div class="r"><span class="k">另解</span><span class="v">插空：其余 k 个先排，相同的两个用 (k+1)C2，不同的人用 (k+1)P2</span></div></div>
+
 <p class="src"><b>出处：</b>T002(b) T003(b) T005(a) T007(b) T010(b) T012(b) T019(a) T024(a) T025(a) T026(c) T029(b) T030(b) T035(a) T037(a)</p>
 <div class="box you"><div class="t">方法一：总数 − 相邻（你的做法，以上做过的题全部做对）</div>
 先处理其他条件（两端固定 / 另一个 block），算“无限制”，再减去“这两个也捆在一起”。减去的那一项里，<b>其他条件要照样保留</b>。
@@ -161,6 +176,8 @@ tr { break-inside: avoid; }
 <p class="src"><b>其余题目答案：</b>T007(b) 8!/(2!2!) − 7!/2! = 7560；T024(a) 7!/2! − 6! = 1800；T025(a) 7!/2! − 6! = 1800；T029(b) 7!/2! − 6! = 1800；T030(b) 7!/(2!2!) − 6!/2! = 900；T035(a) 8!/2! − 7! = 15120；T037(a) 7!/2! − 6! = 1800</p>
 
 <h3>5. 重复字母 + not all together <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v"><b>总数 − 全部连在一起</b>（全连时 block 算 1 个单位，剩下的重复照除）</span></div><div class="r"><span class="k">注意</span><span class="v">not all together ≠ 互不相邻：两个连、一个分开是允许的</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ①；T009(a) T011(b) T014(b) T016(b) T021(b) T034(c) T038(b)</p>
 <ul>
 <li><b>用总数减去全部连在一起的情况</b>（你的做法 <span class="ok">✓</span>）。先固定两端，剩下的照常除重复；全连时把 block 当作一个单位。</li>
@@ -182,6 +199,8 @@ tr { break-inside: avoid; }
 三个都分开 + 恰好两个连在一起。RETRIEVES：中间 T, I, V, S 排 4!，三个 E 插 5 个空：都分开 5C3，两个连一个分开 5P2 → <b>4! × (5C3 + 5P2) = 24 × 30 = 720</b>（MS 写成 4! × 5C3 × 3）。RECORDERS：5C3 × 4! + 4C1 × 5! = 240 + 480 = 720。</div>
 
 <h3>6. 互不相邻（多个）/ 交替 / 至少隔 k 个 → 插空</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">先排其余 k 个，再插进 k+1 个空：相同 <b>(k+1)Cr</b>，不同 <b>(k+1)Pr</b></span></div><div class="r"><span class="k">注意</span><span class="v">两层各除各的重复；交替排列 ×2（两种开头）；至少隔 k 个 → 直接数位置</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ⑦；T013(c) T018(a) T029(a) T015(c) T038(c)</p>
 <ul>
 <li><b>先排没有限制的，再把不能相邻的插进空隙：</b>k 个单位有 k + 1 个空。
@@ -193,6 +212,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>7. 恰好隔 n 个 <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">公式</span><span class="v"><b>(N − n − 1) × 2 × (N − 2)!</b>：位置数 × 两端互换 × 其余排列</span></div><div class="r"><span class="k">注意</span><span class="v">两端相同不 ×2；其余有重复整体除；两端不同一定要 ×2（错过两次）</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ②；T007(c) T018(b) T020(d) T021(c) T024(b) T026(d)<span class="x">✗</span> T027(b)<span class="x">✗</span> T034(b) T035(b)；概率 T005(b) T025(b) T037(b)</p>
 <p><b>例子：</b>6 个人，A 和 B 之间恰好隔 2 个，A O O B O O</p>
 <p><b>方法一：位置法 → 2 × 4! × 3</b></p>
@@ -236,6 +257,8 @@ tr { break-inside: avoid; }
 </table>
 
 <h3>8. 至少 / 至多隔 n 个 → 按间隔分情况相加</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">对每个间隔 m 用第 7 类算一遍，<b>相加</b>：位置数 N − m − 1</span></div><div class="r"><span class="k">注意</span><span class="v">情况多时用补集：总数 − 不满足的间隔</span></div></div>
+
 <p class="src"><b>出处：</b>T031(b) <span class="ok">✓</span>、T009(b) <span class="todo">未做</span></p>
 <ul>
 <li><b>至多隔 2 个</b>（T031(b) ALGEBRAIC 的两个 A，你的做法 <span class="ok">✓</span>）：隔 0：AA 捆绑 8!；隔 1：[A _ A] 中间 7 种 × 7!；隔 2：[A _ _ A] 6 × 7!（= 7P2 × 6!）→ <b>8! + 7 × 7! + 6 × 7! = 7!(8 + 7 + 6) = 105840</b>。两个 A 相同，不 ×2。</li>
@@ -244,6 +267,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>9. 间隔 + 另一个 block → 用 block 法分里外 <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">[X _ _ X] 当 1 个单位（block 法）→ 另一个 block 分<b>在里面 / 在外面</b>两种相加</span></div><div class="r"><span class="k">注意</span><span class="v">先看 block 占几格、塞不塞得进中间；排的是单位，不会跨边界</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ⑥；T028(b)<span class="x">✗</span>〔【全】T019(b)〕、T033(c)<span class="x">✗</span>〔【U5】T08(c)〕、T015(b)<span class="x">✗</span>〔【U5】T03(b)〕</p>
 <p>先检查这个 block 塞不塞得进中间的空，再分“在里面 / 在外面”两种情况。它不可能横跨边界，因为边界的位置被两端的字母占着。</p>
 <ul>
@@ -265,6 +290,8 @@ tr { break-inside: avoid; }
 </ul></div>
 
 <h3>10. 两排 / 限定在某一排相邻</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">公式</span><span class="v">相邻一对在这一排的位置数 × 2 × 其余的人全排（前排 4 格 → 3 种：<b>3 × 2 × 8!</b>）</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ⑧；T006(c) <span class="ok">✓</span>〔【U5】T01(c)〕</p>
 <ul>
 <li>前排 4 个位置里，相邻的一对只有 3 种放法：<b>3 × 2 × 8! = 241920</b>（你的做法）</li>
@@ -272,6 +299,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>11. 首尾相同 / 不同 → 补集</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">公式</span><span class="v"><b>总数 − 首尾是同一个重复字母的各种情况</b>（HAPPINESS：− 首尾都是 P − 首尾都是 S）</span></div></div>
+
 <p class="src"><b>出处：</b>T033(b) <span class="ok">✓</span>〔【U5】T08(b)〕</p>
 <ul>
 <li>HAPPINESS 首尾字母不同 = 总数 − 首尾都是 P − 首尾都是 S：<b>90720 − 7!/2! − 7!/2! = 85680</b>（你的做法）</li>
@@ -279,6 +308,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>12. 组成数字</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">先放受限制的首位、末位，再放中间</span></div><div class="r"><span class="k">注意</span><span class="v">首位和末位抢同一批数字（如偶数）时要分类</span></div></div>
+
 <p class="src"><b>出处：</b>T023(a)(b) <span class="todo">未做</span>；数字的排列 T014(a)(b)</p>
 <ul>
 <li>先放限制最多的位：首位（&gt; 200 → 首位 ≥ 2）和末位（被 5 整除 → 末位 5；偶数 → 末位 2, 4, 6），再放中间。</li>
@@ -294,9 +325,10 @@ tr { break-inside: avoid; }
 <h2>二、选择（Selections）</h2>
 
 <h3>13. 指定的人必选 / 必不选</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">必选的先放进去，必不选的从池子里删掉，再从剩下的 <b>nCr</b></span></div></div>
+
 <p class="src"><b>出处：</b>T001 <span class="ok">✓</span>、T004(a) <span class="ok">✓</span>、T026(b) <span class="ok">✓</span>、T034(d) <span class="todo">未做</span></p>
 <ul>
-<li>先放必选的，从剩下的里选；必不选的直接从池子里删掉。</li>
 <li>T001：Saed 在车里、Ranuf 在大巴 → 从其余 38 人里选 4 人进车：<b>38C4 = 73815</b>（= 38C34 选大巴，MS 两种都给分）</li>
 <li>T004(a) 恰好 1 个成人：<b>5C1 × 7C4 = 175</b></li>
 <li>T026(b) 概率：3 个 Baker 孩子都入选 → <b>6C2 / 9C5 = 15/126 = 5/42</b></li>
@@ -304,9 +336,10 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>14. 按类别人数：恰好 / 至少 / 至多 → 列表 <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">列人数表：<b>行内乘，行间加</b></span></div><div class="r"><span class="k">注意</span><span class="v">人都不同，不能用 fixed 法；行少时可用补集</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ①；T004(b) T006(a)<span class="x">✗</span> T013(a) T017(a) T032(a)(b) T036 T038(a)；概率 T008 T020(a) T022(a)</p>
 <ul>
-<li><b>同一种情况内部用乘，不同情况之间用加：</b>6C2·4C3 + 6C3·4C2 + 6C4·4C1</li>
 <li>“至少 / 至多 / 多于”都先列人数组合表，再逐行相加；需要的行少时可以用补集（T008：1 − (1M3W + 0M4W)/12C4）。</li>
 <li>人都是不同的，<b>不能用 fixed 法</b>：T004(b) 写 3C2 × 4C1 × 9C2 = 432 会把同一队算多次（你的红笔：“此时不可 fixed 法”）。</li>
 <li>你在【U5】T01(a) 把乘写成了加（6C2 + 4C3 …），得 64，应为 240 <span class="x">✗</span>。</li>
@@ -327,10 +360,11 @@ tr { break-inside: avoid; }
 </table>
 
 <h3>15. 从有重复字母的单词里选：列表法与 Fixed 法 <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">列表法</span><span class="v">按每种重复字母各取几个列表，其余从不重复的字母里选</span></div><div class="r"><span class="k">Fixed 法</span><span class="v">固定的是相同字母，且固定后池子无重复 → 直接 <b>nCr</b></span></div><div class="r"><span class="k">扩展</span><span class="v">只剩一种重复 → 按它再拿 0/1/2 个分；“至多一个” → 先拿掉一个</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ②；T003(c) T005(c)<span class="x">✗</span> T010(c) T012(c) T018(c) T024(c) T028(c) T007(d)</p>
 <h4>方法一：列表法（你最常用 <span class="ok">✓</span>）</h4>
 <ul>
-<li>按“每种重复字母各取几个”列表，其余从不重复的字母里选，逐行相加。</li>
 <li>SUMMERTIME 选 4，≥1 M，恰好 1 E：M/E/SURTI → (1,1,2) 5C2 = 10，(2,1,1) 5，(3,1,0) 1 → <b>16</b> <span class="ok">✓</span></li>
 <li>DELIVERED 选 5，≥1 D，≥1 E：D(1–2) × E(1–3)，其余 LIVR → 4 + 6 + 4 + 6 + 4 + 1 = <b>25</b></li>
 <li>ALLIGATOR 选 5，≥1 A，≤1 L：(1A,0L)5 + (1A,1L)10 + (2A,0L)10 + (2A,1L)10 = <b>35</b> <span class="ok">✓</span></li>
@@ -362,6 +396,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>16. “个数关系”条件 → 正面列表</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">直接列出每种个数组合；补集反而要多列一次表</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ⑩；T012(c) <span class="ok">✓</span>（第二次做对）</p>
 <ul>
 <li>CROCODILE 选 4，C 的个数 ≠ O 的个数：直接列 C/O 的个数组合：(0,1)10 + (0,2)10 + (1,0)10 + (1,2)5 + (2,0)10 + (2,1)5 = <b>50</b></li>
@@ -375,6 +411,8 @@ tr { break-inside: avoid; }
 大小不同 → 不除；有名字 → 不除；大小相同又没名字 → ÷k!。</div>
 
 <h3>17. 大小不同的组 → 连乘，不除</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">公式</span><span class="v"><b>nCa × (n−a)Cb × …</b>，组大小不同 → 不除</span></div></div>
+
 <p class="src"><b>出处：</b>T022(b) <span class="ok">✓</span>、T026(a) <span class="ok">✓</span>、T019(c) <span class="todo">未做</span></p>
 <ul>
 <li>13 人分成 6、4、3：<b>13C6 × 7C4 × 3C3 = 60060</b>（= 13!/(6!4!3!)）（你的红笔：“要除吗？→ 不除”）</li>
@@ -383,6 +421,8 @@ tr { break-inside: avoid; }
 </ul>
 
 <h3>18. 组有名字 → 不除；带限制用补集</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">组有名字 → 不除；“每组至少…”用补集：哪一组 ×3，其余用 nCr 已分好，<b>不再 ×2</b></span></div><div class="r"><span class="k">注意</span><span class="v">容斥要把同时发生的加回来；darts 题有全女组时必有全男组，MS 也接受只减全男组</span></div></div>
+
 <p class="src"><b>出处：</b>T020(b) <span class="ok">✓</span>、T020(c) <span class="x">✗</span>〔【U5】T13(c)〕、T017(b) <span class="todo">未做</span></p>
 <ul>
 <li>T020(b) 12 人选 3 队各 4 人去不同城镇：<b>12C4 × 8C4 × 4C4 = 34650</b></li>
@@ -401,6 +441,8 @@ Method 4：有全女队时，剩下 7 男 1 女分成两队，必有一队全男
 Method 1：正面列每队男女人数：{3M1W, 3M1W, 1M3W} 与 {3M1W, 2M2W, 2M2W} 两种结构，各 ×3!/2! 分配给三个城镇：8400 + 18900 = 27300。</div>
 
 <h3>19. 大小相同且没有名字 → ÷k!；字母分组</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">分人：连乘后 <b>÷k!</b>；分字母：相同字母不区分，按特殊字母在哪组分情况</span></div><div class="r"><span class="k">注意</span><span class="v">CROCODILE 按 MS 写 80</span></div></div>
+
 <p class="src"><b>出处：</b>T012(d) <span class="x">✗</span>〔【全】T012(d)〕</p>
 <ul>
 <li><b>分人</b>（都不同）成大小相同的无名组：先连乘再 ÷k!。例：9 人分成 3 组各 3 人：9C3 × 6C3 × 3C3 / 3! = 280。</li>
@@ -421,6 +463,8 @@ Method 1：正面列每队男女人数：{3M1W, 3M1W, 1M3W} 与 {3M1W, 2M2W, 2M2
 <p class="note">注：逐个枚举的话，不同的分法其实是 65 种：MS 第二行 5C2 × 3C2 = 30 把两个含 C 的组当成了有区别的组（应为 15）。但给分以 MS 为准，考试按上表写、答 80。这种“字母等大分组”在 38 题里只出现过这一次。</p>
 
 <h3>20. 字母分组 + 必须在一起（大小不同的组）</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">按每个 block 在哪一组列表，其余不同的字母补满</span></div></div>
+
 <p class="src"><b>出处：</b>T025(c) <span class="todo">未做</span></p>
 <ul>
 <li>CANADIANS 分成 4、3、2 三组，AAA 在同一组、NN 在同一组；其余 C, D, I, S 各不相同。按 AAA、NN 分别在哪一组列表：</li>
@@ -435,9 +479,10 @@ Method 1：正面列每队男女人数：{3M1W, 3M1W, 1M3W} 与 {3M1W, 2M2W, 2M2
 </table>
 
 <h3>21. 随机分组的概率 → 固定那几个，剩下的填空</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">分母 = 无限制分组数；分子 = 指定的几个放进每个可能的组再补满，<b>相加</b></span></div><div class="r"><span class="k">注意</span><span class="v">字母一律当 distinct</span></div></div>
+
 <p class="src"><b>出处：</b>T016(c) <span class="ok">✓</span>、T033(d) <span class="ok">✓</span>、T019(d) <span class="todo">未做</span></p>
 <ul>
-<li>分母 = 无限制的分组数（同第 17 类）；分子：把指定的几个放进某一组，再从其余的里补满这一组；每个可能的组都算一遍再相加。字母一律当 distinct。</li>
 <li>T016(c) RECORDERS 分成 5、4 两组，3 个 R 同组：R 在 5 人组 6C2，在 4 人组 6C1 → <b>(15 + 6)/9C5 = 21/126 = 1/6</b>（你的红笔：“完全正确，所有字母当 distinct”）</li>
 <li>T033(d) HAPPINESS 分成 5、4，PP 在一组、SS 在另一组：PP 在 5 人组 5C3 + SS 在 5 人组 5C3 → <b>20/126 = 10/63</b></li>
 <li>T019(d) 11 人分成 6、3、2，Ali、Ben、Charlie 同组：6 人组 8C3 × 5C3 = 560；3 人组 8C6 = 28；2 人组放不下 → <b>588/4620 = 7/55</b></li>
@@ -447,10 +492,11 @@ Method 1：正面列每队男女人数：{3M1W, 3M1W, 1M3W} 与 {3M1W, 2M2W, 2M2
 <h2>四、概率里的排列组合</h2>
 
 <h3>22. 选择型概率：重复字母 / 数字一律当 distinct <span class="star">★</span></h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">每个字母、数字都当成不同的；按每种取几个列表，用 <b>2C1 × …</b> 计数，分母 <b>nCr</b></span></div><div class="r"><span class="k">注意</span><span class="v">选 4 个写 9C4 不写 9C5；看清问的是选法、概率还是百分比</span></div></div>
+
 <p class="src"><b>出处：</b>笔记 ③；T011(c) <span class="ok">✓</span> T014(c) <span class="x">✗</span> T021(a) <span class="ok">✓</span> T029(c) <span class="ok">✓</span> T030(c) <span class="x">✗</span> T034(d) T035(c)；人：T008 T020(a) T022(a) T026(b)</p>
 <ul>
 <li>随机选或随机分组时，每张卡都不同：两个 T 记作 T₁、T₂，“恰好一个 T”就是 2C1；分母用 nCr。</li>
-<li>选法按“每种重复字母各取几个”列表，用 3C2 × 2C1 这类式子算个数。</li>
 <li>数字题别把“数字是几”和“有几个”搞混（你在【U5】T02 的 Note）。</li>
 </ul>
 <table>
@@ -474,9 +520,10 @@ Method 1：正面列每队男女人数：{3M1W, 3M1W, 1M3W} 与 {3M1W, 2M2W, 2M2
 也可以用逐个抽取的概率乘积再 × 排列数，例如 T021(a)：1 − (6/9 × 5/8 × 4/7)。</div>
 
 <h3>23. 排列型概率：分子分母同一口径</h3>
+<div class="sum"><div class="t">速记</div><div class="r"><span class="k">做法</span><span class="v">分子分母<b>同一口径</b>：都当 distinct（分母 n!），或都除重复</span></div><div class="r"><span class="k">注意</span><span class="v">概率是随机抽，不是在不同的 arrangement 里抽</span></div></div>
+
 <p class="src"><b>出处：</b>T005(b) <span class="ok">✓</span> T037(b) <span class="ok">✓</span> T028(b) <span class="x">✗</span> T015(c) <span class="todo">未做</span> T025(b) <span class="todo">未做</span></p>
 <ul>
-<li>分子分母用同一套口径就行：要么都当 distinct（分母 n!），要么都除重复（分母 n!/(a!b!…)）。</li>
 <li>DELIVERED 两个 D 之间恰好 4 个：<b>4 × 2 × 7! / 9! = 1/9</b>；DAFFODILS 同理 1/9；CANADIANS（都除重复）1/9。</li>
 <li>ALLIGATOR：5/378（第 9 类）；REGENERATE 辅音元音交替：1/126（第 6 类）。</li>
 <li>你的红笔：“概率题统一认为随机抽取，不是先列出所有不同的 arrangement 再在其中随机抽。”</li>

@@ -1,7 +1,7 @@
 # 交接：S1 排列组合题型整理（9709 Paper 5）
 
 ## 交付物
-- `S1_PC_question_types.pdf`：A4，15 页。正文按 23 种题型分成五部分（排列、选择、分组、概率、读题与给分），后面是附录 A–D。
+- `S1_PC_question_types.pdf`：A4，16 页。正文按 23 种题型分成五部分（排列、选择、分组、概率、读题与给分），后面是附录 A–D。每一类开头有一个蓝色“速记”框（一到三行：做法 / 公式 / 注意），供快速复习。
 - 源文件：`src/S1_PC_question_types.html`。HTML 里的字体走 Google Fonts CDN，所以直接用浏览器打开也能显示。导出 PDF 用 `src/render.js`（`FONT_ROOT=<含 fonts/ 的目录> node src/render.js`），它把字体换成本地的 `@fontsource/noto-serif-sc` 和 `@fontsource/noto-sans-sc`（`npm pack` 下载），再用 Node 版 Playwright 的 `page.pdf()` 生成，页码放在 footerTemplate 里。
 
 ## 资料来源（用户上传）
