@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>S1 排列组合题型整理（2020–2026 Paper 5 全 38 题）</title>
+<!-- FONTS --><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;700&family=Noto+Serif+SC:wght@400;700&display=swap"><!-- /FONTS -->
+<style>
+@page { size: A4; margin: 17mm 17mm 18mm 17mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Liberation Serif', 'Noto Serif SC', 'DejaVu Sans', serif;
+  font-size: 10.5pt; line-height: 1.68; color: #222; margin: 0; }
+h1, h2, h3, h4, .sans { font-family: 'Liberation Sans', 'Noto Sans SC', 'DejaVu Sans', sans-serif; }
+h1 { font-size: 21pt; color: #2f5d9e; margin: 0 0 4pt 0; line-height: 1.3; }
+.subtitle { color: #555; font-size: 10pt; margin-bottom: 10pt; }
+h2 { font-size: 13.5pt; color: #fff; background: #3d6db5; padding: 4pt 10pt; margin: 18pt 0 8pt 0;
+  border-radius: 3pt; break-after: avoid; }
+h3 { font-size: 13pt; color: #4a7bbd; margin: 16pt 0 4pt 0; break-after: avoid; }
+h4 { font-size: 10.5pt; color: #333; margin: 9pt 0 2pt 0; break-after: avoid; }
+p { margin: 3pt 0; }
+ul { margin: 2pt 0 4pt 0; padding-left: 20pt; }
+li { margin: 1.5pt 0; }
+li > ul { margin-top: 1pt; }
+.src { margin: 2pt 0 4pt 0; }
+.src b:first-child { color: #333; }
+b { font-weight: 700; }
+.box { border-left: 4pt solid #999; background: #f6f6f6; padding: 5pt 9pt; margin: 6pt 0; break-inside: avoid; }
+.box .t { font-family: 'Liberation Sans', 'Noto Sans SC', sans-serif; font-weight: 700; font-size: 9.5pt; margin-bottom: 1pt; }
+.fix { border-color: #c9473d; background: #fcf1ef; } .fix .t { color: #b03a30; }
+.you { border-color: #3a9d5d; background: #eff8f2; } .you .t { color: #2d7f4a; }
+.ms  { border-color: #7d8fa8; background: #f2f5f9; } .ms .t { color: #4f6481; }
+.warn{ border-color: #e0a12b; background: #fdf7ea; } .warn .t { color: #a8730f; }
+.x { color: #c0392b; font-weight: 700; }
+.ok { color: #2d7f4a; font-weight: 700; }
+.todo { color: #8a6d1e; font-weight: 700; }
+.star { color: #e0a12b; }
+.note { font-size: 9pt; color: #555; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.45; margin: 4pt 0 6pt 0; }
+th, td { border: 0.6pt solid #b9c3d1; padding: 2.5pt 4.5pt; vertical-align: top; }
+th { background: #e8eef7; font-family: 'Liberation Sans', 'Noto Sans SC', sans-serif; font-weight: 700; text-align: left; }
+tr { break-inside: avoid; }
+.legend td { border: none; padding: 1pt 6pt 1pt 0; }
+.toc { columns: 2; column-gap: 18pt; font-size: 9.6pt; line-height: 1.55; }
+.toc p { margin: 0; break-inside: avoid; }
+.part-title { font-weight: 700; color: #2f5d9e; margin-top: 4pt !important; }
+.pb { break-before: page; }
+.mono { font-family: 'DejaVu Sans Mono', monospace; font-size: 9.5pt; }
+</style>
+</head>
+<body>
+
+<h1>S1 排列组合题型整理</h1>
+<div class="subtitle">CAIE 9709 Paper 5 · 2020–2026 · 新 QP/MS 册 T001–T038 全部小题 · 结合你的手写练习和原有笔记</div>
+
+<table class="legend">
+<tr><td><b>T001–T038</b></td><td>新 QP/MS 册编号（2020–2023 只含 /52；2024–2026 含 /51 /52 /53 /55 全部卷别）。</td></tr>
+<tr><td><b>【全】【U5】【概】</b></td><td>你做手写练习的旧册编号，写在括号里，方便回去对照手写。完整对照表见附录 B。</td></tr>
+<tr><td><span class="x">✗</span> / <span class="ok">✓</span> / <span class="todo">未做</span></td><td>你做错过（已订正）/ 你的做法正确，本文直接采用 / 手写册里还没作答。<span class="star">★</span> = 高频或重点。</td></tr>
+<tr><td><b>方法排序</b></td><td>一题多解时，你用过且正确的方法放在前面，MS 的其他方法放在“MS 另解”里。</td></tr>
+</table>
+
+<div class="box fix">
+<div class="t">先看：对原笔记的 5 处更正</div>
+<ul>
+<li><b>CROCODILE 分组（T012(d)〔【全】T012(d)〕）：MS 答案是 80，不是 210。</b>题目分的是字母，两个 C、两个 O 都不区分；210 是把 9 个字母全当成不同的结果。见第 19 类。</li>
+<li><b>darts 有名分组 + 补集（T020(c)〔【U5】T13(c)〕）：答案是 27300，不是 18900。</b>“哪一队全是男的”只 ×3；剩下两队用 8C4 已经分好，不要再 ×2，所以是 ×3 而不是 ×6。你手写上的红笔已经改成 ×3，但笔记里还是 18900。见第 18 类。</li>
+<li><b>ANDROMEDA 插空（T029(a)）：辅音那一层应写 5!/2!（即 5P5/2!），不是 5P4/2!。</b>两者数值都是 60，但含义是 5 个辅音要填满元音形成的全部 5 个空。</li>
+<li><b>Fixed 法可以扩展：</b>固定后池子里只剩一种重复字母时，按“这种字母再拿几个”分情况（MS 在 AMALGAMATE 用过，你的 SUMMERTIME 自测 6C2 + 1 也是这个思路）；条件是“至多一个 L”时，可以先拿掉一个 L 再用 fixed（MS 在 ALLIGATOR 用过）。见第 15 类。</li>
+<li><b>编号：</b>你笔记里的【全】T017、T018、T019、T020 等是旧册编号，对应新册 T026、T027、T028、T029……见附录 B。</li>
+</ul>
+</div>
+
+<h4>目录</h4>
+<div class="toc">
+<p class="part-title">一、排列</p>
+<p>1. 基础排列（有重复就除）</p>
+<p>2. 两端固定 / 指定位置</p>
+<p>3. 相邻 → 捆绑（block）</p>
+<p>4. 两个不相邻 <span class="star">★</span></p>
+<p>5. 重复字母 + not all together <span class="star">★</span></p>
+<p>6. 互不相邻（多个）/ 交替 / 至少隔 k 个 → 插空</p>
+<p>7. 恰好隔 n 个 <span class="star">★</span></p>
+<p>8. 至少 / 至多隔 n 个 → 按间隔分情况</p>
+<p>9. 间隔 + 另一个 block → 分里外 <span class="star">★</span></p>
+<p>10. 两排 / 限定在某一排相邻</p>
+<p>11. 首尾相同 / 不同 → 补集</p>
+<p>12. 组成数字</p>
+<p class="part-title">二、选择</p>
+<p>13. 指定的人必选 / 必不选</p>
+<p>14. 按类别人数：恰好 / 至少 / 至多 <span class="star">★</span></p>
+<p>15. 从有重复字母的单词里选：列表法与 Fixed 法 <span class="star">★</span></p>
+<p>16. “个数关系”条件 → 正面列表</p>
+<p class="part-title">三、分组</p>
+<p>17. 大小不同的组 → 连乘不除</p>
+<p>18. 组有名字 → 不除；带限制用补集</p>
+<p>19. 大小相同且无名 → ÷k!；字母分组</p>
+<p>20. 字母分组 + 必须在一起</p>
+<p>21. 随机分组的概率</p>
+<p class="part-title">四、概率里的排列组合</p>
+<p>22. 选择型概率：重复字母一律 distinct <span class="star">★</span></p>
+<p>23. 排列型概率：分子分母同一口径</p>
+<p class="part-title">五、读题小坑与 MS 给分要点</p>
+<p class="part-title">附录</p>
+<p>A. 38 题一览（题型 · 答案 · 你的情况）</p>
+<p>B. 新旧编号对照</p>
+<p>C. 概率部分（【概】册）</p>
+<p>D. 还没做的题（按题型）</p>
+</div>
+
+<!-- ============================ 一、排列 ============================ -->
+<h2>一、排列（Arrangements）</h2>
+
+<h3>1. 基础排列（有重复就除）</h3>
+<p class="src"><b>出处：</b>T003(a) T007(a) T011(a) T012(a) T014(a) T015(a) T016(a) T027(a) T031(a) T033(a) T034(a)，几乎都是 1–2 分</p>
+<ul>
+<li>n 个里有 a 个相同、b 个相同…… → <b>n!/(a!·b!·…)</b></li>
+<li>只看颜色时同色相同：T007(a) 10 本书 3 蓝 2 红 2 黄 → <b>10!/(3!2!2!) = 151200</b></li>
+<li>数字同理：1, 2, 2, 3, 4, 4, 4, 5 → <b>8!/(2!3!) = 3360</b></li>
+<li>例：CATERPILLAR 11!/(2!2!2!) = 4989600；REGENERATE 10!/(4!2!) = 75600；SEYCHELLES 10!/(2!3!2!) = 151200</li>
+<li>MS 写明 “Exact answer only”，要算出准确整数。</li>
+</ul>
+
+<h3>2. 两端固定 / 指定位置</h3>
+<p class="src"><b>出处：</b>T002(a) T010(a) T004(c)；作为前提条件出现在 T003(b) T011(b) T012(b) T014(b) T016(b) T018(a) T021(b) T024(b) T029(b) T030(b) T034(c) T037(a)</p>
+<ul>
+<li><b>两端放相同字母：</b>先把两端拿走，剩下的照常排、照常除重复。
+  <ul><li>candles 红烛在两端：9!/(3!6!) = 84 <span class="ok">✓</span></li>
+  <li>SUMMERTIME E 在两端：8!/3! = 6720 <span class="ok">✓</span></li></ul></li>
+<li><b>两端放“某一类人”（人都不同）：</b>两端先排 5P2 = 5 × 4，再排中间。
+  <ul><li>T004(c) 两端是成人、3 个男孩站一起：<b>5P2 × 8! × 3! = 20 × 241920 = 4838400</b> <span class="ok">✓</span>（你的做法：先 20，再 8! × 3!）</li></ul></li>
+<li>首尾都固定（POSSESSION：P 在首、N 在尾）时，后面的“相邻 / 间隔”只在中间那几格里算，见第 7 类 T024(b)。</li>
+</ul>
+
+<h3>3. 相邻 → 捆绑（block）</h3>
+<p class="src"><b>出处：</b>T004(c) T005(a) T006(b) T013(b) T019(b) T028(a) T030(a)，并作为条件出现在第 4、5、9 类</p>
+<ul>
+<li>必须相邻的看成一个单位，和其他单位一起排；<b>block 内部：</b>人或不同字母 × 内部排列，相同字母不乘。</li>
+<li><b>两类人各自站在一起：</b>男块、女块左右 2 种。T006(b)：<b>6! × 4! × 2 = 34560</b> <span class="ok">✓</span>（你分“男在左 / 男在右”两种相加，等价于 ×2）；T019(b)：7! × 4! × 2 = 241920 <span class="todo">未做</span></li>
+<li><b>三类人各自站在一起：</b>3 个块再排 3!。T013(b)：<b>2! × 3! × 4! × 3! = 1728</b> <span class="ok">✓</span></li>
+<li><b>两个 block：</b>ALLIGATOR 的 AA、LL 各自相邻 → 7 个单位 AA, LL, I, G, T, O, R 都不同：<b>7! = 5040</b> <span class="ok">✓</span></li>
+<li><b>捆绑后外面还有重复：</b>INTELLECT 两个 T 相邻：剩下 E,E,L,L → <b>8!/(2!2!) = 10080</b> <span class="ok">✓</span></li>
+</ul>
+
+<h3>4. 两个不相邻 <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>T002(b) T003(b) T005(a) T007(b) T010(b) T012(b) T019(a) T024(a) T025(a) T026(c) T029(b) T030(b) T035(a) T037(a)</p>
+<div class="box you"><div class="t">方法一：总数 − 相邻（你的做法，以上做过的题全部做对）</div>
+先处理其他条件（两端固定 / 另一个 block），算“无限制”，再减去“这两个也捆在一起”。减去的那一项里，<b>其他条件要照样保留</b>。
+<ul>
+<li>DELIVERED（EEE 在一起，D 不相邻）：<b>7!/2! − 6! = 2520 − 720 = 1800</b></li>
+<li>CATERPILLAR（R 在两端，A 不相邻）：<b>9!/(2!2!) − 8!/2! = 90720 − 20160 = 70560</b></li>
+<li>SUMMERTIME（E 不相邻）：<b>10!/(3!2!) − 9!/3! = 302400 − 60480 = 241920</b></li>
+<li>人：Mr Ahmed 不挨着 Mr Baker：<b>9! − 8! × 2! = 282240</b>（人捆绑后 block 内 ×2!）</li>
+<li>candles（BBB 在一起，RR 不相邻）：9!/(2!6!) − 8!/6! = 252 − 56 = 196</li>
+</ul></div>
+<div class="box ms"><div class="t">MS 另解：插空</div>
+先排其余的，再把两个插进空隙：k 个单位有 k + 1 个空。两个相同 → (k+1)C2；两个是不同的人 → (k+1)P2。
+<ul>
+<li>CROCODILE（C 在两端）：中间其余 5 个 5!，两个 O 插 6 个空：<b>5! × 6C2 = 1800</b></li>
+<li>candles：BBB 捆绑后 7 个单位 7!/6!，两个红烛插 8 个空：7!/6! × 8C2 = 196</li>
+<li>Ali、Ben 不相邻（7 人）：5! × 6P2 = 3600，或 7! − 6! × 2 = 3600</li>
+</ul></div>
+<p class="src"><b>其余题目答案：</b>T007(b) 8!/(2!2!) − 7!/2! = 7560；T024(a) 7!/2! − 6! = 1800；T025(a) 7!/2! − 6! = 1800；T029(b) 7!/2! − 6! = 1800；T030(b) 7!/(2!2!) − 6!/2! = 900；T035(a) 8!/2! − 7! = 15120；T037(a) 7!/2! − 6! = 1800</p>
+
+<h3>5. 重复字母 + not all together <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>笔记 ①；T009(a) T011(b) T014(b) T016(b) T021(b) T034(c) T038(b)</p>
+<ul>
+<li><b>用总数减去全部连在一起的情况</b>（你的做法 <span class="ok">✓</span>）。先固定两端，剩下的照常除重复；全连时把 block 当作一个单位。</li>
+</ul>
+<table>
+<tr><th>题</th><th>条件</th><th>计算</th><th>答案</th></tr>
+<tr><td>T011(b) TOMORROW</td><td>R 在两端，OOO not all together</td><td>6!/3! − 4!</td><td>96 <span class="ok">✓</span></td></tr>
+<tr><td>T014(b) 1,2,2,3,4,4,4,5</td><td>2 在两端，444 not all together</td><td>6!/3! − 4!</td><td>96 <span class="ok">✓</span></td></tr>
+<tr><td>T016(b) RECORDERS</td><td>E 在两端，RRR</td><td>7!/3! − 5!</td><td>720 <span class="ok">✓</span></td></tr>
+<tr><td>T021(b) RETRIEVES</td><td>R 在两端，EEE</td><td>7!/3! − 5!</td><td>720 <span class="ok">✓</span></td></tr>
+<tr><td>T034(c) SEYCHELLES</td><td>S 在两端，EEE not all next to each other</td><td>8!/(2!3!) − 6!/2!（全连时还剩 LL，要 ÷2!）</td><td>3000 <span class="todo">未做</span></td></tr>
+<tr><td>T009(a) ATTENTIVE</td><td>EE 在一起，TTT not all together</td><td>8!/3! − 6!</td><td>6000 <span class="todo">未做</span></td></tr>
+<tr><td>T038(b) 1S 3H 4T（人）</td><td>3 个 hurdlers 不全站一起</td><td>8! − 6! × 3!（人的 block 内 ×3!）</td><td>36000 <span class="todo">未做</span></td></tr>
+</table>
+<ul>
+<li><b>“not all together” 不等于“互不相邻”：</b>前者只排除三个全连，“两个连、一个分开”是允许的；“互不相邻”用第 6 类的插空法。</li>
+</ul>
+<div class="box ms"><div class="t">MS 另解：插空分两种情况</div>
+三个都分开 + 恰好两个连在一起。RETRIEVES：中间 T, I, V, S 排 4!，三个 E 插 5 个空：都分开 5C3，两个连一个分开 5P2 → <b>4! × (5C3 + 5P2) = 24 × 30 = 720</b>（MS 写成 4! × 5C3 × 3）。RECORDERS：5C3 × 4! + 4C1 × 5! = 240 + 480 = 720。</div>
+
+<h3>6. 互不相邻（多个）/ 交替 / 至少隔 k 个 → 插空</h3>
+<p class="src"><b>出处：</b>笔记 ⑦；T013(c) T018(a) T029(a) T015(c) T038(c)</p>
+<ul>
+<li><b>先排没有限制的，再把不能相邻的插进空隙：</b>k 个单位有 k + 1 个空。
+  <ul><li>T013(c) cyclists 互不相邻：swimmers + runners 排 6!，3 个 cyclists 插 7 个空：<b>6! × 7P3 = 151200</b> <span class="ok">✓</span>（M3 满分）</li>
+  <li>T018(a) AMALGAMATE（M 在两端，A 互不相邻）：中间 L, G, T, E 排 4!，4 个 A 插 5 个空：<b>4! × 5C4 = 120</b> <span class="ok">✓</span></li></ul></li>
+<li><b>两层都可能有重复，每层各除各的：</b>T029(a) ANDROMEDA 辅音互不相邻：4 个元音 A, A, O, E 排 4!/2!，形成 5 个空；5 个辅音 D, D, M, N, R 必须填满这 5 个空：<b>4!/2! × 5!/2! = 12 × 60 = 720</b> <span class="ok">✓</span>（辅音写 5!/2! 或 5P5/2!）</li>
+<li><b>交替：</b>T015(c) REGENERATE 辅音（G, N, R, R, T）与元音（A, E, E, E, E）交替：CVCV… 或 VCVC… → <b>5!/2! × 5!/4! × 2 = 600</b>，概率 600/75600 = <b>1/126</b> <span class="todo">未做</span></li>
+<li><b>任意两人之间至少隔 2 人（位置法）：</b>T038(c) 8 个位置给 3 个 hurdlers，相邻两个 hurdler 位置差 ≥ 3：只有 (1,4,7) (1,4,8) (1,5,8) (2,5,8) 4 种 → <b>4 × 3! × 5! = 2880</b> <span class="todo">未做</span>（MS：5! × 3! × 4）</li>
+</ul>
+
+<h3>7. 恰好隔 n 个 <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>笔记 ②；T007(c) T018(b) T020(d) T021(c) T024(b) T026(d)<span class="x">✗</span> T027(b)<span class="x">✗</span> T034(b) T035(b)；概率 T005(b) T025(b) T037(b)</p>
+<p><b>例子：</b>6 个人，A 和 B 之间恰好隔 2 个，A O O B O O</p>
+<p><b>方法一：位置法 → 2 × 4! × 3</b></p>
+<ul>
+<li>A…B 的位置数：N − n − 1 = 3</li>
+<li>A、B 互换：×2</li>
+<li>剩下的人填空格：(N − 2)!</li>
+<li>通式：<b>(N − n − 1) × 2 × (N − 2)!</b></li>
+</ul>
+<p><b>方法二：block 法 → 2 × 4C2 × 2! × 3!</b></p>
+<ul>
+<li>中间选人：4C2，中间排序：2!（合起来就是 4P2）</li>
+<li>A、B 互换：×2</li>
+<li>[A _ _ B] 粘成一个单位，和外面的人一起排：3!</li>
+<li><b>不要再乘位置数</b>，排单位时已经包含了</li>
+</ul>
+<p>两种方法都得 <b>144</b></p>
+<h4>修正规则</h4>
+<ul>
+<li>两端是<b>不同的人或字母</b> → ×2；两端是相同字母（两个 D） → 不乘</li>
+<li>剩下的有重复字母 → <b>用位置法</b>，最后整体除。TELESCOPE：6 × 2 × 7!/3!（你曾写 7! × 6，漏了 ÷3! 和 ×2 <span class="x">✗</span>）</li>
+<li>人也要 ×2：Mr Ahmed、Mr Baker 之间恰好 1 人：7! × 7 × 2（你曾漏 ×2 <span class="x">✗</span>，红笔：“M<sub>A</sub>、M<sub>B</sub> 可以互换”）</li>
+<li>题目指定了中间是谁（T034(b) SEYCHELLES 中间两个字母里要有 C）→ 中间格子单独处理：位置 7 × C 在左或右 2 × 其余 7 个字母 7!/(2!3!)</li>
+<li>两端已经固定（T024(b) POSSESSION P 在首、N 在尾）→ 只在中间 8 格里数位置：8 − 4 − 1 = 3</li>
+<li>选法：普通情况两种都行；有重复字母用位置法；还有别的必须相邻的 block 用 block 法（第 9 类）</li>
+</ul>
+<table>
+<tr><th>题</th><th>两端</th><th>N, n</th><th>计算（位置数 × 两端 × 其余）</th><th>答案</th></tr>
+<tr><td>T020(d) 7 men，George…Harry</td><td>不同 ×2</td><td>7, 2</td><td>4 × 2 × 5!</td><td>960 <span class="todo">未做</span></td></tr>
+<tr><td>T026(d) 9 人，Mr A…Mr B</td><td>不同 ×2</td><td>9, 1</td><td>7 × 2 × 7!</td><td>70560 <span class="x">✗</span></td></tr>
+<tr><td>T027(b) TELESCOPE，T…C</td><td>不同 ×2</td><td>9, 2</td><td>6 × 2 × 7!/3!</td><td>10080 <span class="x">✗</span></td></tr>
+<tr><td>T018(b) AMALGAMATE，M…M</td><td>相同</td><td>10, 3</td><td>6 × 8!/4!</td><td>10080 <span class="ok">✓</span></td></tr>
+<tr><td>T021(c) RETRIEVES，R…R</td><td>相同</td><td>9, 3</td><td>5 × 7!/3!</td><td>4200 <span class="ok">✓</span></td></tr>
+<tr><td>T035(b) ZOOLOGICAL，L…L</td><td>相同</td><td>10, 5</td><td>4 × 8!/3!</td><td>26880 <span class="todo">未做</span></td></tr>
+<tr><td>T007(c) 书，黄…黄</td><td>相同</td><td>10, 4</td><td>5 × 8!/(3!2!)</td><td>16800 <span class="todo">未做</span></td></tr>
+<tr><td>T024(b) POSSESSION，P 首 N 尾，O…O</td><td>相同</td><td>中间 8, 4</td><td>3 × 6!/4!</td><td>90 <span class="todo">未做</span></td></tr>
+<tr><td>T034(b) SEYCHELLES，S…S，中间含 C</td><td>相同</td><td>10, 2</td><td>7 × 2（C 左/右）× 7!/(2!3!)</td><td>5880 <span class="todo">未做</span></td></tr>
+<tr><td>T005(b) DELIVERED，D…D（概率）</td><td>当 distinct</td><td>9, 4</td><td>4 × 2 × 7! / 9!</td><td>1/9 <span class="ok">✓</span></td></tr>
+<tr><td>T037(b) DAFFODILS，D…D（概率）</td><td>当 distinct</td><td>9, 4</td><td>4 × 2! × 7! / 9!</td><td>1/9 <span class="ok">✓</span></td></tr>
+<tr><td>T025(b) CANADIANS，N…N（概率）</td><td>都除重复</td><td>9, 4</td><td>(4 × 7!/3!) ÷ (9!/(2!3!)) = 3360/30240</td><td>1/9 <span class="todo">未做</span></td></tr>
+</table>
+
+<h3>8. 至少 / 至多隔 n 个 → 按间隔分情况相加</h3>
+<p class="src"><b>出处：</b>T031(b) <span class="ok">✓</span>、T009(b) <span class="todo">未做</span></p>
+<ul>
+<li><b>至多隔 2 个</b>（T031(b) ALGEBRAIC 的两个 A，你的做法 <span class="ok">✓</span>）：隔 0：AA 捆绑 8!；隔 1：[A _ A] 中间 7 种 × 7!；隔 2：[A _ _ A] 6 × 7!（= 7P2 × 6!）→ <b>8! + 7 × 7! + 6 × 7! = 7!(8 + 7 + 6) = 105840</b>。两个 A 相同，不 ×2。</li>
+<li><b>至少隔 4 个</b>（T009(b) ATTENTIVE 的两个 E，N = 9）：隔 7、6、5、4 时位置数 N − n − 1 分别是 1、2、3、4，其余 7 个字母有 TTT → <b>(1 + 2 + 3 + 4) × 7!/3! = 8400</b></li>
+<li>情况多时用补集：MS 另解 T031(b)：9!/2! − 7!(5 + 4 + 3 + 2 + 1) = 105840</li>
+</ul>
+
+<h3>9. 间隔 + 另一个 block → 用 block 法分里外 <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>笔记 ⑥；T028(b)<span class="x">✗</span>〔【全】T019(b)〕、T033(c)<span class="x">✗</span>〔【U5】T08(c)〕、T015(b)<span class="x">✗</span>〔【U5】T03(b)〕</p>
+<p>先检查这个 block 塞不塞得进中间的空，再分“在里面 / 在外面”两种情况。它不可能横跨边界，因为边界的位置被两端的字母占着。</p>
+<ul>
+<li><b>HAPPINESS</b>（PP 相邻，两个 S 恰好隔 2 个）
+  <ul><li>PP 在里面：SPPS 加 5 个字母，6! = 720</li>
+  <li>PP 在外面：[S _ _ S] 中间从 H, A, I, N, E 里排 2 个 5P2，[PP] 一个单位，共 5 个单位 5! → 5P2 × 5! = 2400</li>
+  <li>合计 <b>3120</b>（MS：6! + 5! × 5 × 4）</li></ul></li>
+<li><b>ALLIGATOR</b>（LL 相邻，两个 A 恰好隔 6 个；概率）
+  <ul><li>A _ _ _ _ _ _ A 占 8 格，外面只剩 1 格，LL 只能在里面</li>
+  <li>你订正后的做法（全当 distinct）：外面那格从 I, G, T, O, R 选 1 个 5C1，里面 LL + 4 个字母共 5 个单位 5!，× 2（L）× 2（A）× 2（AA 的位置靠左或靠右）→ 5C1 × 5! × 2 × 2 × 2 / 9! = 4800/362880 = <b>5/378</b></li>
+  <li>除重复的口径：5C4 × 5! × 2 = 1200，÷ 9!/(2!2!) = 90720，同样 5/378（MS：5! × 5 × 2）</li></ul></li>
+<li><b>REGENERATE</b>（EEEE 相邻，两个 R 恰好隔 3 个）
+  <ul><li>EEEE 塞不进 3 格，只能在外面：中间从 G, N, A, T 选 3 个排 4P3 = 24，[R _ _ _ R]、[EEEE]、剩下 1 个字母共 3 个单位 3! → <b>4P3 × 3! = 144</b>（你曾得 36 <span class="x">✗</span>）</li></ul></li>
+</ul>
+<div class="box you"><div class="t">你的红笔 / 蓝笔结论</div>
+<ul>
+<li>ALLIGATOR：“LL 算一个 block 但占两个位置，用 6! 会把 LL 也排到外面去”（第一次写 2 × 6! × 2 × 2，得 1/63 <span class="x">✗</span>）。</li>
+<li>HAPPINESS：“block 法考虑的是单位的顺序，不是空格的位置，所以不存在 block 被挤到边上的问题。”</li>
+</ul></div>
+
+<h3>10. 两排 / 限定在某一排相邻</h3>
+<p class="src"><b>出处：</b>笔记 ⑧；T006(c) <span class="ok">✓</span>〔【U5】T01(c)〕</p>
+<ul>
+<li>前排 4 个位置里，相邻的一对只有 3 种放法：<b>3 × 2 × 8! = 241920</b>（你的做法）</li>
+<li>MS 另解：选两人进前排 8C2，前排把 OP 当 block 排 3! × 2，后排 6! → 8C2 × 3! × 2 × 6! = 241920；或 8P6 × 3! × 2!</li>
+</ul>
+
+<h3>11. 首尾相同 / 不同 → 补集</h3>
+<p class="src"><b>出处：</b>T033(b) <span class="ok">✓</span>〔【U5】T08(b)〕</p>
+<ul>
+<li>HAPPINESS 首尾字母不同 = 总数 − 首尾都是 P − 首尾都是 S：<b>90720 − 7!/2! − 7!/2! = 85680</b>（你的做法）</li>
+<li>MS 另解：直接按“P、S 都在两端 / 只有一端 / 都不在两端”分情况相加，或按首字母分情况。</li>
+</ul>
+
+<h3>12. 组成数字</h3>
+<p class="src"><b>出处：</b>T023(a)(b) <span class="todo">未做</span>；数字的排列 T014(a)(b)</p>
+<ul>
+<li>先放限制最多的位：首位（&gt; 200 → 首位 ≥ 2）和末位（被 5 整除 → 末位 5；偶数 → 末位 2, 4, 6），再放中间。</li>
+<li>(a) 可重复、能被 5 整除、&gt; 200：首位 2–7 共 6 种，十位 7 种，个位只能是 5 → <b>6 × 7 × 1 = 42</b></li>
+<li>(b) 不重复、偶数、&gt; 200：首位和个位抢偶数，要分类
+  <ul><li>首位偶（2, 4, 6）：3 种，个位剩 2 个偶数，十位 5 种 → 3 × 5 × 2 = 30</li>
+  <li>首位奇（3, 5, 7）：3 种，个位 3 种，十位 5 种 → 3 × 5 × 3 = 45</li>
+  <li>合计 <b>75</b>（MS 另解：按个位分，个位 2/4/6 时首位、十位各 5 种 → 25 × 3）</li></ul></li>
+<li>数字题别把“数字是几”和“有几个”搞混（你在【U5】T02 的 Note）。</li>
+</ul>
+
+<!-- ============================ 二、选择 ============================ -->
+<h2>二、选择（Selections）</h2>
+
+<h3>13. 指定的人必选 / 必不选</h3>
+<p class="src"><b>出处：</b>T001 <span class="ok">✓</span>、T004(a) <span class="ok">✓</span>、T026(b) <span class="ok">✓</span>、T034(d) <span class="todo">未做</span></p>
+<ul>
+<li>先放必选的，从剩下的里选；必不选的直接从池子里删掉。</li>
+<li>T001：Saed 在车里、Ranuf 在大巴 → 从其余 38 人里选 4 人进车：<b>38C4 = 73815</b>（= 38C34 选大巴，MS 两种都给分）</li>
+<li>T004(a) 恰好 1 个成人：<b>5C1 × 7C4 = 175</b></li>
+<li>T026(b) 概率：3 个 Baker 孩子都入选 → <b>6C2 / 9C5 = 15/126 = 5/42</b></li>
+<li>T034(d) SEYCHELLES 选 5 个包含 3 个 E：放好 EEE，再从其余 7 个里选 2 → <b>7C2 / 10C5 = 21/252 = 1/12</b>（概率题字母当 distinct）</li>
+</ul>
+
+<h3>14. 按类别人数：恰好 / 至少 / 至多 → 列表 <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>笔记 ①；T004(b) T006(a)<span class="x">✗</span> T013(a) T017(a) T032(a)(b) T036 T038(a)；概率 T008 T020(a) T022(a)</p>
+<ul>
+<li><b>同一种情况内部用乘，不同情况之间用加：</b>6C2·4C3 + 6C3·4C2 + 6C4·4C1</li>
+<li>“至少 / 至多 / 多于”都先列人数组合表，再逐行相加；需要的行少时可以用补集（T008：1 − (1M3W + 0M4W)/12C4）。</li>
+<li>人都是不同的，<b>不能用 fixed 法</b>：T004(b) 写 3C2 × 4C1 × 9C2 = 432 会把同一队算多次（你的红笔：“此时不可 fixed 法”）。</li>
+<li>你在【U5】T01(a) 把乘写成了加（6C2 + 4C3 …），得 64，应为 240 <span class="x">✗</span>。</li>
+</ul>
+<table>
+<tr><th>题</th><th>条件</th><th>各行（每行内相乘）</th><th>答案</th></tr>
+<tr><td>T004(b) 3B 4G 5A 选 5</td><td>≥2B，≥1G</td><td>(2,1,2)120 + (2,2,1)90 + (2,3,0)12 + (3,1,1)20 + (3,2,0)6</td><td>248 <span class="ok">✓</span></td></tr>
+<tr><td>T006(a) 6M 4W 选 5</td><td>≥2M，≥1W</td><td>(4,1)60 + (3,2)120 + (2,3)60</td><td>240 <span class="x">✗</span></td></tr>
+<tr><td>T013(a) 6S 8C 11R 选 7</td><td>1S，≥4C，≤2R</td><td>(4C,2R)23100 + (5C,1R)3696 + (6C,0R)168</td><td>26964 <span class="ok">✓</span></td></tr>
+<tr><td>T017(a) 9G 6P 5D 选 6</td><td>≥3G，≤2P，1D</td><td>(3,2,1)6300 + (4,1,1)3780 + (5,0,1)630</td><td>10710 <span class="todo">未做</span></td></tr>
+<tr><td>T032(a) 10V 6G 5P</td><td>4V 2G 1P</td><td>10C4 × 6C2 × 5C1</td><td>15750 <span class="ok">✓</span></td></tr>
+<tr><td>T032(b) 选 5</td><td>≥2V，≥1G，≤1P</td><td>(4,1,0)1260 + (3,2,0)1800 + (2,3,0)900 + (3,1,1)3600 + (2,2,1)3375</td><td>10935 <span class="ok">✓</span></td></tr>
+<tr><td>T036 16S 10D 选 6</td><td>≥2S，≥2D</td><td>(4,2)81900 + (3,3)67200 + (2,4)25200</td><td>174300 <span class="todo">未做</span></td></tr>
+<tr><td>T038(a) 8S 5H 12T 选 6</td><td>≥3S，≤2H，≤1T</td><td>6S 28 + 5S1H 280 + 5S1T 672 + 4S2H 700 + 4S1H1T 4200 + 3S2H1T 6720</td><td>12600 <span class="todo">未做</span></td></tr>
+<tr><td>T008 7M 5W 选 4（概率）</td><td>≥2M</td><td>(2,2)210 + (3,1)175 + (4,0)35 = 420，÷ 12C4 = 495</td><td>28/33 <span class="ok">✓</span></td></tr>
+<tr><td>T020(a) 7M 5W 选 4（概率）</td><td>1M 3W</td><td>7C1 × 5C3 ÷ 12C4</td><td>14/99 <span class="ok">✓</span></td></tr>
+<tr><td>T022(a) 6M 9W 选 5（概率）</td><td>男多于女</td><td>(5,0)6 + (4,1)135 + (3,2)720 = 861，÷ 15C5 = 3003</td><td>41/143 <span class="ok">✓</span></td></tr>
+</table>
+
+<h3>15. 从有重复字母的单词里选：列表法与 Fixed 法 <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>笔记 ②；T003(c) T005(c)<span class="x">✗</span> T010(c) T012(c) T018(c) T024(c) T028(c) T007(d)</p>
+<h4>方法一：列表法（你最常用 <span class="ok">✓</span>）</h4>
+<ul>
+<li>按“每种重复字母各取几个”列表，其余从不重复的字母里选，逐行相加。</li>
+<li>SUMMERTIME 选 4，≥1 M，恰好 1 E：M/E/SURTI → (1,1,2) 5C2 = 10，(2,1,1) 5，(3,1,0) 1 → <b>16</b> <span class="ok">✓</span></li>
+<li>DELIVERED 选 5，≥1 D，≥1 E：D(1–2) × E(1–3)，其余 LIVR → 4 + 6 + 4 + 6 + 4 + 1 = <b>25</b></li>
+<li>ALLIGATOR 选 5，≥1 A，≤1 L：(1A,0L)5 + (1A,1L)10 + (2A,0L)10 + (2A,1L)10 = <b>35</b> <span class="ok">✓</span></li>
+<li>AMALGAMATE 选 5，≥1 M，≥2 A：(1M,2A)6 + (2M,2A)4 + (1M,3A)4 + (2M,3A)1 + (1M,4A)1 = <b>16</b> <span class="ok">✓</span></li>
+<li>POSSESSION 选 5，≥2 S，≥1 O：SSO__ 6 + SSOO_ 4 + SSSO_ 4 + SSSOO 1 + SSSSO 1 = <b>16</b> <span class="todo">未做</span></li>
+</ul>
+<h4>方法二：Fixed 法（先放必选的，再从剩下的里选）</h4>
+<p>两个条件同时满足才能直接用：</p>
+<ul>
+<li>被固定的是相同字母，不能是不同的人</li>
+<li>固定完以后，剩下的池子里没有重复字母</li>
+</ul>
+<p><span class="ok">✓ 正例：</span>T003(c) CATERPILLAR，要求含两个 R、至少一个 A、至少一个 L。先放入 R、R、A、L，剩下 A、L、C、T、E、P、I 七个各不相同，<b>7C2 = 21</b>（你的红笔：“用 fixed 法更简单”）</p>
+<p><span class="x">✗ 反例 1：</span>池子有重复，T005(c) DELIVERED。先放入 D、E，剩下的池子里还有两个 E。按种类算 6C3 = 20 会漏掉 {E,E,x}（你第一次就是这样写的），按个数算 7C3 会重复，正确答案是 25</p>
+<p><span class="x">✗ 反例 2：</span>固定的是不同的人，T004(b)。3C2 × 4C1 × 9C2 = 432 ✗。同一队 {B₁,B₂,B₃,…} 会被算 3 次，正确答案 248，要按人数列表</p>
+<div class="box ms"><div class="t">扩展（MS 用过的两种 fixed 变形）</div>
+<ul>
+<li><b>固定后池子里只剩一种重复字母 → 按“这种字母再拿几个”分情况。</b>
+  <ul><li>SUMMERTIME：放好 M、E，拿掉另一个 E，池子 M, M, S, U, R, T, I 选 2：不拿两个 M 时从 6 种里选 2 种 6C2，拿两个 M 1 种 → <b>6C2 + 1 = 16</b>（你的自测）</li>
+  <li>AMALGAMATE（MS Method 2）：放好 M、A、A，池子剩 M（只有 1 个，不算重复）、A、A、L、G、T、E；A 再拿 0/1/2 个，其余从 M, L, G, T, E 里补：<b>5C2 + 5C1 + 1 = 16</b>（MS 记作 MAA^^、MAAA^、MAAAA）</li>
+  <li>DELIVERED：放好 D、E，池子 D, E, E, L, I, V, R，E 再拿 0/1/2 个：5C3 + 5C2 + 5C1 = 10 + 10 + 5 = <b>25</b></li>
+  <li>POSSESSION：放好 S、S、O，S 再拿 0/1/2 个：5C2 + 5C1 + 1 = <b>16</b></li></ul></li>
+<li><b>“至多一个” → 先拿掉一个，池子就不重复了。</b>ALLIGATOR（≥1 A，≤1 L）：放好一个 A，拿掉一个 L，池子 A, L, I, G, T, O, R 各不相同 → <b>7C4 = 35</b>（MS Method 2）</li>
+</ul></div>
+<ul>
+<li><b>一句话判断：</b>看剩下的池子是不是全都不一样，而且挑的是字母不是人；只剩一种重复就再按它分情况。</li>
+<li><b>书是不同的东西（T007(d)）：</b>同一道题 (a)–(c) 只看颜色排列，同色算相同；(d) 是从 10 本<b>不同的</b>书里选，两本黄书是两本不同的书，用 2C1、3C1 计数：
+  YRB_ 2·2·3·3 = 36，YRRB 2·1·3 = 6，YR__ 2·2·3C2 = 12，YRR_ 2·1·3 = 6 → <b>60</b> <span class="todo">未做</span>（Y：黄，R：红，B：蓝，_：橙/紫/绿）</li>
+</ul>
+
+<h3>16. “个数关系”条件 → 正面列表</h3>
+<p class="src"><b>出处：</b>笔记 ⑩；T012(c) <span class="ok">✓</span>（第二次做对）</p>
+<ul>
+<li>CROCODILE 选 4，C 的个数 ≠ O 的个数：直接列 C/O 的个数组合：(0,1)10 + (0,2)10 + (1,0)10 + (1,2)5 + (2,0)10 + (2,1)5 = <b>50</b></li>
+<li>补集要先列 C = O 的 3 行，总数本身也要列表才能算，更麻烦（你第一次写补集，红笔：“麻烦”）。</li>
+</ul>
+
+<!-- ============================ 三、分组 ============================ -->
+<h2>三、分组（Division into groups）</h2>
+<div class="box warn"><div class="t">先判断三件事</div>
+① 组的大小是否相同；② 组有没有名字（不同城市、国家、比赛、乐队去不同地方）；③ 分的是人（都不同）还是字母（相同字母不区分）。<br>
+大小不同 → 不除；有名字 → 不除；大小相同又没名字 → ÷k!。</div>
+
+<h3>17. 大小不同的组 → 连乘，不除</h3>
+<p class="src"><b>出处：</b>T022(b) <span class="ok">✓</span>、T026(a) <span class="ok">✓</span>、T019(c) <span class="todo">未做</span></p>
+<ul>
+<li>13 人分成 6、4、3：<b>13C6 × 7C4 × 3C3 = 60060</b>（= 13!/(6!4!3!)）（你的红笔：“要除吗？→ 不除”）</li>
+<li>9 人分成 6、3：<b>9C6 × 3C3 = 84</b></li>
+<li>11 人分成 6、3、2：<b>11C6 × 5C3 × 2C2 = 4620</b></li>
+</ul>
+
+<h3>18. 组有名字 → 不除；带限制用补集</h3>
+<p class="src"><b>出处：</b>T020(b) <span class="ok">✓</span>、T020(c) <span class="x">✗</span>〔【U5】T13(c)〕、T017(b) <span class="todo">未做</span></p>
+<ul>
+<li>T020(b) 12 人选 3 队各 4 人去不同城镇：<b>12C4 × 8C4 × 4C4 = 34650</b></li>
+<li>T017(b) 3 个乐队（各 3G 1P 1D）去法国、意大利、西班牙，依次选：(9C3·6C1·5C1)(6C3·5C1·4C1)(3C3·4C1·3C1) = 2520 × 400 × 12 = <b>12096000</b>（不 ÷3!）</li>
+</ul>
+<h4>T020(c) 每队至少 1 男 1 女（7M 5W）：补集</h4>
+<ul>
+<li>有全男队：哪一队全男 <b>×3</b>，该队 7C4，剩下 8 人分给另外两队 8C4（这两队有名字，8C4 已经分好，不要再 ×2）→ 3 × 35 × 70 = 7350</li>
+<li>有全女队：3 × 5C4 × 8C4 = 1050</li>
+<li>同时有全男队和全女队：3（哪队全男）× 2（哪队全女）× 7C4 × 5C4 = 1050，要加回来</li>
+<li><b>34650 − 7350 − 1050 + 1050 = 27300</b></li>
+<li>你原来三项都 ×6（14700、2100、1050），得 18900 <span class="x">✗</span>；红笔已改成 ×3。</li>
+</ul>
+<div class="box ms"><div class="t">MS 另解</div>
+Method 4：有全女队时，剩下 7 男 1 女分成两队，必有一队全男，所以全女队的情况已经包含在全男队里，<b>只减全男队</b>：34650 − 7350 = 27300。<br>
+Method 1：正面列每队男女人数：{3M1W, 3M1W, 1M3W} 与 {3M1W, 2M2W, 2M2W} 两种结构，各 ×3!/2! 分配给三个城镇：8400 + 18900 = 27300。</div>
+
+<h3>19. 大小相同且没有名字 → ÷k!；字母分组</h3>
+<p class="src"><b>出处：</b>T012(d) <span class="x">✗</span>〔【全】T012(d)〕</p>
+<ul>
+<li><b>分人</b>（都不同）成大小相同的无名组：先连乘再 ÷k!。例：9 人分成 3 组各 3 人：9C3 × 6C3 × 3C3 / 3! = 280。</li>
+<li><b>分字母</b>（有相同字母）：看每组里有哪些字母，两个 C 一样、两个 O 也一样。T012(d) CROCODILE 分成三组各 3 个字母，两个 C 不在同一组，MS 按 O 的位置分 4 种情况（其余 R, D, I, L, E 各不相同）：</li>
+</ul>
+<table>
+<tr><th>情况</th><th>分法</th><th>数目</th></tr>
+<tr><td>两个 O 都和某个 C 同组</td><td>{C,O,O}，另一个 C 组从 5 个里选 2：5C2</td><td>10</td></tr>
+<tr><td>两个 O 在没有 C 的组</td><td>MS：5C2 × 3C2</td><td>30</td></tr>
+<tr><td>一个 O 在 C 组，另一个不在</td><td>5C1 × 4C2</td><td>30</td></tr>
+<tr><td>每个 C 组各有一个 O</td><td>5C1 × 4C1 ÷ 2!</td><td>10</td></tr>
+<tr><td colspan="2"><b>合计（MS 答案）</b></td><td><b>80</b></td></tr>
+</table>
+<ul>
+<li>MS 另解：分组总数 9C6 × 6C3/(2 × 2 × 3) = 140，减去两个 C 同组的 10 + 30 + 20 → 80。</li>
+<li>你原笔记的 210（280 − 70，或 7C2 × 5C2）是把两个 C、两个 O 都当成不同字母，和 MS 不一致。你手写时的蓝笔“默认三个 group identical”是对的，问题在于字母也要按相同处理。</li>
+</ul>
+<p class="note">注：逐个枚举的话，不同的分法其实是 65 种：MS 第二行 5C2 × 3C2 = 30 把两个含 C 的组当成了有区别的组（应为 15）。但给分以 MS 为准，考试按上表写、答 80。这种“字母等大分组”在 38 题里只出现过这一次。</p>
+
+<h3>20. 字母分组 + 必须在一起（大小不同的组）</h3>
+<p class="src"><b>出处：</b>T025(c) <span class="todo">未做</span></p>
+<ul>
+<li>CANADIANS 分成 4、3、2 三组，AAA 在同一组、NN 在同一组；其余 C, D, I, S 各不相同。按 AAA、NN 分别在哪一组列表：</li>
+</ul>
+<table>
+<tr><th>4 人组</th><th>3 人组</th><th>2 人组</th><th>数目</th></tr>
+<tr><td>AAA + 1</td><td>NN + 1</td><td>其余 2 个</td><td>4C1 × 3C1 = 12</td></tr>
+<tr><td>AAA + 1</td><td>其余 3 个</td><td>NN</td><td>4C1 = 4</td></tr>
+<tr><td>NN + 2</td><td>AAA</td><td>其余 2 个</td><td>4C2 = 6</td></tr>
+<tr><td>其余 4 个</td><td>AAA</td><td>NN</td><td>1</td></tr>
+<tr><td colspan="3"><b>合计</b></td><td><b>23</b></td></tr>
+</table>
+
+<h3>21. 随机分组的概率 → 固定那几个，剩下的填空</h3>
+<p class="src"><b>出处：</b>T016(c) <span class="ok">✓</span>、T033(d) <span class="ok">✓</span>、T019(d) <span class="todo">未做</span></p>
+<ul>
+<li>分母 = 无限制的分组数（同第 17 类）；分子：把指定的几个放进某一组，再从其余的里补满这一组；每个可能的组都算一遍再相加。字母一律当 distinct。</li>
+<li>T016(c) RECORDERS 分成 5、4 两组，3 个 R 同组：R 在 5 人组 6C2，在 4 人组 6C1 → <b>(15 + 6)/9C5 = 21/126 = 1/6</b>（你的红笔：“完全正确，所有字母当 distinct”）</li>
+<li>T033(d) HAPPINESS 分成 5、4，PP 在一组、SS 在另一组：PP 在 5 人组 5C3 + SS 在 5 人组 5C3 → <b>20/126 = 10/63</b></li>
+<li>T019(d) 11 人分成 6、3、2，Ali、Ben、Charlie 同组：6 人组 8C3 × 5C3 = 560；3 人组 8C6 = 28；2 人组放不下 → <b>588/4620 = 7/55</b></li>
+</ul>
+
+<!-- ============================ 四、概率 ============================ -->
+<h2>四、概率里的排列组合</h2>
+
+<h3>22. 选择型概率：重复字母 / 数字一律当 distinct <span class="star">★</span></h3>
+<p class="src"><b>出处：</b>笔记 ③；T011(c) <span class="ok">✓</span> T014(c) <span class="x">✗</span> T021(a) <span class="ok">✓</span> T029(c) <span class="ok">✓</span> T030(c) <span class="x">✗</span> T034(d) T035(c)；人：T008 T020(a) T022(a) T026(b)</p>
+<ul>
+<li>随机选或随机分组时，每张卡都不同：两个 T 记作 T₁、T₂，“恰好一个 T”就是 2C1；分母用 nCr。</li>
+<li>选法按“每种重复字母各取几个”列表，用 3C2 × 2C1 这类式子算个数。</li>
+<li>数字题别把“数字是几”和“有几个”搞混（你在【U5】T02 的 Note）。</li>
+</ul>
+<table>
+<tr><th>题</th><th>做法</th><th>答案</th></tr>
+<tr><td>T011(c) TOMORROW 选 4，≥1 O 且 ≥1 R</td><td>O/R/MWT：(1,1,2)18 + (1,2,1)9 + (2,1,1)18 + (2,2,0)3 + (3,1,0)2 = 50，÷ 8C4 = 70</td><td>5/7 <span class="ok">✓</span></td></tr>
+<tr><td>T014(c) 1,2,2,3,4,4,4,5 选 3 个都不同</td><td>2s/4s/{1,3,5}：(0,0,3)1 + (0,1,2)3C1·3C2 = 9 + (1,0,2)2C1·3C2 = 6 + (1,1,1)2C1·3C1·3C1 = 18 = 34，÷ 8C3 = 56</td><td>17/28 <span class="x">✗</span>（你曾得 4/7）</td></tr>
+<tr><td>T021(a) RETRIEVES 选 3，≥1 E</td><td>1 − 6C3/9C3 = 1 − 20/84；或列表 45 + 18 + 1 = 64</td><td>16/21 <span class="ok">✓</span></td></tr>
+<tr><td>T029(c) ANDROMEDA 选 4，≥1 D 且恰好 1 A</td><td>AD__ 2C1·2C1·5C2 = 40 + ADD_ 2C1·5C1 = 10 = 50，÷ 9C4 = 126</td><td>25/63 <span class="ok">✓</span></td></tr>
+<tr><td>T030(c) INTELLECT 选 4，≥1 E 且恰好 1 T</td><td>TE__ 2·2·5C2 = 40 + TEE_ 2·1·5C1 = 10 = 50，÷ 9C4 = 126，问的是百分比</td><td>39.7% <span class="x">✗</span></td></tr>
+<tr><td>T034(d) SEYCHELLES 选 5，含 3 个 E</td><td>7C2 / 10C5 = 21/252</td><td>1/12 <span class="todo">未做</span></td></tr>
+<tr><td>T035(c) ZOOLOGICAL 选 2，两个不同</td><td>1 − (3C2 + 2C2)/10C2 = 1 − 4/45</td><td>41/45 <span class="todo">未做</span></td></tr>
+</table>
+<div class="box you"><div class="t">你的手写结论</div>
+<ul>
+<li>“Select at random → 概率题 → 每个字母 distinct，不要被骗了。”（T030(c) 第一次按字母种类数出 48 种 <span class="x">✗</span>）</li>
+<li>“组合中不可先选每种元素的种类再随便选，要用组合分类讨论。”（T014(c)）</li>
+<li>“一定注意是求 selection 还是 probability。”（T029(c)）</li>
+</ul></div>
+<div class="box ms"><div class="t">MS 另解</div>
+“恰好 1 个 X + 至少 1 个 Y” 可以写成：放好 X 后用“全部 − 一个 Y 都没有”。T029(c)：2C1 × (7C3 − 5C3) = 2 × (35 − 10) = 50；T030(c)：2C1 × (7C3 − 5C3) = 50。<br>
+也可以用逐个抽取的概率乘积再 × 排列数，例如 T021(a)：1 − (6/9 × 5/8 × 4/7)。</div>
+
+<h3>23. 排列型概率：分子分母同一口径</h3>
+<p class="src"><b>出处：</b>T005(b) <span class="ok">✓</span> T037(b) <span class="ok">✓</span> T028(b) <span class="x">✗</span> T015(c) <span class="todo">未做</span> T025(b) <span class="todo">未做</span></p>
+<ul>
+<li>分子分母用同一套口径就行：要么都当 distinct（分母 n!），要么都除重复（分母 n!/(a!b!…)）。</li>
+<li>DELIVERED 两个 D 之间恰好 4 个：<b>4 × 2 × 7! / 9! = 1/9</b>；DAFFODILS 同理 1/9；CANADIANS（都除重复）1/9。</li>
+<li>ALLIGATOR：5/378（第 9 类）；REGENERATE 辅音元音交替：1/126（第 6 类）。</li>
+<li>你的红笔：“概率题统一认为随机抽取，不是先列出所有不同的 arrangement 再在其中随机抽。”</li>
+</ul>
+
+<!-- ============================ 五、读题 ============================ -->
+<h2>五、读题小坑与 MS 给分要点</h2>
+<ul>
+<li><b>看清问的是选法数、概率，还是百分比：</b>T030(c) 要百分比 39.7%；T029(c) 要概率。</li>
+<li><b>选 4 个字母写 9C4，不要写 9C5：</b>MS 写明 “Do not condone 9C5 unless there is a clear explanation”。你在 T029(c) 写的是 9C5 = 126，数值一样，但可能不给分。</li>
+<li><b>“not all together” ≠ “no two together”：</b>前者用总数 − 全连（第 5 类），后者用插空（第 6 类）。</li>
+<li><b>同一道题里口径会变：</b>T007 (a)–(c) 只看颜色（同色相同），(d) 选书时书各不相同。</li>
+<li><b>人永远不同；只看颜色时同色相同；概率题里的字母、数字一律当 distinct。</b></li>
+<li><b>组的大小和名字决定要不要除</b>（第 17–19 类）；分字母时相同字母不区分。</li>
+<li><b>两端固定以后，后面的相邻 / 间隔只在中间那段算</b>（POSSESSION P…N）。</li>
+<li><b>两端是不同的人或字母要 ×2</b>（T026(d)、T027(b) 两次都漏了）；<b>剩下有重复要整体除</b>（T027(b) 漏了 ÷3!）。</li>
+<li><b>如果补集里的总数本身也要列表才能算，就直接正面列表</b>（T012(c)）。</li>
+<li><b>答案：</b>排列组合要精确整数（“Exact answer only”）；概率给最简分数或 3 位有效数字。</li>
+<li><b>给分结构：</b>M 分看式子结构（如 7!/2! × k、6C2 × k），B 分看某一种情况算对，最后 A1。分类讨论时每一行写清是哪种情况（MS 常写 “identified scenario”），最后算错也能拿到 M、B 分；只写答案没有过程时，很多题只有 SC B1。</li>
+</ul>
+
+<!-- ============================ 附录 ============================ -->
+<h2 class="pb">附录 A　38 题一览（题型 · 答案 · 你的情况）</h2>
+<p class="note">“情况”一栏：<span class="ok">✓</span> 做对；<span class="x">✗</span> 做错（已订正）；<span class="todo">未做</span>；括号里是你作答所在的旧册编号。类别号对应正文第 1–23 类。</p>
+<table>
+<tr><th style="width:9%">题号</th><th style="width:13%">来源</th><th style="width:16%">内容</th><th>小题 → 类别 · 答案</th><th style="width:17%">你的情况</th></tr>
+<tr><td>T001</td><td>2020 F/M 52 Q1</td><td>40 人坐车</td><td>13 · 38C4 = 73815</td><td><span class="ok">✓</span>【全】T001</td></tr>
+<tr><td>T002</td><td>2020 F/M 52 Q4</td><td>蜡烛</td><td>(a) 2 · 84；(b) 3+4 · 196</td><td><span class="ok">✓</span>【全】T002</td></tr>
+<tr><td>T003</td><td>2021 F/M 52 Q6</td><td>CATERPILLAR</td><td>(a) 1 · 4989600；(b) 2+4 · 70560；(c) 15 · 21</td><td><span class="ok">✓</span>【全】T003</td></tr>
+<tr><td>T004</td><td>2022 F/M 52 Q5</td><td>3B 4G 5A</td><td>(a) 13 · 175；(b) 14 · 248；(c) 2+3 · 4838400</td><td><span class="ok">✓</span>【全】T004</td></tr>
+<tr><td>T005</td><td>2023 F/M 52 Q7</td><td>DELIVERED</td><td>(a) 3+4 · 1800；(b) 7/23 · 1/9；(c) 15 · 25</td><td>(a)(b)<span class="ok">✓</span> (c)<span class="x">✗</span>【全】T005</td></tr>
+<tr><td>T006</td><td>2024 F/M 52 Q6</td><td>6M 4W 委员会/合影</td><td>(a) 14 · 240；(b) 3 · 34560；(c) 10 · 241920</td><td>(a)<span class="x">✗</span> (b)(c)<span class="ok">✓</span>【U5】T01</td></tr>
+<tr><td>T007</td><td>2025 F/M 52 Q6</td><td>彩色书</td><td>(a) 1 · 151200；(b) 3+4 · 7560；(c) 7 · 16800；(d) 15 · 60</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T008</td><td>2026 F/M 52 Q1</td><td>7M 5W 概率</td><td>14 · 28/33</td><td><span class="ok">✓</span>【概】T12</td></tr>
+<tr><td>T009</td><td>2026 F/M 52 Q2</td><td>ATTENTIVE</td><td>(a) 5 · 6000；(b) 8 · 8400</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T010</td><td>2020 M/J 52 Q6</td><td>SUMMERTIME</td><td>(a) 2 · 6720；(b) 4 · 241920；(c) 15 · 16</td><td><span class="ok">✓</span>【全】T010</td></tr>
+<tr><td>T011</td><td>2021 M/J 52 Q6</td><td>TOMORROW</td><td>(a) 1 · 3360；(b) 5 · 96；(c) 22 · 5/7</td><td><span class="ok">✓</span>【全】T011；(c) Mock 1 Q1</td></tr>
+<tr><td>T012</td><td>2022 M/J 52 Q6</td><td>CROCODILE</td><td>(a) 1 · 90720；(b) 4 · 1800；(c) 16 · 50；(d) 19 · 80（MS）</td><td>(a)–(c)<span class="ok">✓</span> (d)<span class="x">✗</span>【全】T012</td></tr>
+<tr><td>T013</td><td>2023 M/J 52 Q6</td><td>6S 8C 11R</td><td>(a) 14 · 26964；(b) 3 · 1728；(c) 6 · 151200</td><td><span class="ok">✓</span>【全】T013</td></tr>
+<tr><td>T014</td><td>2024 M/J 51 Q7</td><td>数字 1,2,2,3,4,4,4,5</td><td>(a) 1 · 3360；(b) 5 · 96；(c) 22 · 17/28</td><td>(a)(b)<span class="ok">✓</span> (c)<span class="x">✗</span>【U5】T02</td></tr>
+<tr><td>T015</td><td>2024 M/J 52 Q7</td><td>REGENERATE</td><td>(a) 1 · 75600；(b) 9 · 144；(c) 6/23 · 1/126</td><td>(a)<span class="ok">✓</span> (b)<span class="x">✗</span> (c)<span class="todo">未做</span>【U5】T03</td></tr>
+<tr><td>T016</td><td>2024 M/J 53 Q6</td><td>RECORDERS</td><td>(a) 1 · 30240；(b) 5 · 720；(c) 21 · 1/6</td><td><span class="ok">✓</span>【U5】T04</td></tr>
+<tr><td>T017</td><td>2025 M/J 51 Q5</td><td>9G 6P 5D 乐手</td><td>(a) 14 · 10710；(b) 18 · 12096000</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T018</td><td>2025 M/J 52 Q6</td><td>AMALGAMATE</td><td>(a) 6 · 120；(b) 7 · 10080；(c) 15 · 16</td><td><span class="ok">✓</span>【U5】T11</td></tr>
+<tr><td>T019</td><td>2025 M/J 53 Q7</td><td>7M 4W，Ali Ben Charlie</td><td>(a) 4 · 3600；(b) 3 · 241920；(c) 17 · 4620；(d) 21 · 7/55</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T020</td><td>2025 M/J 55 Q6</td><td>darts 7M 5W</td><td>(a) 14 · 14/99；(b) 18 · 34650；(c) 18 · 27300；(d) 7 · 960</td><td>(a)(b)<span class="ok">✓</span> (c)<span class="x">✗</span> (d)<span class="todo">未做</span>【U5】T13</td></tr>
+<tr><td>T021</td><td>2026 M/J 51 Q5</td><td>RETRIEVES</td><td>(a) 22 · 16/21；(b) 5 · 720；(c) 7 · 4200</td><td><span class="ok">✓</span> Mock 1 Q4</td></tr>
+<tr><td>T022</td><td>2026 M/J 52 Q1</td><td>6M 9W；13 人分组</td><td>(a) 14 · 41/143；(b) 17 · 60060</td><td><span class="ok">✓</span>【概】T15</td></tr>
+<tr><td>T023</td><td>2026 M/J 52 Q3</td><td>三位数</td><td>(a) 12 · 42；(b) 12 · 75</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T024</td><td>2026 M/J 53 Q6</td><td>POSSESSION</td><td>(a) 3+4 · 1800；(b) 2+7 · 90；(c) 15 · 16</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T025</td><td>2026 M/J 55 Q7</td><td>CANADIANS</td><td>(a) 3+4 · 1800；(b) 7/23 · 1/9；(c) 20 · 23</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T026</td><td>2020 O/N 52 Q6</td><td>Ahmed / Baker 家</td><td>(a) 17 · 84；(b) 13 · 5/42；(c) 4 · 282240；(d) 7 · 70560</td><td>(a)–(c)<span class="ok">✓</span> (d)<span class="x">✗</span>【全】T017</td></tr>
+<tr><td>T027</td><td>2021 O/N 52 Q4</td><td>TELESCOPE</td><td>(a) 1 · 60480；(b) 7 · 10080</td><td>(a)<span class="ok">✓</span> (b)<span class="x">✗</span>【全】T018</td></tr>
+<tr><td>T028</td><td>2022 O/N 52 Q7</td><td>ALLIGATOR</td><td>(a) 3 · 5040；(b) 9/23 · 5/378；(c) 15 · 35</td><td>(a)(c)<span class="ok">✓</span> (b)<span class="x">✗</span>【全】T019</td></tr>
+<tr><td>T029</td><td>2023 O/N 52 Q7</td><td>ANDROMEDA</td><td>(a) 6 · 720；(b) 4 · 1800；(c) 22 · 25/63</td><td><span class="ok">✓</span>【全】T020</td></tr>
+<tr><td>T030</td><td>2024 O/N 51 Q7</td><td>INTELLECT</td><td>(a) 3 · 10080；(b) 4 · 900；(c) 22 · 39.7%</td><td>(a)(b)<span class="ok">✓</span> (c)<span class="x">✗</span>【U5】T05</td></tr>
+<tr><td>T031</td><td>2024 O/N 52 Q2</td><td>ALGEBRAIC</td><td>(a) 1 · 181440；(b) 8 · 105840</td><td><span class="ok">✓</span>【U5】T06</td></tr>
+<tr><td>T032</td><td>2024 O/N 52 Q5</td><td>10V 6G 5P</td><td>(a) 14 · 15750；(b) 14 · 10935</td><td><span class="ok">✓</span>【U5】T07</td></tr>
+<tr><td>T033</td><td>2024 O/N 53 Q6</td><td>HAPPINESS</td><td>(a) 1 · 90720；(b) 11 · 85680；(c) 9 · 3120；(d) 21 · 10/63</td><td>(a)(b)(d)<span class="ok">✓</span> (c)<span class="x">✗</span>【U5】T08</td></tr>
+<tr><td>T034</td><td>2025 O/N 51 Q7</td><td>SEYCHELLES</td><td>(a) 1 · 151200；(b) 7 · 5880；(c) 5 · 3000；(d) 13/22 · 1/12</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T035</td><td>2025 O/N 52 Q7</td><td>ZOOLOGICAL</td><td>(a) 3+4 · 15120；(b) 7 · 26880；(c) 22 · 41/45</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T036</td><td>2025 O/N 53 Q2</td><td>16S 10D 委员会</td><td>14 · 174300</td><td><span class="todo">未做</span></td></tr>
+<tr><td>T037</td><td>2025 O/N 53 Q3</td><td>DAFFODILS</td><td>(a) 2+4 · 1800；(b) 7/23 · 1/9</td><td><span class="ok">✓</span> Mock 1 Q2</td></tr>
+<tr><td>T038</td><td>2025 O/N 55 Q5</td><td>8S 5H 12T 运动员</td><td>(a) 14 · 12600；(b) 5 · 36000；(c) 6 · 2880</td><td><span class="todo">未做</span></td></tr>
+</table>
+
+<h2>附录 B　新旧编号对照</h2>
+<table>
+<tr><th style="width:12%">旧册</th><th>对应新册 T 号</th></tr>
+<tr><td>【全】</td><td>T001–T013 编号相同；T014→T015，T015→T018，T016→T022，T017→T026，T018→T027，T019→T028，T020→T029，T021→T031，T022→T032，T023→T035</td></tr>
+<tr><td>【U5】</td><td>T01→T006，T02→T014，T03→T015，T04→T016，T05→T030，T06→T031，T07→T032，T08→T033，T09→T007，T10→T017，T11→T018，T12→T019，T13→T020，T14→T034，T15→T035，T16→T036，T17→T037，T18→T038，T19→T009，T20→T021，T21→T023，T22→T024，T23→T025</td></tr>
+<tr><td>【概】</td><td>T12→T008，T15→T022；其余（T01 T03 T09 T10 T16 T17 T19 T21 T22）是纯概率 / 分布题，不在本册</td></tr>
+<tr><td>未练习册</td><td>Mock Set 1：Q1→T011(c)，Q2→T037，Q3→【概】T09，Q4→T021</td></tr>
+</table>
+
+<h2>附录 C　概率部分（【概】册）</h2>
+<ul>
+<li><b>T01(b)</b>（2024 F/M 52 Q1，条件概率）：把 11 抄成了 7，得 27/35，应为 <b>33/41</b> <span class="x">✗</span></li>
+<li><b>T17(a)</b>（2026 M/J 53 Q4）：树状图要画满三层：硬币 → 第一个 disc → 第二个 disc，不放回，第二次的分母要减 1（A 袋 8 个 → /7，B 袋 9 个 → /8）</li>
+<li>做对的：T03 树状图 17/27、P(H | no red) = 1/2；T09 3/7、85/97（Mock 1 Q3，“所有 marble 当 distinct”）；T10 x = 42、23/63；T16 1/5、0.27、24/73；T19 x = 0.7、14/33 <span class="ok">✓</span></li>
+<li>条件概率统一写 P(A | B) = P(A ∩ B)/P(B)，先在树上标好每条路径再代入。</li>
+</ul>
+
+<h2>附录 D　还没做的题（按题型）</h2>
+<table>
+<tr><th style="width:30%">类别</th><th>题目</th></tr>
+<tr><td>4 / 5 不相邻、not all together</td><td>T007(b)、T009(a)、T024(a)、T025(a)、T034(c)、T035(a)、T038(b)、T019(a)</td></tr>
+<tr><td>6 插空 / 交替 / 至少隔 k 个</td><td>T015(c)、T038(c)</td></tr>
+<tr><td>7 恰好隔 n 个</td><td>T007(c)、T020(d)、T024(b)、T025(b)、T034(b)、T035(b)</td></tr>
+<tr><td>8 至少隔 n 个</td><td>T009(b)</td></tr>
+<tr><td>3 相邻</td><td>T019(b)</td></tr>
+<tr><td>12 组成数字</td><td>T023(a)(b)</td></tr>
+<tr><td>13–15 选择</td><td>T007(d)、T017(a)、T024(c)、T036、T038(a)</td></tr>
+<tr><td>17–21 分组</td><td>T017(b)、T019(c)(d)、T025(c)；T012(d) 按 MS 重做</td></tr>
+<tr><td>22 选择型概率</td><td>T034(d)、T035(c)</td></tr>
+<tr><td>1 基础排列</td><td>T007(a)、T034(a)</td></tr>
+</table>
+
+</body>
+</html>
