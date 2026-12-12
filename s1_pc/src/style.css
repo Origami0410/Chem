@@ -18,7 +18,7 @@ b { font-weight: 700; }
   padding: 3.5pt 9pt 3.5pt 42pt; margin: 2pt 0 4pt 0; break-inside: avoid; break-before: avoid; font-size: 10pt; line-height: 1.55; }
 .sum .t { position: absolute; left: 8pt; top: 4.5pt; font-weight: 700; font-size: 9pt; color: #fff; background: #3d6db5; border-radius: 2pt; padding: 0 3pt; line-height: 1.5; }
 .sum .r { display: flex; gap: 6pt; }
-.sum .k { flex: 0 0 auto; min-width: 34pt; font-weight: 700; font-size: 9pt; color: #3d6db5; padding-top: 0.6pt; }
+.sum .k { flex: 0 0 auto; min-width: 58pt; font-weight: 700; font-size: 9pt; color: #3d6db5; padding-top: 0.6pt; }
 .sum .v { flex: 1 1 auto; }
 .tag { display: inline-block; font-size: 8.5pt; font-weight: 700; color: #3d6db5; border: 0.8pt solid #3d6db5; border-radius: 2pt; padding: 0 3pt; margin-right: 5pt; line-height: 1.45; }
 .tag.r { color: #c0392b; border-color: #c0392b; }
