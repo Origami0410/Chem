@@ -1,0 +1,27 @@
+<h1><span class="num">4.2-D</span>Tracing a program</h1>
+<div class="legend">追踪题每次的程序都不同，没有句子可背，背的是下面这些读法。规律归纳自 «s21·11» Q3(b)、«s21·12» Q4(a)、«w22·11» Q6(a)、«w22·12» Q7(a)、«w23·12» Q9(b)、«s25·11» Q8(a)、«s25·13» Q5(a)(i) 等追踪题。</div>
+
+<h2>① Common mistakes<span class="zh">最容易读错的地方（每条指令的作用见指令表）</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li><b>有 # 才是数值</b>。ADD #5 加的是 5；ADD 5 加的是地址 5 里的内容。</li>
+<li>LDI 要<b>查两次</b>：先取出地址，再去那个地址取数。LDX 先把地址<b>加上 IX</b> 再查。</li>
+<li>Load 会把 ACC 的旧值<b>整个覆盖</b>，连续两次 load 只留最后一次。</li>
+<li>STO、MOV IX、CMP、INC IX 都<b>不改 ACC</b>。</li>
+<li>JPE 相等才跳，JPN 不相等才跳；条件不满足就执行下一行。</li>
+<li>ACC 栏填 ASCII 码，Output 栏填<b>字符</b>。A 是 65，字符 0 是 48，数字 n 的字符码是 n + 48。</li>
+</ul></div></div>
+
+<h2>② Filling in the trace table<span class="zh">填表</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>按<b>执行顺序</b>往下写，不按地址顺序；跳过的指令不写。</li>
+<li>只在<b>值发生变化</b>的那一格写新值，其余留空。</li>
+<li>进入下一轮循环时，IX、计数器和内存都用<b>最新值</b>，不回到初值。</li>
+<li>同一题里的几个小程序，若题干说每次都重新载入初值，就各自从初值开始。</li>
+<li>停在 END，或题干规定的停止条件；停止前先判断最后一次比较的结果。</li>
+</ul></div></div>
+
+<h2>③ Purpose of a program<span class="zh">说明整段程序的作用</span></h2>
+<div class="box"><div class="hd">«w22·11» Q6(a)(ii)　写整体效果，不逐行翻译<span class="mk">[1]</span></div>
+<div class="bd"><ul class="ms">
+<li>It <b>swaps the contents</b> of memory addresses X and Y ⟦1⟧ ⟨特征：LDD 和 STO 交替出现，并且用到第三个临时地址⟩</li>
+</ul></div></div>

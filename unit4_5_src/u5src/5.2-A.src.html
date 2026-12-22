@@ -1,0 +1,39 @@
+<h1><span class="num">5.2-A</span>Compiler and interpreter</h1>
+<div class="legend">合并自 «s26·11» Q2、«s22·12» Q6(a)(b)、«w21·11» Q4(d)、«s25·13» Q3(a)、«w23·11» Q6(a)、«s24·11» Q3、«s23·12» Q7(b)、«s23·13» Q5(a)、«s24·12» Q8(a)、«s21·12» Q7(b)(i)、«w25·12» Q10(a)、«w22·12» Q1(b)(i)、«w25·13» Q8(a)。</div>
+
+<h2>① Why code is translated<span class="zh">为什么要翻译</span></h2>
+<div class="box"><div class="hd">«s26·11» Q2(a)　1 mark each to max 2；只写 read 不给分，要写 process<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Programmers use <b>high-level languages</b> but computers use <b>machine code</b>, so code must be translated before the computer can <b>process</b> it ⟦3⟧ ⟨两边语言不同 ＋ 高级语言转成机器码 ＋ 电脑才能处理⟩</li>
+</ul></div></div>
+
+<h2>② How they work<span class="zh">工作方式</span></h2>
+<table class="cmp"><colgroup><col style="width:104px"><col><col></colgroup>
+<tr><th></th><th>Compiler</th><th>Interpreter</th></tr>
+<tr><td class="k">Translation<span class="zh">翻译</span></td><td>Translates the <b>whole program</b> before running it ⟦1⟧ «w21·11 s22·12 w23·11 s25·13»</td><td>Translates and runs <b>one line at a time</b> ⟦1⟧ «w21·11 s22·12 w23·11 s25·13»</td></tr>
+<tr><td class="k">Errors<span class="zh">报错</span></td><td>Reports <b>all errors at the end</b> of translation ⟦1⟧ «s22·12 s25·13»</td><td><b>Stops</b> as soon as an error is found, so its position is easy to see ⟦2⟧ «s22·12 w23·11 s24·11 s25·13 s26·11»</td></tr>
+<tr><td class="k">Output<span class="zh">结果</span></td><td>If there are no errors, creates an <b>executable file</b> that runs without the <b>source code</b> ⟦2⟧ «w21·11 s22·12 s25·13»</td><td>Does not create an executable file ⟦1⟧ «o:s16·13»</td></tr>
+</table>
+
+<h2>③ While the program is being written<span class="zh">开发阶段：interpreter 的优点就是 compiler 的缺点</span></h2>
+<div class="note">An interpreter makes debugging easier ⟦1⟧ «w23·11»。比较题用 <b>whereas</b> 连接同一行；只问优点写左栏，只问 compiler 的缺点写右栏。</div>
+<table class="cmp"><colgroup><col style="width:104px"><col><col></colgroup>
+<tr><th></th><th>Interpreter <span class="k2 p">优</span></th><th>Compiler <span class="k2 m">缺</span></th></tr>
+<tr><td class="k">Fixing<span class="zh">改错</span></td><td>Errors can be corrected in <b>real time</b>, and the program continues from that point ⟦2⟧ «s21·12 w21·11 w23·11 s23·12 s23·13 s24·11 s25·13 w25·12 s26·11»</td><td>The code must be corrected, <b>recompiled</b> and re-run from the start ⟦2⟧ «w22·12 w23·11 w25·13»</td></tr>
+<tr><td class="k">Effect<span class="zh">看效果</span></td><td>The effect of changes is seen <b>immediately</b> ⟦1⟧ «w23·11 s23·12 s23·13 s24·11 s26·11»</td><td>The effect is only seen after re-running ⟦1⟧ «w23·11»</td></tr>
+<tr><td class="k">Reports<span class="zh">连带报错</span></td><td>Only <b>one error</b> is reported at a time, so there are no <b>dependent errors</b> ⟦2⟧ «s21·12 w23·11 s23·12 s23·13 s24·11 w25·12 s26·11»</td><td>One error may cause other <b>false errors</b> to be reported ⟦1⟧ «w22·12 w25·13»</td></tr>
+<tr><td class="k">Testing<span class="zh">局部测试</span></td><td><b>Incomplete code</b> can be tested, so a section can be checked before the rest works ⟦2⟧ «s21·12 w23·11 s23·12 s23·13 w25·12 s26·11»</td><td><b>Unfinished code</b> cannot easily be tested ⟦1⟧ «w22·12 w23·11 w25·13»</td></tr>
+<tr><td class="k">Time<span class="zh">耗时</span></td><td class="na">—</td><td>Large amounts of source code take <b>time</b> to compile ⟦1⟧ «w22·12 w25·13»<br><span class="opt2"><span class="k2 x">可不背</span>The program does not run if there are any errors ⟦1⟧</span> «w22·12 w25·13»<br><span class="opt2"><span class="k2 x">可不背</span>Slower to produce object code than an interpreter ⟦1⟧</span> «w22·12 w25·13»</td></tr>
+</table>
+
+<h2>④ When the program is complete<span class="zh">完成后：compiler 的优点</span></h2>
+<div class="box"><div class="hd">«s24·11» Q3(b)、«s23·13» Q5(a)(ii) max 3；«s24·12» Q8(a) max 2<span class="mk">[3]</span></div>
+<div class="bd"><ul class="ms">
+<li>Creates an <b>executable file</b>, so it can be tested repeatedly <b>without recompiling</b>, saving time ⟦3⟧ «s21·12 s23·12 s23·13 s24·12 w25·12» ⟨生成可执行文件 ＋ 反复测试不用重编译 ＋ 省时⟩</li>
+<li>Can be distributed <b>without the source code</b>, so users cannot edit or steal it ⟦2⟧ «s23·13 s24·11 w25·12» ⟨不用给源码 ＋ 用户改不了、偷不走⟩</li>
+<li>Users <b>do not need the translator</b> to run it, so no time is spent retranslating ⟦2⟧ «s21·12 s23·13 s24·11» ⟨运行时不需要翻译器 ＋ 不用再花时间翻译⟩</li>
+<li>Can be compiled for <b>different hardware</b>, which increases income ⟦2⟧ «s23·13»</li>
+<li>Several errors can be debugged at the same time ⟦1⟧ «s23·12» ⟨这一句用于在开发阶段选 compiler 时⟩</li>
+</ul></div></div>
+<div class="pick"><span class="lb">自选题</span>要选一种并说明理由时，选择本身<b>不给分</b>，分全在理由。写程序阶段选 <b>interpreter</b>，用 ③ 左栏；程序写完、要测试或发布时选 <b>compiler</b>，用 ④。两种都要写时，每边至少写两点。</div>
+<div class="note">第三种翻译器 assembler 见 4.2-B：An assembler translates assembly language into machine code.</div>

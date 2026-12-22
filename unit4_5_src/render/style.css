@@ -1,0 +1,20 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 900px; background: #fff; font-family: Arial, "Liberation Sans", "Noto Sans CJK SC", sans-serif; color: #111; padding: 44px 48px 40px; }
+h1 { font-size: 26px; color: #2f4f86; font-weight: 700; margin-bottom: 10px; }
+h1 .num { margin-right: 10px; }
+.src { font-size: 14px; color: #555; background: #eef2f8; border-left: 5px solid #2f4f86; padding: 7px 12px; margin-bottom: 22px; line-height: 1.6; }
+.src b { color: #2f4f86; }
+.src .old { color: #b5651d; font-weight: 700; }
+table { width: 100%; border-collapse: collapse; border: 1.5px solid #333; }
+th { background: #f2f2f2; font-size: 19px; padding: 10px; border-bottom: 3px double #333; text-align: left; }
+th.sub { font-size: 17px; color: #2f4f86; }
+td { padding: 14px 18px 16px; vertical-align: top; border-top: 1px solid #bbb; }
+.group { font-size: 16px; font-weight: 700; color: #2f4f86; margin-bottom: 8px; }
+.group .zh { color: #555; font-weight: 400; margin-left: 6px; }
+ul { list-style: none; }
+li { font-size: 18px; line-height: 1.45; padding-left: 26px; position: relative; margin: 5px 0; }
+li::before { content: "•"; position: absolute; left: 6px; }
+li .tag { display: inline-block; min-width: 0; font-weight: 700; }
+.alt { color: #2f6b3a; }
+.tip { margin-top: 18px; font-size: 15px; color: #8a4b00; background: #fff6e8; border-left: 5px solid #e0a040; padding: 9px 12px; line-height: 1.6; }
+.foot { margin-top: 14px; font-size: 13px; color: #888; }

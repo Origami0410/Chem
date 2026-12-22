@@ -1,0 +1,8 @@
+body { padding-top: 6px; padding-bottom: 0; }
+.box, .legend, .qp, .an, .note, table.cmp tr, ul.ms li, .sub { break-inside: avoid; }
+h2, .sub, .box .hd { break-after: avoid; }
+thead { display: table-header-group; }
+h2 + .note, h2 + .warn { break-before: avoid; }
+table.ans tr { break-inside: avoid; }
+body { width: auto; }
+.pick, .legend { break-inside: avoid; }

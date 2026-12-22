@@ -1,0 +1,34 @@
+.warn { background: #fbeeee; border-left: 5px solid #b03a2e; padding: 7px 12px; font-size: 14.5px; color: #7a1f1f; margin: 6px 0 10px; line-height: 1.6; }
+.nm { color: #6b6b6b; font-style: italic; }
+.k2 { display: inline-block; font-size: 11.5px; font-weight: 700; color: #fff; border-radius: 4px; padding: 0 6px; margin-right: 5px; vertical-align: 2px; font-style: normal; }
+.k2.p { background: #2e7d3c; }
+.k2.m { background: #b03a2e; }
+.k2.x { background: #8a8a8a; }
+.k2.r { background: #6a4c93; }
+table.cmp ul.ms li { font-size: 15.5px; margin: 3px 0; }
+table.cmp ul.ms li.ex { padding-left: 34px; }
+table.cmp ul.ms li.ex::before { left: 20px; }
+table.cmp td ul.ms { margin: 0; }
+table.tick { border-collapse: collapse; margin: 6px 0 4px; }
+table.tick th, table.tick td { border: 1px solid #999; padding: 5px 10px; font-size: 15px; }
+table.tick th { background: #f2f2f2; color: #2f4f86; text-align: center; }
+table.tick td.c { text-align: center; width: 62px; }
+.fig { text-align: center; margin: 6px 0 2px; }
+.cover h1 { font-size: 30px; margin-bottom: 6px; }
+.cover .subt { font-size: 18px; color: #444; margin-bottom: 18px; }
+.cover p { font-size: 15px; line-height: 1.75; color: #333; margin: 6px 0; }
+.toc { columns: 2; column-gap: 28px; font-size: 14.5px; line-height: 1.7; margin-top: 10px; }
+.toc div { break-inside: avoid; }
+.toc b { color: #2f4f86; }
+.toc a { color: inherit; text-decoration: none; }
+/* ---- Unit 1 additions (new class names only) ---- */
+table.ans { width: 100%; border-collapse: collapse; margin: 4px 0 10px; table-layout: fixed; }
+table.ans th { background: #f2f2f2; color: #2f4f86; font-size: 14px; padding: 5px 7px; border: 1px solid #bbb; text-align: left; }
+table.ans td { border: 1px solid #ccc; padding: 4px 7px; font-size: 14px; line-height: 1.4; vertical-align: top; }
+table.ans td.q { color: #444; }
+table.ans code, .mono { font-family: "DejaVu Sans Mono", monospace; font-size: 13.5px; }
+.flag { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #c0392b; border-radius: 4px; padding: 1px 7px; margin-right: 6px; }
+.box.gray { border-color: #bbb; }
+.box.gray .hd { color: #777; }
+.box.gray ul.ms { color: #777; }
+pre.wk { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; line-height: 1.35; background: #fafafa; border: 1px dashed #ccc; padding: 6px 10px; margin: 4px 0 6px; white-space: pre; }

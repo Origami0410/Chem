@@ -1,0 +1,34 @@
+<h1><span class="num">4.1-F</span>Ports: USB, HDMI and VGA</h1>
+<div class="legend">合并自 «s23·12» Q5(c)、«w24·11» Q3(b)(ii)、«w23·13» Q7(d)、«s25·13» Q2(c)、«w24·12» Q3(b)、«w22·11» Q7(e)、«w23·12» Q8(c)(i)、«o:s20·12» Q2(c)(iii)。</div>
+
+<h2>① Universal Serial Bus (USB)<span class="zh">传送、识别、优点</span></h2>
+<div class="box"><div class="bd">
+<div class="sub">How data is transmitted<span class="zh">怎么传（写一句够 1 分）</span></div>
+<ul class="ms">
+<li>Data is transferred <b>one bit at a time</b> ⟦1⟧ «s23·12»</li>
+<li>Transfer can be synchronous or asynchronous; USB 3 is full duplex and earlier versions are half duplex ⟦2⟧ «s23·12»</li>
+</ul>
+<div class="sub">How a device is recognised automatically<span class="zh">自动识别的过程</span></div>
+<ul class="ms">
+<li>Plugging in the device causes a <b>voltage change</b>, which the computer detects ⟦2⟧ «w24·11» ⟨电压变化 ＋ 电脑检测到⟩</li>
+<li>The device sends its code, and the OS finds it in the list of devices and loads the appropriate <b>device driver</b> ⟦3⟧ «w24·11» ⟨传来设备代码 ＋ 在设备列表里找到 ＋ 加载驱动⟩</li>
+</ul>
+<div class="sub">Benefits<span class="zh">优点，前半句是优点，后半句是展开</span></div>
+<ul class="ms">
+<li><b>Fast data transfer</b>, useful for large files such as videos ⟦2⟧ «w23·13 o:s20·12»</li>
+<li><b>Universal standard</b>, so all new computers have USB ports ⟦2⟧ «w23·13 o:s20·12»</li>
+<li><b>Plug and play</b>, so no separate driver needs to be installed ⟦2⟧ «o:s20·12»</li>
+<li>Can <b>power or charge</b> a device while it is in use ⟦2⟧ «o:s20·12»</li>
+</ul></div></div>
+
+<h2>② HDMI vs VGA<span class="zh">显示器接口</span></h2>
+<div class="note">«s25·13» Q2(c) [2]：HDMI 怎么传数据。«w24·12» Q3(b) [4]：为什么选 HDMI 而不选 VGA，1 mark for each bullet point。</div>
+<table class="cmp"><colgroup><col style="width:104px"><col><col style="width:262px"></colgroup>
+<tr><th></th><th>High Definition Multimedia Interface (HDMI)</th><th>Video Graphics Array (VGA)</th></tr>
+<tr><td class="k">Audio<span class="zh">声音</span></td><td>Carries <b>video and audio on a single cable</b>, so no separate sound cable is needed ⟦2⟧ «w23·13 w24·12 s25·13»</td><td class="nm">Transmits video only, not audio（非 MS）</td></tr>
+<tr><td class="k">Speed<span class="zh">速度</span></td><td>Has <b>higher bandwidth</b> and faster transfer rates, needed for high-resolution monitors ⟦2⟧ «w24·12 s25·13»</td><td><span class="k2 r">由对面推出</span>Has slower transfer rates</td></tr>
+<tr><td class="k">Signal<span class="zh">信号</span></td><td>Is <b>digital</b>, so no data is lost converting to analogue and back ⟦1⟧ «w24·12»</td><td class="nm">Transmits analogue video to a monitor or projector（非 MS）</td></tr>
+<tr><td class="k">How it is sent<span class="zh">怎么传</span></td><td>Sends a <b>stream</b> of <b>uncompressed digital signals</b>, using Transition-Minimized Differential Signalling (TMDS) ⟦3⟧ «s25·13» ⟨以数据流传送 ＋ 未压缩的数字信号 ＋ TMDS⟩</td><td class="na">—</td></tr>
+<tr><td class="k">Interference<span class="zh">干扰</span></td><td><span class="opt2"><span class="k2 x">可不背</span>Is less prone to interference ⟦1⟧</span> «w24·12»</td><td class="na">—</td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>要自己选接口时：显示类设备（monitor、VR headset）写 <b>HDMI</b>，其他外设（printer、flash drive、optical drive）写 <b>USB</b>，理由直接用上面的句子。</div>

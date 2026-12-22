@@ -1,0 +1,36 @@
+<h1><span class="num">4.1-E</span>Processor performance and number of cores</h1>
+<div class="legend">合并自 «s21·12» Q5(b)、«s22·11» Q6(b)、«w22·11» Q7(d)、«w22·13» Q4(c)、«s23·12» Q5(b)、«w23·11» Q5(c)、«w24·11» Q3(b)(i)、«s25·11» Q6(a)、«s25·13» Q2(b)、«w25·11» Q6(b)、«w25·12» Q3(c)、«o:w19·11» Q1(b)(ii)。</div>
+
+<h2>① How each change improves performance<span class="zh">改什么，为什么变快</span></h2>
+<div class="note">写出改动 1 分，对应解释 1 分。只问某一项时把该行写全。</div>
+<table class="cmp"><colgroup><col style="width:128px"><col></colgroup>
+<tr><th>Change</th><th>Explanation</th></tr>
+<tr><td class="k">Higher clock speed<span class="zh">主频</span></td><td><ul class="ms">
+<li><b>More F-E cycles</b> run per second, so more instructions are processed ⟦2⟧ «s21·12 s22·11 w22·13 s23·12 w24·11 w25·12»</li>
+<li class="opt"><span class="k2 x">可不背</span>One F-E cycle runs on each clock pulse ⟦1⟧ «s21·12»</li></ul></td></tr>
+<tr><td class="k">More cores<span class="zh">核心数</span></td><td><ul class="ms">
+<li>Instructions are split between cores and run <b>in parallel</b>, so tasks finish sooner ⟦3⟧ «s21·12 s22·11 w22·13 s23·12» ⟨指令分给不同核心 ＋ 并行执行 ＋ 完成更快⟩</li></ul></td></tr>
+<tr><td class="k">More cache memory<span class="zh">缓存</span></td><td><ul class="ms">
+<li>Cache is <b>fast access memory close to the CPU</b> that stores <b>frequently used</b> instructions and data ⟦2⟧ «s22·11 w22·11 s25·13 w25·12» ⟨离 CPU 近、访问快 ＋ 存常用指令和数据⟩</li>
+<li>More of these can be stored, so the CPU accesses slower RAM less often and does not wait for data ⟦3⟧ «s22·11 w22·11 w22·13 s23·12 s25·13 w25·12» ⟨存得更多 ＋ 少访问较慢的 RAM ＋ CPU 不用空等⟩</li></ul></td></tr>
+<tr><td class="k">More RAM<span class="zh">内存</span></td><td><ul class="ms">
+<li>More programs and data stay in RAM at the same time, so less virtual memory is needed ⟦2⟧ «w22·13 s23·12 s25·11»</li>
+<li>Less data is fetched from slower secondary storage, reducing latency ⟦3⟧ «w22·13 s23·12 s25·11» ⟨少从辅存读取 ＋ 辅存更慢 ＋ 等待更短⟩</li></ul></td></tr>
+<tr><td class="k">Wider bus<span class="zh">总线宽度</span></td><td><ul class="ms">
+<li>A wider <b>data bus</b> transfers more data at a time, so there is less delay ⟦2⟧ «s22·11 w24·11 s25·11»</li>
+<li>A wider <b>address bus</b> allows larger addresses, so more memory locations can be accessed directly ⟦2⟧ «s22·11 s25·11 o:w19·11»</li>
+<li class="opt"><span class="k2 x">可不背</span>… so the computer is less likely to run out of memory ⟦1⟧ «s25·11»</li></ul></td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>只选一项时写 <b>clock speed</b>，要两项再加 <b>cache memory</b>。题目给了具体主频就把倍数写出来，例如 2.1 GHz → 4 GHz：nearly twice as many F-E cycles per second。</div>
+<div class="an solo"><span class="lb">思路（非 MS）</span>n 位的 address bus 能直接访问 2ⁿ 个地址。</div>
+
+<h2>② Limits and drawbacks of more cores<span class="zh">为什么不一定更快 / 缺点</span></h2>
+<div class="box"><div class="hd">«w23·11» Q5(c)(ii) max 5；«w25·11» Q6(b) max 2。前两句两种问法都能用<span class="mk">[5] / [2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Cores must <b>communicate</b> with each other, which adds overheads and increases latency ⟦2⟧ «w23·11 w25·11»</li>
+<li>Not all <b>software</b> is designed for multiple cores, so some cores may be idle ⟦2⟧ «w23·11 w25·11»</li>
+<li><b>Memory access</b> may be slower than the cores, causing delay ⟦2⟧ «w23·11»</li>
+<li>More <b>heat</b> is generated, which could damage other components ⟦2⟧ «w25·11»</li>
+<li>Two computers may also differ in other hardware, e.g. more RAM for faster multitasking, or a GPU ⟦3⟧ «w23·11» ⟨比较两台电脑时才用：其他硬件不同 ＋ RAM 更多、多任务更快 ＋ 有 GPU⟩</li>
+<li class="opt"><span class="k2 x">可不背</span><b>Deadlock</b> may occur when cores wait for information from each other ⟦2⟧ «w25·11»</li>
+</ul></div></div>

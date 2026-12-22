@@ -1,0 +1,29 @@
+<h1><span class="num">4.2-B</span>Two-pass assembler</h1>
+<div class="legend">合并自 «w22·11» Q6(c)、«s23·12» Q3(a)、«w23·11» Q8(a)、«s26·11» Q2(c)、«o:s15·13» Q2、«o:s19·11» Q5(a)、«o:w17·11» Q4(c)。</div>
+
+<h2>① The two passes<span class="zh">两遍各做什么</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>An <b>assembler</b> translates assembly language into machine code ⟦1⟧ «w21·11 s26·11»</li>
+</ul></div></div>
+<table class="cmp"><colgroup><col><col></colgroup>
+<tr><th>First pass</th><th>Second pass</th></tr>
+<tr><td><ul class="ms">
+<li>Read the code <b>one line at a time</b>, removing comments and white space ⟦2⟧ «w22·11 s23·12»</li>
+<li>Add labels to create the <b>symbol table</b> ⟦1⟧ «s23·12 w23·11»</li>
+<li>Check that each opcode is in the <b>instruction set</b> ⟦1⟧ «w22·11»</li>
+<li>Expand macros, act on directives and convert data into binary ⟦3⟧ «o:s15·13 o:s19·11» ⟨展开宏 ＋ 处理伪指令 ＋ 数据转成二进制⟩</li></ul></td>
+<td><ul class="ms">
+<li>Read the code <b>one line at a time</b> again ⟦1⟧ «w22·11 s23·12»</li>
+<li>Replace symbolic addresses with <b>absolute addresses</b>, resolving forward references ⟦2⟧ «o:s15·13» ⟨符号地址换成绝对地址 ＋ 解决前向引用⟩</li>
+<li>Generate the <b>object code</b> ⟦1⟧ «w22·11 s23·12»</li></ul></td></tr>
+</table>
+<div class="pick"><span class="lb">最短答案</span>只问 first pass 的目的：<b>To create a symbol table</b>。只问 second pass 的目的：<b>To generate the object code</b>。</div>
+
+<h2>② How the symbol table is built<span class="zh">怎么建符号表</span></h2>
+<div class="box"><div class="hd">«o:w17·11» Q4(c)　max 3<span class="mk">[3]</span></div>
+<div class="bd"><ul class="ms">
+<li>Scan the instructions in sequence and check whether each symbolic address is already in the <b>symbol table</b> ⟦2⟧ ⟨依次扫描 ＋ 查表里有没有⟩</li>
+<li>If not, add it; if so, check whether its absolute address is known ⟦2⟧ ⟨没有就加入 ＋ 有就看地址是否已知⟩</li>
+<li>Enter the absolute address if it is known, otherwise mark it as <b>unknown</b> ⟦2⟧ ⟨已知就填 ＋ 未知先标 unknown⟩</li>
+</ul></div>
+<div class="an"><span class="lb">填表方法（非 MS）</span>从起始地址数起，每条指令、每个数据各占一个地址。先遇到引用、还没遇到定义的标签写 UNKNOWN，扫到定义那一行再把<b>那一行的地址</b>填回来。填的是地址，不是里面存的数。</div></div>

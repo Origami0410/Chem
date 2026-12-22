@@ -1,0 +1,33 @@
+<h1><span class="num">4.1-B</span>Registers</h1>
+<div class="legend">合并自 «w24·12» Q3(a)、«w23·11» Q5(a)、«s25·12» Q1(b)、«w22·13» Q4(a)(i)、«w21·12» Q8(a)、«w22·11» Q5(b)(i)、«w24·11» Q8(a)(b)、«w25·11» Q6(a)、«w25·13» Q6(b)、«w23·13» Q9(a)(ii)、«o:s18·11» Q8(a)。</div>
+
+<h2>① What a register is<span class="zh">定义</span></h2>
+<div class="box"><div class="hd">«o:s18·11» Q8(a)　1 mark per bullet to max 2<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>A small, fast storage location in the <b>processor</b> that <b>temporarily</b> holds the data, instruction or address being processed ⟦4⟧ ⟨小而快 ＋ 在处理器里 ＋ 临时存放 ＋ 正在处理的内容⟩</li>
+</ul></div></div>
+
+<h2>② What each register holds<span class="zh">作用</span></h2>
+<div class="note">名称 1 分，作用 1 分。单独问 MAR、MDR、SR 时每个最多 2 分。</div>
+<table class="cmp"><colgroup><col style="width:230px"><col></colgroup>
+<tr><th>Register</th><th>Role</th></tr>
+<tr><td class="k">Program Counter (PC)</td><td>Holds the <b>address of the next instruction</b> to be fetched ⟦1⟧ «s21·11 s22·11 w22·11 w23·11 w24·12 s25·12»</td></tr>
+<tr><td class="k">Memory Address Register (MAR)</td><td>Holds the <b>address</b> being read from or written to, copied from the PC ⟦2⟧ «s22·11 w21·12 w22·13 w23·11 w24·12 w25·13»</td></tr>
+<tr><td class="k">Memory Data Register (MDR)</td><td>Holds the <b>data or instruction</b> read from, or to be written to, the address in the MAR, then passes instructions to the CIR ⟦2⟧ «s22·11 w21·12 w22·13 w24·12 s25·12 w25·13»</td></tr>
+<tr><td class="k">Current Instruction Register (CIR)</td><td>Holds the instruction being <b>decoded and executed</b> ⟦1⟧ «s22·11 w23·11 s25·12 w25·11 w25·13»</td></tr>
+<tr><td class="k">Status Register (SR)</td><td>Holds <b>individual flags</b>, e.g. overflow, that are set by arithmetic and logic operations and checked to change the instruction sequence ⟦4⟧ «w22·11 w23·11 w24·11 s25·12» ⟨存一个个标志位 ＋ 由运算置位或清零 ＋ 可被检查 ＋ 从而改变指令顺序⟩</td></tr>
+<tr><td class="k">Accumulator (ACC)</td><td>Holds the <b>intermediate results</b> of arithmetic and logical operations ⟦1⟧ «w25·11»</td></tr>
+<tr><td class="k">Index Register (IX)</td><td>Holds a value that is <b>added to the operand</b> to form the address ⟦1⟧ «w22·11 w24·12»</td></tr>
+<tr><td class="k">Interrupt register</td><td>Holds details of the interrupts that have occurred ⟦1⟧ «s25·12»</td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>要自己写寄存器名称时，首选 <b>CIR</b> 和 <b>SR</b>，这两个最不容易被题干排除；不够再写 PC、MAR。</div>
+
+<h2>③ General purpose vs special purpose<span class="zh">区别</span></h2>
+<div class="note">«w24·11» Q8(b) [2]、«w23·13» Q9(a)(ii) [2]：1 mark for each difference。用 <b>whereas</b> 把同一行两格连起来。</div>
+<table class="cmp"><colgroup><col style="width:104px"><col><col></colgroup>
+<tr><th></th><th>Special purpose registers</th><th>General purpose registers</th></tr>
+<tr><td class="k">Use<span class="zh">用途</span></td><td>have one specific role ⟦合 1 点⟧ «w23·13 w24·11»</td><td>can be used for any purpose</td></tr>
+<tr><td class="k">Contents<span class="zh">内容</span></td><td>hold the <b>state</b> of the program's execution ⟦合 1 点⟧ «w23·13 w24·11»</td><td>hold <b>temporary data</b> during operations</td></tr>
+<tr><td class="k">Instructions<span class="zh">指令</span></td><td>can only be used by certain instructions ⟦合 1 点⟧ «w23·13»</td><td>can be used by most instructions</td></tr>
+</table>
+<div class="an solo"><span class="lb">思路（非 MS）</span>② 里的寄存器都算 special purpose。ACC 两边都说得通；纯 general purpose 的名字一般是 R1、R2 …</div>

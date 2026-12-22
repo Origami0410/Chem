@@ -1,0 +1,18 @@
+/* Unit 4 / 5 additions (new class names only; Unit 2 / 3 rules unchanged) */
+.pts { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #2f4f86; border-radius: 4px; padding: 0 6px; margin-left: 6px; vertical-align: 2px; white-space: nowrap; }
+.cn { display: block; font-size: 13.5px; line-height: 1.5; color: #6a7690; margin-top: 1px; font-weight: 400; }
+.pick { background: #eef6ef; border-left: 5px solid #2e7d3c; padding: 8px 12px; font-size: 14.5px; line-height: 1.65; color: #1f4d28; margin: 8px 0 12px; }
+.pick .lb { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #2e7d3c; border-radius: 4px; padding: 1px 7px; margin-right: 6px; }
+.an { margin-bottom: 0; }
+.an.solo { border-top: 0; border-left: 5px solid #e0a040; margin: 8px 0 12px; }
+li.opt, li.opt b { color: #8a8a8a; }
+.opt2 { color: #8a8a8a; }
+li.opt .pts, .opt2 .pts { background: #a3a3a3; }
+table.cmp td.code, .code { font-family: "DejaVu Sans Mono", monospace; font-size: 14.5px; }
+table.cmp td.k .code { font-weight: 700; }
+table.cmp td .also { display: block; font-size: 14px; color: #666; margin-top: 4px; }
+table.bits { border-collapse: collapse; margin: 6px 0; width: 100%; }
+table.bits td, table.bits th { border: 1px solid #bbb; padding: 5px 0; text-align: center; font-size: 15px; }
+table.bits td.nm2 { text-align: left; padding-left: 10px; font-weight: 700; font-size: 14.5px; width: 250px; background: #fafafa; }
+table.bits td.z { background: #fdebd0; font-weight: 700; } table.bits td.w { background: #dbe8fb; font-weight: 700; }
+table.bits td.rm { font-size: 13.5px; color: #666; width: 190px; }

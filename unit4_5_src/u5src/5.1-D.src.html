@@ -1,0 +1,37 @@
+<h1><span class="num">5.1-D</span>Utility software</h1>
+<div class="legend">合并自 «s23·12» Q5(d)(ii)、«s26·13» Q5(b)、«s21·11» Q2(a)、«w22·12» Q1(a)、«w21·12» Q7(c)、«s22·13» Q4(b)、«s23·11» Q3(c)、«w23·12» Q8(b)、«w23·13» Q5(b)(ii)、«w24·11» Q4(a)(ii)、«w25·12» Q8(b)(ii)、«s26·12» Q7(a)(iii)、«o:w19·12» Q1(b)。</div>
+
+<h2>① Purpose of utility software<span class="zh">总体用途</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>Helps users set up, analyse, <b>optimise and maintain</b> a computer, e.g. by checking it for faults ⟦1 点＋1 例⟧ «s23·12 s26·13»</li>
+</ul></div></div>
+
+<h2>② What each utility does<span class="zh">各工具的作用</span></h2>
+<div class="note">问名称和描述时，名称 1 分，描述 1–2 分。连线题也按这张表对。</div>
+<table class="cmp"><colgroup><col style="width:150px"><col></colgroup>
+<tr><th>Utility</th><th>What it does and why</th></tr>
+<tr><td class="k">Disk repair<span class="zh">磁盘修复<br>（disk contents analysis 只查不修，常合算一项）</span></td><td><ul class="ms">
+<li><b>Checks the disk for errors</b> and tries to fix them ⟦2⟧ «s21·11 w22·12 o:w19·12»</li>
+<li>Marks <b>bad sectors</b> so they are not used ⟦1⟧ «w21·12 w23·12 o:w19·12»</li>
+<li>Recovers lost data and restores <b>corrupted files</b> ⟦2⟧ «w23·12 o:w19·12»</li>
+<li>Reduces access times by optimising storage ⟦1⟧ «w21·12»</li></ul></td></tr>
+<tr><td class="k">Defragmentation<span class="zh">碎片整理</span></td><td><ul class="ms">
+<li>Saving and deleting files splits them across the disk, so the disk head must move between locations ⟦1⟧ «w23·12 s26·12» ⟨为什么会变慢⟩</li>
+<li>Moves the parts of each file into <b>contiguous blocks</b> ⟦1⟧ «s21·11 w21·12 s22·13 w22·12 s23·11 w23·12 s26·12» ⟨怎么整理⟩</li>
+<li>There is no need to search for the next block, so the <b>disk head moves less</b> and files are <b>accessed faster</b> ⟦3⟧ «w21·12 s22·13 s23·11 w23·12 s26·12» ⟨整理后：不用找下一块 ＋ 磁头移动减少 ＋ 访问更快⟩</li></ul></td></tr>
+<tr><td class="k">Back-up<span class="zh">备份</span></td><td><ul class="ms">
+<li><b>Automatically</b> copies data at <b>regular intervals</b>, so the user does not have to remember ⟦3⟧ «s21·11 s22·13 w22·12 w24·11» ⟨自动复制 ＋ 定期 ＋ 用户不用记着⟩</li>
+<li>Restores data if the original is <b>lost or corrupted</b> ⟦1⟧ «s21·11 s22·13 w22·12 w24·11»</li></ul></td></tr>
+<tr><td class="k">Disk formatter<span class="zh">磁盘格式化</span></td><td><ul class="ms">
+<li>Prepares a disk for <b>first use</b> and checks it for errors ⟦2⟧ «s21·11 w22·12 w23·12 w23·13 s26·13»</li>
+<li>Sets up a new <b>file system</b> and <b>file allocation table</b> ⟦2⟧ «w23·12 w23·13 s26·13»</li>
+<li>Erases all data and creates partitions, a boot sector and a volume label ⟦4⟧ «w23·12 s26·13» ⟨清除数据 ＋ 分区 ＋ 引导扇区 ＋ 卷标⟩</li></ul></td></tr>
+<tr><td class="k">File compression<span class="zh">文件压缩</span></td><td><ul class="ms">
+<li>Reduces file size, saving <b>storage space</b> and <b>transmission time</b> ⟦3⟧ «w22·12 w23·12»</li></ul></td></tr>
+<tr><td class="k">Virus checker<span class="zh">病毒检查</span></td><td><ul class="ms">
+<li>Scans for and removes <b>malicious code</b>, which frees RAM for other programs ⟦3⟧ «w21·12 w22·12» ⟨扫描 ＋ 删除占内存的恶意程序 ＋ 腾出 RAM⟩</li></ul></td></tr>
+<tr><td class="k">Disk clean-up<span class="zh">磁盘清理</span></td><td><ul class="ms">
+<li>Removes temporary and unwanted files to free storage ⟦1⟧ «w21·12»</li></ul></td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>首选 <b>disk repair</b>，配 bad sectors 或 corrupted files 那句：问提高性能、问非安全类工具、问恢复文件都能用。要第二种时写 <b>defragmentation</b>；问恢复文件时第二种写 <b>back-up</b>。</div>
+<div class="warn">⚠ 问工具怎样提高<b>性能</b>时，只写整理或扫描的过程不够，要写到 access time、head movement 或 RAM 这样的结果。</div>

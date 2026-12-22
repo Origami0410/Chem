@@ -1,0 +1,31 @@
+<h1><span class="num">5.1-C</span>File, hardware and security management</h1>
+<div class="legend">合并自 «w21·12» Q7(b)、«w24·11» Q4(a)(i)、«s23·11» Q3(a)、«w25·11» Q5(a)、«s26·13» Q5(a)(i)、«s22·13» Q4(a)、«w22·13» Q3、«s25·11» Q6(b)、«o:s20·12» Q2(c)(ii)。</div>
+
+<h2>① File management<span class="zh">文件管理</span></h2>
+<div class="box"><div class="hd">«w21·12» Q7(b) max 4；«w24·11» Q4(a)(i) max 2<span class="mk">[4]</span></div>
+<div class="bd"><ul class="ms">
+<li>Divide secondary storage into <b>file allocation units</b> and allocate space to files ⟦2⟧ «w21·12 w24·11» ⟨划分文件分配单元 ＋ 给文件分配空间⟩</li>
+<li>Specify the file system, e.g. FAT or NTFS, and maintain <b>directory structures</b> and <b>file naming conventions</b> ⟦3⟧ «w21·12 w24·11» ⟨规定文件系统 ＋ 维护目录结构 ＋ 命名规则⟩</li>
+<li>Control <b>access</b> to files by users and by other software ⟦2⟧ «w21·12 w24·11» ⟨用户访问权限 ＋ 其他软件的访问⟩</li>
+<li>Allow users to <b>search for</b>, create, rename, open, copy, move and delete files and folders ⟦2⟧ «w21·12 s22·13 w24·11 s25·11» ⟨搜索文件 ＋ 可执行的文件操作⟩</li>
+</ul></div></div>
+
+<h2>② Hardware management<span class="zh">硬件管理</span></h2>
+<div class="box"><div class="hd">«s23·11» Q3(a) max 4；«w25·11» Q5(a)(i)、«s26·13» Q5(a)(i) max 2<span class="mk">[4]</span></div>
+<div class="bd"><ul class="ms">
+<li>Install <b>device drivers</b>, so the computer can communicate with peripherals ⟦2⟧ «s22·13 w22·13 s23·11 w25·11 s26·13» ⟨安装驱动 ＋ 让电脑和外设通信⟩</li>
+<li>Manage <b>communication</b> between devices and <b>transfer data</b> to and from peripherals, e.g. input and output devices ⟦2 点＋1 例⟧ «s22·13 s23·11 w25·11 s25·11 s26·13» ⟨设备之间的通信 ＋ 与外设双向传数据，如输入、输出设备⟩</li>
+<li>Manage <b>buffers</b>, so data transfers smoothly between devices of different speeds ⟦2⟧ «s23·11» ⟨管理缓冲区 ＋ 不同速度的设备之间传输顺畅⟩</li>
+<li>Handle hardware <b>interrupts</b>, send control signals to devices and manage queues ⟦3⟧ «s23·11 w25·11 o:s20·12» ⟨处理硬件中断 ＋ 发控制信号 ＋ 管理队列⟩</li>
+<li>Translate data from I/O devices and <b>hide hardware differences</b> from applications ⟦2⟧ «s26·13» ⟨转换 I/O 数据 ＋ 硬件抽象⟩</li>
+<li>Manage <b>power</b>, e.g. sleep states ⟦1⟧ «s26·13»</li>
+</ul></div></div>
+
+<h2>③ Security management<span class="zh">安全管理</span></h2>
+<div class="box"><div class="hd">«w25·11» Q5(a)(ii)　1 mark per bullet point, max 2<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Prevent unauthorised access by <b>authenticating</b> users and processes, e.g. with accounts and passwords ⟦3⟧ «s22·13 w22·13 w25·11 s26·13» ⟨防止未授权访问 ＋ 验证用户和进程 ＋ 管理账户和密码⟩</li>
+<li>Set <b>access rights</b> and permissions ⟦1⟧ «w25·11»</li>
+<li>Provide <b>recovery</b> of lost data, audit activity and keep logs ⟦2⟧ «w25·11» ⟨恢复丢失的数据 ＋ 审计并留日志⟩</li>
+<li>Install OS security <b>updates</b> and upgrade the firewall and anti-malware software ⟦2⟧ «s22·13 w25·11» ⟨OS 安全更新 ＋ 升级防火墙和反恶意软件⟩</li>
+</ul></div></div>

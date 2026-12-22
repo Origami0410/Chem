@@ -1,0 +1,22 @@
+<h1><span class="num">4.2-A</span>Assembly language instructions</h1>
+<div class="legend">合并自 «s22·13» Q3(b)、«w21·12» Q8(b)(ii)、«w22·13» Q6(c)、«w23·11» Q8(b)(i)、«w23·12» Q9(a)、«w25·13» Q6(c)、«o:w18·12» Q3(a)。</div>
+
+<h2>① Instruction groups<span class="zh">指令分类</span></h2>
+<div class="note">组名 1 分，描述 1 分。组名要写全，考纲就是这五个名称。</div>
+<table class="cmp"><colgroup><col style="width:236px"><col><col style="width:200px"></colgroup>
+<tr><th>Instruction group</th><th>Description</th><th>Example</th></tr>
+<tr><td class="k">Arithmetic operations<span class="zh">算术运算</span></td><td>Perform addition and subtraction ⟦1⟧ «s22·13»</td><td class="code">ADD 100　INC ACC</td></tr>
+<tr><td class="k">Unconditional and conditional instructions<span class="zh">无条件与条件跳转</span></td><td>Move to another instruction ⟦1⟧ «s22·13»</td><td class="code">JMP 100　JPE 100</td></tr>
+<tr><td class="k">Compare instructions<span class="zh">比较</span></td><td>Compare the contents of the ACC with another value ⟦1⟧ «s22·13»</td><td class="code">CMP 100</td></tr>
+<tr><td class="k">Input and output of data<span class="zh">输入输出</span></td><td>Take an input from the user or output a character ⟦1⟧ «s22·13»</td><td class="code">IN　OUT</td></tr>
+<tr><td class="k">Data movement<span class="zh">数据传送</span></td><td class="nm">Move data between memory and registers（非 MS）</td><td class="code">LDM #2　STO 201</td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>首选 <b>arithmetic operations</b> 和 <b>unconditional and conditional instructions</b>。Data movement 最常被题干排除，别先写它。</div>
+<div class="an solo"><span class="lb">思路（非 MS）</span><span class="code">Again: ADD #5</span> 里，Again 是 label（当前地址的名字），ADD 是 opcode（做什么），#5 是 operand（对谁做）。</div>
+
+<h2>② Absolute and symbolic addressing<span class="zh">数字地址与符号地址</span></h2>
+<div class="box"><div class="hd">«o:w18·12» Q3(a)　定义每个 1 分，例子每个 1 分<span class="mk">[2] + [2]</span></div>
+<div class="bd"><ul class="ms">
+<li><b>Absolute addressing</b>: the operand is a <b>numeric address</b>, e.g. <span class="code">ADD 230</span> ⟦1 点＋1 例⟧</li>
+<li><b>Symbolic addressing</b>: the operand is a <b>word or symbol</b> that represents the address, e.g. <span class="code">ADD num1</span> ⟦1 点＋1 例⟧</li>
+</ul></div></div>

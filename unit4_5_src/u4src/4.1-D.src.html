@@ -1,0 +1,51 @@
+<h1><span class="num">4.1-D</span>Interrupts</h1>
+<div class="legend">合并自 «w22·11» Q5(c)(d)、«s22·11» Q6(a)(ii)、«s22·13» Q2(b)、«s23·11» Q6、«w23·13» Q9(c)(d)、«s25·12» Q1(c)、«w22·13» Q4(a)(ii)、«w21·12» Q7(a)。</div>
+
+<h2>① What an interrupt is<span class="zh">定义</span></h2>
+<div class="box"><div class="hd">«w22·11» Q5(c)　1 mark for each bullet point<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>A signal from a <b>device or process</b> seeking the <b>attention of the processor</b> ⟦2⟧ ⟨设备或进程发出的信号 ＋ 请求处理器注意⟩</li>
+</ul></div></div>
+
+<h2>② How an interrupt is handled<span class="zh">流程</span></h2>
+<div class="box"><div class="hd">«s22·11» Q6(a)(ii)、«s23·11» Q6　1 mark each to max 5<span class="mk">[5]</span></div>
+<div class="bd">
+<div class="sub">❶ Detect<span class="zh">检测</span></div>
+<ul class="ms">
+<li>A flag is set in the <b>interrupt register</b>, which is checked at the <b>start or end of each F-E cycle</b> ⟦3⟧ «s22·11 s22·13 w22·13 s23·11 w23·13 s25·12» ⟨置标志位 ＋ 检查 interrupt register ＋ 在每个周期的开始或结束⟩</li>
+</ul>
+<div class="sub">❷ Check priority<span class="zh">比优先级</span></div>
+<ul class="ms">
+<li>Identify the source of the interrupt and check its <b>priority</b> ⟦2⟧ «s22·11 s22·13 w23·13 s25·12» ⟨识别来源 ＋ 检查优先级⟩</li>
+<li>If it is lower than the current process, continue with the F-E cycle ⟦1⟧ «s22·11 s22·13»</li>
+</ul>
+<div class="sub">❸ Save and service<span class="zh">保存并处理</span></div>
+<ul class="ms">
+<li>If it is higher, store the contents of the registers on the <b>stack</b> ⟦2⟧ «s22·11 s22·13 s23·11 w23·13 s25·12» ⟨优先级更高才响应 ＋ 寄存器内容存入栈⟩</li>
+<li>Call the <b>Interrupt Service Routine (ISR)</b> by loading its address into the PC ⟦2⟧ «s22·11 s22·13 s23·11 w23·13 s25·12» ⟨调用对应的 ISR ＋ ISR 地址装入 PC⟩</li>
+<li><span class="k2 x">情景例子</span>The ISR for the key press processes the input data from the keyboard ⟦1⟧ «s23·11»</li>
+</ul>
+<div class="sub">❹ Check again and restore<span class="zh">复查并恢复</span></div>
+<ul class="ms">
+<li>When the ISR finishes, check for further higher-priority interrupts ⟦1⟧ «s22·11 s22·13 s25·12»</li>
+<li>If there are none, restore the registers from the stack, re-enable lower-priority interrupts and continue the process ⟦3⟧ «s22·11 s22·13 s23·11 w23·13 s25·12» ⟨从栈恢复寄存器 ＋ 重新允许低优先级中断 ＋ 继续原进程⟩</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>题目给了具体设备时，流程照写，只把 ISR 换成该设备的 ISR，再补一句它处理了什么。排序题也按 ❶ 到 ❹ 排。</div></div>
+
+<h2>③ Causes of interrupts<span class="zh">原因</span></h2>
+<div class="note">每个原因 1 分。粗体是优先写的，其余能认出归哪一类即可。</div>
+<table class="cmp"><colgroup><col><col></colgroup>
+<tr><th>Hardware interrupts</th><th>Software interrupts</th></tr>
+<tr><td><ul class="ms">
+<li><b>Printer out of paper</b> «w21·12»</li>
+<li>Key pressed on the keyboard «w21·12»</li>
+<li>Power failure «w21·12»</li></ul></td>
+<td><ul class="ms">
+<li><b>Division by zero</b> «w21·12 w22·11 w23·13»</li>
+<li><b>Stack overflow</b> «w21·12 w22·11»</li>
+<li>Buffer full or buffer overflow «w21·12 w23·13»</li>
+<li>Array index out of bounds «w22·11»</li>
+<li>Accessing an invalid memory location «w22·11 w23·13»</li>
+<li>Program requesting input or an external device «w23·13»</li></ul></td></tr>
+</table>
+<div class="warn">⚠ Buffer full 归 <b>software</b>，不归 hardware。</div>

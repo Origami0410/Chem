@@ -1,0 +1,23 @@
+<h1><span class="num">5.1-F</span>Dynamic Link Library (DLL)</h1>
+<div class="legend">合并自 «w22·11» Q7(a)、«s23·12» Q7(a)(ii)、«s24·13» Q7(e)(ii)、«s26·13» Q5(c)(ii)、«o:w16·12» Q8(b)、«o:s20·13» Q4(a)(ii)。</div>
+
+<h2>① Benefits<span class="zh">和 static library 相比的优点</span></h2>
+<div class="box"><div class="hd">«s23·12» Q7(a)(ii)、«s24·13» Q7(e)(ii) [4]；«w22·11» Q7(a)、«s26·13» Q5(c)(ii) [2]<span class="mk">[4]</span></div>
+<div class="bd"><ul class="ms">
+<li>The DLL can be <b>updated independently</b>, so the main program does <b>not need recompiling</b> and all programs using it are updated ⟦3⟧ «w22·11 s23·12 s24·13 s26·13» ⟨独立更新 ＋ 主程序不用重新编译 ＋ 所有用它的程序都更新⟩</li>
+<li>The DLL is <b>separate</b> from the program, so the programmer does not need to <b>maintain</b> it ⟦2⟧ «w22·11 s23·12 s24·13 s26·13» ⟨和程序分开 ＋ 程序员不用维护⟩</li>
+<li>The <b>executable file is smaller</b> because it does not contain the library routines ⟦2⟧ «w22·11 s23·12 s26·13»</li>
+<li>Less <b>main memory</b> is needed because the DLL is only loaded when required ⟦2⟧ «w22·11 s23·12 s26·13»</li>
+<li class="opt"><span class="k2 x">可不背</span>One DLL can be used by several running programs, saving memory ⟦2⟧ «s23·12 s26·13»</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>先写前两句，共 5 点，每份 MS 都收。问和 static library 的区别时，后两句尤其合适：static library 的例程编译时就放进可执行文件，DLL 运行时才链接。</div></div>
+
+<h2>② Drawbacks<span class="zh">缺点</span></h2>
+<div class="box"><div class="hd">«o:w16·12» Q8(b)(ii)、«o:s20·13» Q4(a)(ii)<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>The DLL <b>must be present at run time</b>, otherwise there is an error ⟦2⟧ «o:w16·12 o:s20·13»</li>
+<li>If the DLL is <b>changed or corrupted</b>, the program may stop working as expected ⟦2⟧ «o:w16·12 o:s20·13»</li>
+<li class="opt"><span class="k2 x">可不背</span>The executable is not self-contained, as it needs the DLL files at run time ⟦2⟧ «o:w16·12»</li>
+<li class="opt"><span class="k2 x">可不背</span>Linking software must be available at run time to import the DLL files ⟦2⟧ «o:w16·12»</li>
+<li class="opt"><span class="k2 x">可不背</span>Malicious changes to the DLL could install a virus ⟦2⟧ «o:w16·12»</li>
+</ul></div></div>

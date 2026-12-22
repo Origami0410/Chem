@@ -1,0 +1,32 @@
+<h1><span class="num">4.3-B</span>Binary shifts</h1>
+<div class="legend">合并自 «w24·13» Q8(c)、«s26·13» Q7(c)、«s21·11» Q3(c)(ii)，以及各卷的移位计算题。</div>
+
+<h2>① Types of shift<span class="zh">空出来的位补什么</span></h2>
+<div class="note">«w24·13» Q8(c) [2]：logical 和 arithmetic 右移各 1 分。</div>
+<div class="box"><div class="bd"><ul class="ms">
+<li>A <b>logical</b> shift moves all the bits and fills the empty positions with <b>zeros</b> ⟦1⟧ «w24·13 s26·13»</li>
+<li>An <b>arithmetic</b> right shift moves all the bits and copies the <b>sign bit</b> into the empty positions ⟦1⟧ «w24·13 s26·13»</li>
+<li class="nm">A cyclic shift moves the bits lost from one end into the other end（非 MS）</li>
+</ul>
+<div class="sub">Example<span class="zh">1110 1001 各移 2 位（自拟，非 MS）　橙色 = 补进来的位，蓝色 = 从另一端转回来的位</span></div>
+<table class="bits">
+<tr><td class="nm2">Logical left (LSL)</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td class="z">0</td><td class="z">0</td><td class="rm">右边补 0</td></tr>
+<tr><td class="nm2">Arithmetic left</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td class="z">0</td><td class="z">0</td><td class="rm">和 LSL 完全一样</td></tr>
+<tr><td class="nm2">Cyclic left</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td class="w">1</td><td class="w">1</td><td class="rm">左端移到右端</td></tr>
+<tr><td class="nm2">Logical right (LSR)</td><td class="z">0</td><td class="z">0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td class="rm">左边补 0</td></tr>
+<tr><td class="nm2">Arithmetic right</td><td class="z">1</td><td class="z">1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td class="rm">左边补原来的符号位</td></tr>
+<tr><td class="nm2">Cyclic right</td><td class="w">0</td><td class="w">1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td class="rm">右端移到左端</td></tr>
+</table></div></div>
+
+<h2>② Logical vs arithmetic right shift<span class="zh">异同</span></h2>
+<div class="box"><div class="hd">«s26·13» Q7(c)　1 mark for a similarity, 1 mark for a difference（两边都要写）<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Both lose the <b>least significant bits (LSBs)</b> ⟦1⟧</li>
+<li>A logical shift fills the most significant bits (MSBs) with zeros, <b>whereas</b> an arithmetic shift fills them with copies of the sign bit ⟦1⟧</li>
+</ul></div></div>
+
+<h2>③ Effect on the value<span class="zh">对数值的影响</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>Shifting right by n places <b>divides</b> the number by <b>2ⁿ</b> and keeps only the whole number ⟦1⟧ «s21·11»</li>
+<li class="nm">Shifting left by n places multiplies the number by 2ⁿ, if no 1s are lost（非 MS）</li>
+</ul></div></div>

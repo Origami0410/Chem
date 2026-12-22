@@ -1,0 +1,42 @@
+<h1><span class="num">4.3-A</span>Bit manipulation and masking</h1>
+<div class="legend">合并自 «s21·12» Q4(b)、«s22·12» Q3(a)(b)、«w24·12» Q8(b)、«w24·13» Q7(b)、«s25·11» Q8(b)(i)、«s25·13» Q5(b)、«s26·11» Q3(b)、«s26·13» Q7(b)，以及 «s22·13»、«w22·11»、«w25·11» 等逐位运算题。</div>
+
+<h2>① What a mask does<span class="zh">掩码的 0 和 1 各起什么作用</span></h2>
+<table class="cmp"><colgroup><col style="width:170px"><col><col></colgroup>
+<tr><th>Operation</th><th>Mask bit = 0</th><th>Mask bit = 1</th></tr>
+<tr><td class="k">AND<span class="zh">用来置 0</span></td><td><b>Clear</b> the bit to 0</td><td>Keep the bit</td></tr>
+<tr><td class="k">OR<span class="zh">用来置 1</span></td><td>Keep the bit</td><td><b>Set</b> the bit to 1</td></tr>
+<tr><td class="k">XOR<span class="zh">用来翻转</span></td><td>Keep the bit</td><td><b>Toggle</b> the bit</td></tr>
+</table>
+
+<h2>② Choosing the instruction<span class="zh">目标 → 指令</span></h2>
+<div class="note">操作码 1 分，操作数 1 分。位编号从右边的 0 开始，第 n 位的值是 2ⁿ，八位全 1 是 255。</div>
+<table class="cmp"><colgroup><col><col style="width:170px"><col style="width:270px"></colgroup>
+<tr><th>Goal</th><th>Instruction</th><th>例子</th></tr>
+<tr><td><b>Clear</b> all bits　全部清零</td><td class="code">AND #0</td><td>«w24·13 s26·11»</td></tr>
+<tr><td><b>Set</b> all bits　全部置 1</td><td class="code">OR #255</td><td>«s22·12»</td></tr>
+<tr><td><b>Toggle</b> all bits　全部翻转</td><td class="code">XOR #255</td><td>«s22·12»</td></tr>
+<tr><td><b>Set</b> bit n　第 n 位置 1</td><td class="code">OR #2ⁿ</td><td>最低位 <span class="code">OR #1</span> «s25·11»</td></tr>
+<tr><td><b>Test</b> bit n　检查第 n 位</td><td class="code">AND #2ⁿ</td><td>第 2 位 <span class="code">AND #4</span> «s21·12»</td></tr>
+<tr><td><b>Keep</b> the lowest n bits　只留低 n 位</td><td class="code">AND #(2ⁿ − 1)</td><td>低四位 <span class="code">AND #15</span> «s21·12»</td></tr>
+<tr><td><b>Leave only</b> bit n set　只有第 n 位是 1</td><td class="code">AND #0<br>OR #2ⁿ</td><td>最高位 <span class="code">OR #128</span>，要先清零 «s25·13»</td></tr>
+<tr><td class="nm">Clear bit n / toggle bit n（非 MS，由 ① 推出）</td><td class="code">AND #(255 − 2ⁿ)<br>XOR #2ⁿ</td><td class="nm">第 3 位：AND #247 / XOR #8</td></tr>
+</table>
+<div class="warn">⚠ 题目限定 bit manipulation 时，LDM #0 结果相同也不给分。操作数的 # 不能漏：AND 15 是和地址 15 里的内容运算。</div>
+
+<h2>③ Explaining how to use a mask<span class="zh">解释题</span></h2>
+<div class="box"><div class="hd">«w24·12» Q8(b)(ii)、«w24·13» Q7(b)　解释 2 分，写对指令 1 分<span class="mk">[3]</span></div>
+<div class="bd"><ul class="ms">
+<li>Odd number: an odd number has a 1 in the <b>least significant bit (LSB)</b>, so use <span class="code">AND #1</span> to keep the LSB and <b>clear all the others</b> ⟦2 点＋指令⟧ «w24·12» ⟨奇数的 LSB 是 1 ＋ 只留 LSB、清除其余位⟩</li>
+<li>… then <b>compare the result</b> with 1; if they are equal, the number is odd ⟦2⟧ «w24·12» ⟨和 1 比较 ＋ 相等就是奇数⟩</li>
+<li>Clear a register: use <span class="code">AND #0</span> to set all the bits to zero, then <b>compare the result</b> with 0; if they are equal, the register is clear ⟦3 点＋指令⟧ «w24·13» ⟨所有位置 0 ＋ 和 0 比较 ＋ 相等说明已清零⟩</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>换成别的目标也是三步：用什么掩码留下或改掉哪些位 → 和什么数比较 → 相等说明什么。</div></div>
+
+<h2>④ Monitoring and controlling a device<span class="zh">监测与控制</span></h2>
+<div class="box"><div class="hd">«s26·13» Q7(b)　1 mark each to max 3<span class="mk">[3]</span></div>
+<div class="bd"><ul class="ms">
+<li><b>Masking</b> can test or change the value of a single bit ⟦1⟧</li>
+<li><b>Monitoring</b>: read the state of a device by <b>testing</b> an individual bit ⟦2⟧ ⟨读取设备状态 ＋ 通过测试某一位⟩</li>
+<li><b>Controlling</b>: change the state of a device by <b>setting, clearing or toggling</b> a single bit, or by clearing a byte ⟦3⟧ ⟨改变设备状态 ＋ 改一位 ＋ 或清零整个字节⟩</li>
+</ul></div></div>

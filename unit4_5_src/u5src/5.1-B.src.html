@@ -1,0 +1,24 @@
+<h1><span class="num">5.1-B</span>Memory and process management</h1>
+<div class="legend">合并自 «w22·11» Q7(b)、«s24·12» Q6、«s26·12» Q7(a)(i)(ii)、«s23·12» Q5(d)(i)、«w24·12» Q3(c)、«s22·13» Q4(a)、«w22·13» Q3、«s25·11» Q6(b)。</div>
+
+<h2>① Memory management<span class="zh">内存管理</span></h2>
+<div class="box"><div class="hd">«w22·11» Q7(b)、«s26·12» Q7(a)(ii)　1 mark each to max 2<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Divide RAM into <b>blocks</b>, allocate them <b>dynamically</b> to processes and reclaim them when a process closes ⟦3⟧ «s22·13 w22·11 w22·13 s26·12» ⟨分块 ＋ 动态分配 ＋ 进程结束后回收⟩</li>
+<li>Prevent two processes from using the <b>same area of memory</b> at the same time ⟦1⟧ «w22·11 s24·12 s26·12»</li>
+<li>Keep data from all running programs in RAM <b>at the same time</b>, so multitasking is possible ⟦2⟧ «s24·12 s25·11» ⟨多个程序的数据同时在 RAM ＋ 从而能多任务⟩</li>
+<li>Decide which processes stay in main memory and use it <b>efficiently</b> ⟦2⟧ «s24·12» ⟨决定谁留在主存 ＋ 高效使用内存⟩</li>
+<li><b>Move data</b> between secondary storage, RAM and the processor when needed ⟦1⟧ «s22·13 w22·11 s26·12»</li>
+</ul></div></div>
+
+<h2>② Process management<span class="zh">进程管理</span></h2>
+<div class="box"><div class="hd">«s23·12» Q5(d)(i) max 5；«w24·12» Q3(c) max 4；«s26·12» Q7(a)(i) max 2<span class="mk">[5]</span></div>
+<div class="bd"><ul class="ms">
+<li>Manage the process queue and use <b>scheduling</b> and priorities to decide <b>which process runs next</b> ⟦2⟧ «s22·13 s23·12 s24·12 w24·12 s26·12» ⟨管理队列 ＋ 按优先级调度⟩</li>
+<li>Allocate <b>time slices</b> to give each process <b>fair access</b> to the processor and allow multitasking ⟦3⟧ «s22·13 s23·12 w24·12 s25·11 s26·12» ⟨分配时间片 ＋ 公平使用 ＋ 支持多任务⟩</li>
+<li><b>Pause</b> one process while another runs, <b>switch</b> between them to share the processor and move them between states ⟦3⟧ «s24·12 s26·12» ⟨暂停一个让另一个运行 ＋ 切换以共享处理器 ＋ 改变进程状态⟩</li>
+<li>Allocate the <b>resources</b> each process needs, e.g. memory, and <b>resolve conflicts</b> when two processes need the same one ⟦2 点＋1 例⟧ «s23·12 w24·12 s26·12» ⟨分配所需资源，如内存 ＋ 解决冲突⟩</li>
+<li>Handle <b>interrupts</b> and allow processes to <b>share data</b> ⟦2⟧ «w22·13 s23·12 w24·12 s26·12» ⟨处理中断 ＋ 进程间共享数据⟩</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>问两种管理怎样支持 multitasking 时，两边各写两点：内存用第 2、3 句，进程用第 1、3 句。</div></div>
+<div class="warn">⚠ 问 process management 的任务时，只写 allows multitasking 或 resource management 不给分，要写具体动作。内存的点和进程的点不能互换。</div>

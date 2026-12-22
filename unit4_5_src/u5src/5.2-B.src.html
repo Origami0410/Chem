@@ -1,0 +1,24 @@
+<h1><span class="num">5.2-B</span>Partial compilation and interpretation</h1>
+<div class="legend">合并自 «w22·12» Q1(b)(ii)、«w23·11» Q6(b)、«s26·12» Q7(b)(ii)、«o:w17·11» Q2(b)(ii)、«o:w20·13» Q3(c)。</div>
+
+<h2>① Why a language uses both<span class="zh">为什么先编译再解释</span></h2>
+<div class="box"><div class="hd">«w22·12» Q1(b)(ii)、«s26·12» Q7(b)(ii) [2]；«w23·11» Q6(b) [1]<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Programs can run on <b>different platforms</b>, as they are <b>interpreted when run</b> ⟦1⟧ «w22·12 w23·11 s26·12»</li>
+<li>Code is <b>optimised for the CPU</b>, as machine code is generated <b>at run time</b> ⟦1⟧ «w22·12 w23·11 s26·12»</li>
+<li>The source code does <b>not need recompiling</b>, so it is more efficient to run ⟦1⟧ «w23·11 s26·12»</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>先写前两句，每份 MS 都收。题目问的是 why，只描述两个阶段拿不到分。</div></div>
+
+<h2>② How Java is translated<span class="zh">Java 的两步翻译</span></h2>
+<div class="box"><div class="hd">«o:w17·11» Q2(b)(ii)　max 2<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Java uses a <b>two-step</b> process: the Java compiler translates the code into <b>bytecode</b>, then the <b>Java Virtual Machine (JVM)</b> interprets it ⟦4⟧ ⟨两步 ＋ Java compiler ＋ 中间代码 bytecode ＋ JVM 解释⟩</li>
+</ul></div></div>
+
+<h2>③ Drawbacks<span class="zh">缺点</span></h2>
+<div class="box"><div class="hd">«o:w20·13» Q3(c)　优点用 ① 第一句，缺点任选一句<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>Interpreting the code may <b>slow execution</b> ⟦1⟧</li>
+<li>More <b>CPU resources</b> may be needed ⟦1⟧</li>
+</ul></div></div>

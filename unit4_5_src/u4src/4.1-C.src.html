@@ -1,0 +1,20 @@
+<h1><span class="num">4.1-C</span>Fetch–execute cycle</h1>
+<div class="legend">合并自 «s25·13» Q2(a)(ii)、«s22·11» Q6(a)(i)、«s22·13» Q2(a)、«w22·12» Q7(c)、«s23·13» Q7(c)、«w23·13» Q9(b)、«s21·11» Q3(a)、«w21·11» Q6(a)、«o:w21·11» Q6(b)。</div>
+
+<h2>① Fetch<span class="zh">取指令</span></h2>
+<div class="note">可能给记法要描述，也可能给描述要记法，两栏都要会。写记法时，四步顺序正确另给 1 分。</div>
+<table class="cmp"><colgroup><col style="width:230px"><col></colgroup>
+<tr><th>Register transfer notation</th><th>Description</th></tr>
+<tr><td class="k"><span class="code">MAR ← [PC]</span></td><td>Copy the address in the <b>PC</b> to the <b>MAR</b> ⟦1⟧ «s21·11 s22·13 w22·12 w23·13 s25·13»</td></tr>
+<tr><td class="k"><span class="code">PC ← [PC] + 1</span></td><td><b>Increment</b> the address in the PC ⟦1⟧ «s21·11 w21·11 s22·11 s22·13 w22·12 s23·13 w23·13 s25·13»</td></tr>
+<tr><td class="k"><span class="code">MDR ← [[MAR]]</span></td><td>Copy the data <b>at the address held in the MAR</b> to the MDR ⟦1⟧ «s21·11 w21·11 s22·13 s23·13 w23·13 s25·13»</td></tr>
+<tr><td class="k"><span class="code">CIR ← [MDR]</span></td><td>Copy the contents of the <b>MDR</b> to the <b>CIR</b> ⟦1⟧ «s21·11 w22·12 w23·13 s25·13 w25·13»</td></tr>
+</table>
+
+<h2>② Decode and execute<span class="zh">译码和执行</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>The CU decodes the <b>opcode</b> of the instruction in the CIR, then the instruction is executed ⟦2⟧ «s21·11 s22·11 w25·13 o:w21·11» ⟨译码 ＋ 执行⟩</li>
+</ul></div>
+<div class="an"><span class="lb">思路（非 MS）</span>方括号表示“里面的内容”：[MAR] 是一个地址，[[MAR]] 是这个地址里存的东西。<br>
+<b>改错题</b>就查三处：PC 要 <b>+1</b>，不能是 −1；MDR 那步要<b>两层方括号</b>；CIR 的内容来自 <b>MDR</b>，不是 MAR。<br>
+<b>描述整个过程</b>时，先写 PC 存什么（4.1-B），再按 ① 的四行加 ② 往下写，够 5 分。</div></div>

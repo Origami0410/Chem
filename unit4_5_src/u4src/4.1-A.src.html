@@ -1,0 +1,38 @@
+<h1><span class="num">4.1-A</span>Von Neumann architecture</h1>
+<div class="legend">合并自 «w22·11» Q5(a)(b)、«w23·11» Q5(b)、«w23·13» Q9(a)(i)、«s23·13» Q7(b)、«s25·13» Q2(a)(i)、«w24·11» Q3(a)、«w22·13» Q4(b)、«s21·12» Q5(a)、«s23·12» Q5(a)、«s25·12» Q1(a)、«w23·12» Q8(c)(ii)。</div>
+
+<h2>① Stored program concept<span class="zh">存储程序</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>Instructions and data are stored in the <b>same main memory</b> ⟦1⟧ «w22·11»</li>
+</ul></div>
+<div class="an"><span class="lb">思路（非 MS）</span>强调 same，是因为另一种结构 Harvard architecture 把指令和数据分开存。</div></div>
+
+<h2>② CPU components<span class="zh">部件的作用</span></h2>
+<div class="box"><div class="hd">«s23·13» Q7(b)　1 mark each to max 4<span class="mk">[4]</span></div>
+<div class="bd">
+<div class="sub">System clock<span class="zh">系统时钟</span></div>
+<ul class="ms">
+<li>The <b>system clock</b> sends timing signals on the <b>control bus</b> to synchronise the components and keep operations in the correct order ⟦4⟧ «s23·13 w24·11 w22·13 s21·12» ⟨发出定时信号 ＋ 经 control bus ＋ 同步各部件 ＋ 保证操作顺序⟩</li>
+<li class="opt"><span class="k2 x">可不背</span>Keep track of the date and time ⟦1⟧ «w22·13»</li>
+</ul>
+<div class="sub">Control Unit (CU)<span class="zh">控制单元</span></div>
+<ul class="ms">
+<li>The <b>Control Unit (CU)</b> initiates data transfers by sending signals along the <b>control bus</b> on each clock pulse ⟦3⟧ «s23·13 s25·13 w24·11 w22·11 s25·12» ⟨发起数据传送 ＋ 经 control bus 发信号 ＋ 按时钟脉冲发⟩</li>
+<li>It synchronises the other components, controls communication between them and manages the execution of instructions ⟦3⟧ «w22·11 w24·11 s25·13» ⟨同步其他部件 ＋ 控制部件间通信 ＋ 管理指令执行⟩</li>
+<li>It reads the instruction at the address held in the PC and decodes its opcode ⟦2⟧ «w24·11 s21·11» ⟨按 PC 里的地址取指令 ＋ 译码⟩</li>
+</ul>
+<div class="sub">ALU and IAS<span class="zh">运算与暂存</span></div>
+<ul class="ms">
+<li>The <b>Arithmetic and Logic Unit (ALU)</b> performs arithmetic operations and logical comparisons ⟦1⟧ «s21·12»</li>
+<li>The <b>Immediate Access Store (IAS)</b> is volatile memory with fast access that holds the data and instructions currently in use ⟦3⟧ «w23·11» ⟨易失 ＋ 访问快 ＋ 存正在使用的数据和指令⟩</li>
+</ul></div>
+<div class="an"><span class="lb">思路（非 MS）</span>IAS 就是 RAM。</div></div>
+<div class="pick"><span class="lb">自选题</span>要列 CPU 的部件时，写 <b>CU、ALU、IAS</b>，每个 1 分；system clock 也收。</div>
+
+<h2>③ Buses<span class="zh">三种总线</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>The <b>address bus</b> carries the address being read from or written to ⟦1⟧ «s21·12 w23·12»</li>
+<li>The <b>data bus</b> carries data between components ⟦1⟧ «s21·12 w23·12»</li>
+<li>The <b>control bus</b> carries control signals, e.g. <b>read, write, timing and interrupt</b> ⟦1⟧ «s23·12 s23·13 w22·11» ⟨只问 control bus 上有哪些信号时，每个信号名 1 分⟩</li>
+</ul></div>
+<div class="an"><span class="lb">思路（非 MS）</span>读内存：MAR 的地址走 address bus，CU 的读信号走 control bus，取回的内容沿 data bus 进 MDR。写内存时 data bus 方向相反。</div></div>
