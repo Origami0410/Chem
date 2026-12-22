@@ -22,7 +22,7 @@
 <div class="sub">❸ Save and service<span class="zh">保存并处理</span></div>
 <ul class="ms">
 <li>If it is higher, store the contents of the registers on the <b>stack</b> ⟦2⟧ «s22·11 s22·13 s23·11 w23·13 s25·12» ⟨优先级更高才响应 ＋ 寄存器内容存入栈⟩</li>
-<li>Call the <b>Interrupt Service Routine (ISR)</b> by loading its address into the PC ⟦2⟧ «s22·11 s22·13 s23·11 w23·13 s25·12» ⟨调用对应的 ISR ＋ ISR 地址装入 PC⟩</li>
+<li>Call the <b>appropriate Interrupt Service Routine (ISR)</b> by loading its address into the PC ⟦2⟧ «s22·11 s22·13 s23·11 w23·13 s25·12» ⟨调用对应的 ISR ＋ ISR 地址装入 PC⟩</li>
 <li><span class="k2 x">情景例子</span>The ISR for the key press processes the input data from the keyboard ⟦1⟧ «s23·11»</li>
 </ul>
 <div class="sub">❹ Check again and restore<span class="zh">复查并恢复</span></div>

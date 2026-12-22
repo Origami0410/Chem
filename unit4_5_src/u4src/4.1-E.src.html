@@ -9,7 +9,7 @@
 <li><b>More F-E cycles</b> run per second, so more instructions are processed ⟦2⟧ «s21·12 s22·11 w22·13 s23·12 w24·11 w25·12»</li>
 <li class="opt"><span class="k2 x">可不背</span>One F-E cycle runs on each clock pulse ⟦1⟧ «s21·12»</li></ul></td></tr>
 <tr><td class="k">More cores<span class="zh">核心数</span></td><td><ul class="ms">
-<li>Instructions are split between cores and run <b>in parallel</b>, so tasks finish sooner ⟦3⟧ «s21·12 s22·11 w22·13 s23·12» ⟨指令分给不同核心 ＋ 并行执行 ＋ 完成更快⟩</li></ul></td></tr>
+<li><b>Sequences of instructions</b> are split between cores and run <b>in parallel</b>, so tasks finish sooner ⟦3⟧ «s21·12 s22·11 w22·13 s23·12» ⟨指令分给不同核心 ＋ 并行执行 ＋ 完成更快⟩</li></ul></td></tr>
 <tr><td class="k">More cache memory<span class="zh">缓存</span></td><td><ul class="ms">
 <li>Cache is <b>fast access memory close to the CPU</b> that stores <b>frequently used</b> instructions and data ⟦2⟧ «s22·11 w22·11 s25·13 w25·12» ⟨离 CPU 近、访问快 ＋ 存常用指令和数据⟩</li>
 <li>More of these can be stored, so the CPU accesses slower RAM less often and does not wait for data ⟦3⟧ «s22·11 w22·11 w22·13 s23·12 s25·13 w25·12» ⟨存得更多 ＋ 少访问较慢的 RAM ＋ CPU 不用空等⟩</li></ul></td></tr>

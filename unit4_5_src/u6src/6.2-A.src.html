@@ -15,8 +15,8 @@
 <table class="cmp"><colgroup><col style="width:136px"><col><col style="width:300px"></colgroup>
 <tr><th>Check</th><th>What it checks</th><th>Applied to a field</th></tr>
 <tr><td class="k">Type check<span class="zh">类型</span></td><td>The data is the correct <b>data type</b> ⟦1⟧ «s22·11 w22·12 s23·12 s23·13 s26·12»</td><td>The mark must be an integer; the code must be alphanumeric</td></tr>
-<tr><td class="k">Length check<span class="zh">长度</span></td><td>The data has the correct <b>number of characters</b> ⟦1⟧ «s22·13 w22·12 s23·12 s23·13 s26·12 s26·13»</td><td>A date dd/mm/yyyy must be exactly 10 characters</td></tr>
-<tr><td class="k">Range check<span class="zh">范围，两个界限</span></td><td>The value is <b>between two limits</b> ⟦1⟧ «s21·11 s22·11 s22·13 w25·13 s26·12»</td><td>The mark must be between 0 and the maximum mark</td></tr>
+<tr><td class="k">Length check<span class="zh">长度</span></td><td>The data has the correct <b>number of characters</b> ⟦1⟧ «s22·13 w22·12 s23·12 s23·13 s26·12 s26·13»</td><td>A date dd/mm/yyyy must be exactly 10 characters（不写斜杠时是 8 个）</td></tr>
+<tr><td class="k">Range check<span class="zh">范围，两个界限</span></td><td>The value is <b>between two limits</b> ⟦1⟧ «s21·11 s22·11 s22·13 w25·13 s26·12»</td><td>The mark must be between 0 and the maximum mark; the date of birth must be after 1900 and before today</td></tr>
 <tr><td class="k">Limit check<span class="zh">限度，一个界限</span></td><td>The value is above or below <b>one limit</b> ⟦1⟧ «s26·12»</td><td>The date of birth must be before today</td></tr>
 <tr><td class="k">Presence check<span class="zh">非空</span></td><td>The field is <b>not left blank</b> ⟦1⟧ «s21·11 s22·11 s22·13 s23·12 s26·12»</td><td>The date of birth must be entered</td></tr>
 <tr><td class="k">Format check<span class="zh">格式</span></td><td>The data has the correct <b>pattern</b> of letters, numbers and symbols ⟦1⟧ «w22·12 s23·13 w25·13 s26·12 s26·13»</td><td>The date must be dd/mm/yyyy</td></tr>
@@ -31,7 +31,7 @@
 <h2>③ Verification during data entry<span class="zh">录入时的核对</span></h2>
 <div class="box"><div class="hd">«s26·12» Q2(a)、«w23·13» Q3(c)　名称 1 分，描述 1 分<span class="mk">[4]</span></div>
 <div class="bd"><ul class="ms">
-<li><b>Visual check</b>: a person compares the data entered with the <b>original document</b> ⟦名称＋1 点⟧ «s22·11 s22·13 s23·13 w23·13 s26·12 s26·13»</li>
+<li><b>Visual check</b>: a person <b>manually</b> compares the data entered with the <b>original document</b> ⟦名称＋1 点⟧ «s22·11 s22·13 s23·13 w23·13 s26·12 s26·13»</li>
 <li><b>Double entry</b>: the data is entered <b>twice</b> and the <b>computer compares</b> the two entries ⟦名称＋1 点⟧ «s22·11 s22·13 s23·13 w23·13 s26·12»</li>
 </ul></div>
 <div class="warn" style="margin:0">⚠ Visual check 必须写和<b>原件</b>比较，double entry 必须写由<b>电脑</b>比较。</div></div>
