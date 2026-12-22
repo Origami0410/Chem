@@ -8,6 +8,7 @@
 .t.p1{color:#1a67d2;background:#e8f0fe;border-color:#1a73e8}
 .t.non{color:#b06000;background:#fef7e0;border-color:#f9ab00}
 .t.inf{color:#5f6368;background:#f1f3f4;border-color:#80868b}
+@media screen and (max-width:600px){table{display:block;overflow-x:auto}code{white-space:normal;overflow-wrap:anywhere}img{max-width:100%;height:auto}}
 </style>
 
 <div class="box extension" markdown="1">
@@ -174,7 +175,7 @@ SME《Physical & Chemical Trends in Group 2》直接写向下 melting point *dec
 |---|---|---|
 | Mg | Burns easily with a **bright white flame**. A **white solid / white smoke** forms. | <span class="t ms">MS</span> 9701/22 M/J 2018 Q1(b)(ii) |
 | Ca | Difficult to ignite. Burns with a **red (brick-red) flame**. A white solid forms. | <span class="t non">非MS</span> SME *Reactions of Group 2 Elements* p. 1，教材 p. 252 |
-| Sr | Difficult to ignite. Burns with a **red (scarlet) flame**. A white solid forms. | <span class="t non">非MS</span> 同上 |
+| Sr | Difficult to ignite. Burns with a **red (scarlet) flame**. A white solid forms. | 红焰 <span class="t p1">P1</span> 9701/12 O/N 2021 Q17，D；其余 <span class="t non">非MS</span> 同上 |
 | Ba | Burns with a **green flame**. A white solid forms. | <span class="t ms">MS</span> 9701/23 M/J 2020 Q1(a)(i) |
 
 SME 把 Ca、Sr、Ba 都写成 *difficult to ignite*，教材同时写向下与氧气反应更活泼，钡要存放在油里。前者说的是能不能点着，两份资料都没有解释原因。题目问 trend，仍答 **reactivity increases down the group**。brick-red、scarlet 是教材给 Ca、Sr 化合物焰色的用词，SME 描述金属燃烧时只写 red。
@@ -956,9 +957,9 @@ Coursebook Table 19.3（p. 396）为 CaSO₄ 4.66 × 10⁻²、SrSO₄ 7.11 × 1
 | Mg²⁺ | **white ppt**，过量不溶 <span class="t ms">MS</span> <span class="t non">非MS</span>  | white ppt，过量不溶 <span class="t p1">P1</span> <span class="t non">非MS</span>  | no change <span class="t ms">MS</span>  | white ppt <span class="t p1">题干</span>  |
 | Ca²⁺ | white ppt，极稀时没有 <span class="t non">非MS</span>  | no ppt <span class="t non">非MS</span>  | white ppt，较浓时 <span class="t inf">非MS 推导</span>  | white ppt <span class="t p1">P1</span>  |
 | Sr²⁺ | 溶液较浓时才有 <span class="t inf">非MS 推导</span>  | no ppt <span class="t inf">非MS 推导</span>  | **white ppt** <span class="t ms">MS</span>  | white ppt <span class="t inf">非MS 推导</span>  |
-| Ba²⁺ | no ppt（稀溶液）<span class="t ms">MS</span>  | no ppt <span class="t non">非MS</span>  | **white ppt** <span class="t ms">MS</span>  | white ppt <span class="t p1">P1</span>  |
+| Ba²⁺ | no ppt（稀溶液）<span class="t ms">MS</span>  | no ppt <span class="t p1">P1</span>  | **white ppt** <span class="t ms">MS</span>  | white ppt <span class="t p1">P1</span>  |
 
-<span class="t ms">MS</span> <span class="t p1">P1</span> <span class="t p1">题干</span> 来源：〔9701/22 Mar 2023 Q2(c)；9701/21 O/N 2016 Q3(b)(ii)；9701/22 O/N 2025 Q2(f)(i)；9701/12 M/J 2019 Q15，D；9701/12 Mar 2016 Q18，B；9701/13 M/J 2016 Q14，B〕。<span class="t non">非MS</span> 来源：考纲 p. 69 *Qualitative analysis notes*，供 Paper 3 使用。
+<span class="t ms">MS</span> <span class="t p1">P1</span> <span class="t p1">题干</span> 来源：〔9701/22 Mar 2023 Q2(c)；9701/21 O/N 2016 Q3(b)(ii)；9701/22 O/N 2025 Q2(f)(i)；9701/12 M/J 2019 Q15，D；9701/12 Mar 2016 Q18，B；9701/13 M/J 2016 Q14，B；9701/12 M/J 2022 Q17，B〕。<span class="t non">非MS</span> 来源：考纲 p. 69 *Qualitative analysis notes*，供 Paper 3 使用。
 
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — Ba²⁺ + NaOH，Paper 3 的表和 P1、P2 写得不一样</span>
