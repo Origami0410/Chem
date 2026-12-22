@@ -1,5 +1,5 @@
 <h1><span class="num">6.1-A</span>Data security, privacy and integrity</h1>
-<div class="legend">合并自 «s21·12» Q8(a)、«w21·11» Q2(a)、«w21·12» Q1、«s22·11» Q3(a)、«s22·12» Q4(a)、«s22·13» Q5(a)(i)、«s23·11» Q2(a)(ii)、«w23·12» Q5(a)(b)、«s25·12» Q5(c)(ii)。</div>
+<div class="legend">合并自 «s21·12» Q8(a)、«w21·11» Q2(a)、«w21·12» Q1、«s22·11» Q3(a)、«s22·12» Q4(a)、«s22·13» Q5(a)(i)、«s23·11» Q2(a)(ii)、«w23·12» Q5(a)(b)、«s25·12» Q5(c)(ii)、«w24·13» Q4(e)。</div>
 
 <h2>① What each term means<span class="zh">定义与区别</span></h2>
 <table class="cmp"><colgroup><col style="width:180px"><col></colgroup>
@@ -18,8 +18,9 @@
 </ul></div></div>
 
 <h2>③ How integrity is maintained<span class="zh">怎样保证完整性</span></h2>
-<div class="box"><div class="hd">«s25·12» Q5(c)(ii) [2]；«s23·11» Q2(a)(ii)　定义 1 分，例子 1 分<span class="mk">[2]</span></div>
+<div class="box"><div class="hd">«w24·13» Q4(e) max 3，两句都要写；«s25·12» Q5(c)(ii) [2]；«s23·11» Q2(a)(ii)　定义 1 分，例子 1 分<span class="mk">[3]</span></div>
 <div class="bd"><ul class="ms">
-<li>Use <b>validation and verification</b> rules, enforce <b>referential integrity</b> and <b>cascade</b> updates and deletes ⟦3⟧ «s23·11 s25·12» ⟨验证与核对规则 ＋ 参照完整性 ＋ 级联更新和删除⟩</li>
+<li>Use <b>validation and verification</b> rules, enforce <b>referential integrity</b> and <b>cascade</b> updates and deletes ⟦3⟧ «s23·11 w24·13 s25·12» ⟨验证与核对规则 ＋ 参照完整性 ＋ 级联更新和删除⟩</li>
+<li>Referential integrity ensures every <b>foreign key</b> has a corresponding <b>primary key</b> ⟦1⟧ «w24·13»</li>
 </ul></div>
 <div class="an"><span class="lb">思路（非 MS）</span>给一堆措施让你归类时：<b>限制谁能访问</b>的归 security，例如 firewall、password、access rights；<b>检查数据对不对</b>的归 integrity，例如 double entry、presence check。</div></div>
