@@ -1,0 +1,58 @@
+<h1><span class="num">8.3-A</span>SQL statements</h1>
+<div class="legend">语句范围按 2027–2029 考纲 8.3，LIKE 和 AS 考纲没列但真题用过。<b>T</b> 是表名，<b>F</b> 是字段名，<b>v</b> 是值。蓝色的是固定关键词，其余换成题目里的名字。</div>
+
+<h2>① Statement table<span class="zh">语句表</span></h2>
+<table class="cmp"><colgroup><col style="width:118px"><col style="width:372px"><col></colgroup>
+<tr><th>要做什么</th><th>写法</th><th>说明</th></tr>
+<tr><td colspan="3" style="background:#eef2f8"><b style="color:#2f4f86">DDL　Data Definition Language</b>　建库、建表、改表的<b>结构</b></td></tr>
+<tr><td class="k">建数据库</td><td><pre class="sql"><b>CREATE DATABASE</b> 名称;</pre></td><td>DATABASE 是一个词</td></tr>
+<tr><td class="k">建表</td><td><pre class="sql"><b>CREATE TABLE</b> T (
+  F1 类型 <b>NOT NULL</b>,
+  F2 类型,
+  <b>PRIMARY KEY</b> (F1),
+  <b>FOREIGN KEY</b> (F2) <b>REFERENCES</b> T2(F2)
+);</pre></td><td>所有内容放在一对括号里，每项用逗号隔开，最后一项不加<br>NOT NULL 表示这一格不能空<br>复合主键写成 <span class="code">PRIMARY KEY (F1, F2)</span></td></tr>
+<tr><td class="k">加字段</td><td><pre class="sql"><b>ALTER TABLE</b> T
+<b>ADD</b> F 类型;</pre></td><td>表已经存在，只多一列<br>一次加两列：<span class="code">ADD F1 类型, F2 类型</span><br><span class="opt2"><span class="k2 x">可不背</span>删一列：<span class="code">ALTER TABLE T DROP F;</span></span> «o:w21·12»</td></tr>
+<tr><td class="k">给已有的表加键</td><td><pre class="sql"><b>ALTER TABLE</b> T
+<b>ADD PRIMARY KEY</b> (F);
+
+<b>ALTER TABLE</b> T
+<b>ADD FOREIGN KEY</b> (F) <b>REFERENCES</b> T2(F);</pre></td><td>外键：改的是<b>外键所在的表</b>，REFERENCES 后面是它指向的表</td></tr>
+<tr><td colspan="3" style="background:#eef2f8"><b style="color:#2f4f86">DML　Data Manipulation Language</b>　查询和维护表里的<b>数据</b></td></tr>
+<tr><td class="k">查询</td><td><pre class="sql"><b>SELECT</b> 字段
+<b>FROM</b> T
+<b>INNER JOIN</b> T2 <b>ON</b> T.F = T2.F
+<b>WHERE</b> 条件
+<b>GROUP BY</b> 字段
+<b>ORDER BY</b> 字段 <b>ASC</b>;</pre></td><td>顺序固定，用不到的行就不写<br>GROUP BY：每一组出一行结果<br>ORDER BY：ASC 升序，DESC 降序</td></tr>
+<tr><td class="k">统计</td><td><pre class="sql"><b>COUNT</b>(F)　<b>SUM</b>(F)　<b>AVG</b>(F)
+<b>COUNT</b>(F) <b>AS</b> 新名称</pre></td><td>数有几行 / 加总数值 / 求平均<br>AS 给结果列起名</td></tr>
+<tr><td class="k">条件</td><td><pre class="sql">=　&lt;&gt;　&gt;　&lt;　&gt;=　&lt;=
+条件1 <b>AND</b> 条件2
+条件1 <b>OR</b> 条件2
+F <b>LIKE</b> "AB%"</pre></td><td>AND 两个都满足，OR 满足一个就行<br>LIKE "AB%"：以 AB 开头，% 代表后面任意内容</td></tr>
+<tr><td class="k">加一行</td><td><pre class="sql"><b>INSERT INTO</b> T
+<b>VALUES</b> (v1, v2, v3);
+
+<b>INSERT INTO</b> T (F1, F2)
+<b>VALUES</b> (v1, v2);</pre></td><td>值的顺序和字段顺序一一对应<br>只填部分字段时用第二种</td></tr>
+<tr><td class="k">改已有的值</td><td><pre class="sql"><b>UPDATE</b> T
+<b>SET</b> F1 = v1, F2 = v2
+<b>WHERE</b> 条件;</pre></td><td>漏掉 WHERE 会把每一行都改掉</td></tr>
+<tr><td class="k">删整行</td><td><pre class="sql"><b>DELETE FROM</b> T
+<b>WHERE</b> 条件;</pre></td><td>删的是整条记录，不是某一格</td></tr>
+</table>
+<div class="an solo"><span class="lb">思路（非 MS）</span>分 DDL 和 DML 只看一件事：动的是<b>表格的框</b>，还是<b>框里的内容</b>。ADD PRIMARY KEY 属于 DDL，INNER JOIN 属于 DML。</div>
+
+<h2>② Data types<span class="zh">看样本选类型</span></h2>
+<table class="cmp"><colgroup><col style="width:170px"><col style="width:232px"><col></colgroup>
+<tr><th>Type</th><th>样本</th><th>怎么选</th></tr>
+<tr><td class="k"><span class="code">VARCHAR(n)</span></td><td>"Mei"　"ART1"　"0012"</td><td>文字，以及<b>带字母或前面有 0 的编号</b>。n 不小于最长的样本</td></tr>
+<tr><td class="k"><span class="code">CHARACTER</span></td><td>"M"　"0012"</td><td>长度固定的文字，写作 CHAR(4)；拿不准就用 VARCHAR</td></tr>
+<tr><td class="k"><span class="code">INTEGER</span></td><td>70　3</td><td>整数，用来计数或计算</td></tr>
+<tr><td class="k"><span class="code">REAL</span></td><td>60.00　1.75</td><td>带小数，包括价格</td></tr>
+<tr><td class="k"><span class="code">BOOLEAN</span></td><td>TRUE　Yes / No</td><td>只有两种可能</td></tr>
+<tr><td class="k"><span class="code">DATE</span>　<span class="code">TIME</span></td><td>05/09/2026　18:30</td><td>日期和时间分开存</td></tr>
+</table>
+<div class="warn">⚠ 编号看着像数字也别用 INTEGER，存进去 0012 会变成 12。</div>

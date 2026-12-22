@@ -1,0 +1,51 @@
+<h1><span class="num">8.3-C</span>Answering SQL questions</h1>
+<div class="legend">读题方法和易错点归纳自 9618 全部 SQL 题的评分标准，2021–2026 共 50 多小问，1–5 分一题。</div>
+
+<h2>① From the question to the clause<span class="zh">看到什么词，写哪一句</span></h2>
+<table class="cmp"><colgroup><col style="width:372px"><col></colgroup>
+<tr><th>题目里的说法</th><th>对应的写法</th></tr>
+<tr><td>the <b>number of</b> … / how many</td><td><span class="code">COUNT(字段)</span>　一行就是一个</td></tr>
+<tr><td>the <b>total</b> quantity / amount / days</td><td><span class="code">SUM(字段)</span>　每行里已经有一个数量</td></tr>
+<tr><td>the <b>average</b> …</td><td><span class="code">AVG(字段)</span></td></tr>
+<tr><td>for <b>each</b> … / per …</td><td><span class="code">GROUP BY</span> 那个字段，并把它写进 SELECT</td></tr>
+<tr><td>with a <b>suitable name</b> / heading</td><td><span class="code">AS 名称</span></td></tr>
+<tr><td>in <b>ascending / descending</b> order of …</td><td><span class="code">ORDER BY 字段 ASC / DESC</span></td></tr>
+<tr><td>要显示的字段和条件字段<b>在两张表</b></td><td><span class="code">INNER JOIN … ON</span> 共同的字段相等</td></tr>
+<tr><td><b>beginning with</b> HW</td><td><span class="code">LIKE "HW%"</span></td></tr>
+<tr><td><b>after</b> 09/09/2023　/　<b>in</b> 2023</td><td><span class="code">&gt; #09/09/2023#</span>　/　从 <span class="code">&gt;= #01/01/2023#</span> 到 <span class="code">&lt;= #31/12/2023#</span></td></tr>
+<tr><td>store an <b>additional</b> piece of data / new field</td><td><span class="code">ALTER TABLE … ADD</span></td></tr>
+<tr><td><b>change</b> the value in a record</td><td><span class="code">UPDATE … SET … WHERE</span></td></tr>
+<tr><td><b>add</b> a new record　/　<b>remove</b> records</td><td><span class="code">INSERT INTO</span>　/　<span class="code">DELETE FROM</span></td></tr>
+</table>
+
+<h2>② Writing the query<span class="zh">动笔顺序</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li><b>先想结果长什么样</b>：一行代表什么？要几列？只有一个数，还是每组一行？</li>
+<li><b>圈出用到的字段</b>：显示的、筛选的、排序的，各在哪张表。都在一张表就不用联表。</li>
+<li><b>写 FROM 和 INNER JOIN</b>：两张表靠主键和外键那个共同字段连接。</li>
+<li><b>再写 WHERE、GROUP BY、ORDER BY</b>，最后回头核对 SELECT 只有题目要的列。</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span><b>每一句单独给分</b>。想不全也要把会的几句写出来，例如 FROM 和联表条件，基本都能拿到分。</div></div>
+
+<h2>③ Where marks are lost<span class="zh">常见丢分</span></h2>
+<table class="cmp"><colgroup><col style="width:150px"><col></colgroup>
+<tr><th>检查</th><th>规则</th></tr>
+<tr><td class="k">引号</td><td>文字和编号要加引号，数字和 TRUE / FALSE 不加，日期写成 <span class="code">#dd/mm/yyyy#</span></td></tr>
+<tr><td class="k">表名前缀</td><td>两张表<b>都有</b>的字段必须写 <span class="code">TABLE.Field</span>，其余可写可不写</td></tr>
+<tr><td class="k">联表写法</td><td>另一种写法是 <span class="code">FROM A, B WHERE A.AID = B.AID AND 条件</span>。填空题按题目给的框架写，<b>两种不能混用</b></td></tr>
+<tr><td class="k">条件值</td><td>看样本里存的是 TRUE、Yes 还是 "Y"，照着写。改数据时，值要和建字段时的类型一致</td></tr>
+<tr><td class="k">多写</td><td>不要多选列、多写语句，也不要打乱顺序，会扣分</td></tr>
+<tr><td class="k">结尾</td><td>整条语句最后写一个分号，中间的行不写</td></tr>
+</table>
+
+<h2>④ Correcting SQL<span class="zh">改错题：逐行对照</span></h2>
+<div class="box"><div class="hd">每处错误 1 分，通常 4 处；要求写行号时，行号和改正都对才给分<span class="mk">[4]</span></div>
+<div class="bd"><ul class="ms">
+<li><b>拼写</b>：<span class="code">DATABASE</span> 是一个词，<span class="code">NOT NULL</span> 是两个词。</li>
+<li><b>标点</b>：行尾逗号、括号、文字两边的引号有没有漏。</li>
+<li><b>名称</b>：字段名和表名跟题目给的结构一致吗？</li>
+<li><b>类型</b>：样本装得进去吗？前面有 0 的编号不能是 INTEGER。</li>
+<li><b>键</b>：<span class="code">PRIMARY KEY</span> 后面有括号吗？<span class="code">REFERENCES</span> 后面有表名吗？</li>
+<li><b>逻辑</b>：COUNT 写成了 SUM？AND 写成了 OR？共同字段漏了表名？</li>
+</ul></div>
+<div class="warn" style="margin:0">⚠ 只改错的地方。给没错的行多加 NOT NULL 之类的内容，那一行可能不给分。</div></div>

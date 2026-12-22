@@ -1,0 +1,34 @@
+<h1><span class="num">8.1-B</span>Database terms and referential integrity</h1>
+<div class="legend">合并自 «s21·12» Q1(a)、«w22·11» Q4(c)(i)、«s22·12» Q5(b)、«w22·12» Q5(c)、«s23·12» Q2(b)、«s23·13» Q4(b)、«w23·12» Q2(a)、«w24·11» Q2(c)、«w24·13» Q4(d)(e)、«w25·11» Q2(d)、«s26·13» Q4(b)、«o:s17·12» Q1(b)(iii)。</div>
+
+<h2>① Terms<span class="zh">术语</span></h2>
+<div class="note">定义 1 分；题目要 example from the database 时例子再 1 分，必须用题目里的表名和字段名。</div>
+<table class="cmp"><colgroup><col style="width:158px"><col></colgroup>
+<tr><th>Term</th><th>Definition</th></tr>
+<tr><td class="k">Entity<span class="zh">实体，对应一张表</span></td><td>A <b>real-life object</b> that data is <b>stored about</b> ⟦1⟧ «s21·12 s23·13 w23·12 w24·13»</td></tr>
+<tr><td class="k">Attribute / field<span class="zh">属性 / 字段，一列</span></td><td>A <b>column</b> in a table that holds an item of data <b>about an entity</b> ⟦1⟧ «s21·12 w24·13»</td></tr>
+<tr><td class="k">Tuple / record<span class="zh">元组 / 记录，一行</span></td><td>A <b>row</b> of data in a table about <b>one instance</b> of an entity ⟦1⟧ «w22·11 s23·13 w24·11»</td></tr>
+<tr><td class="k">Primary key<span class="zh">主键</span></td><td>The <b>unique</b> attribute, or combination of attributes, used to <b>identify a tuple</b> ⟦1⟧ «w23·12»</td></tr>
+<tr><td class="k">Foreign key<span class="zh">外键</span></td><td>A field in one table that is <b>linked to the primary key</b> in <b>another table</b> ⟦1⟧ «s21·12 s23·13»</td></tr>
+<tr><td class="k">Candidate key<span class="zh">候选键</span></td><td>An attribute, or smallest set of attributes, that <b>could be a primary key</b> but has not been chosen ⟦1⟧ «w22·12 w24·11»</td></tr>
+<tr><td class="k">Secondary key<span class="zh">辅助键</span></td><td>An <b>additional key</b> used as well as the primary key to <b>locate specific data</b> ⟦1⟧ «s23·13»</td></tr>
+<tr><td class="k">Composite key<span class="zh">复合主键</span></td><td>Neither attribute is unique <b>by itself</b>, but <b>together</b> they are unique ⟦2⟧ «s22·12» ⟨问为什么用两个字段做主键：单独不唯一 ＋ 合起来唯一⟩</td></tr>
+<tr><td class="k">Indexing<span class="zh">索引</span></td><td>A field that is <b>searched frequently</b> is indexed to allow <b>faster searches</b> ⟦2⟧ «o:s17·12»</td></tr>
+</table>
+<div class="an solo"><span class="lb">思路（非 MS）</span>找 candidate key：在表里找另一个<b>每行都不会重复</b>的字段，例如银行卡号、序列号，姓名和日期都不行。</div>
+
+<h2>② Referential integrity<span class="zh">参照完整性</span></h2>
+<div class="box"><div class="hd">«s23·12» Q2(b)、«w24·13» Q4(e)、«w25·11» Q2(d) [3]；«s26·13» Q4(b) [2]　1 mark each<span class="mk">[3]</span></div>
+<div class="bd"><ul class="ms">
+<li>Every <b>foreign key</b> has a <b>corresponding primary key</b> ⟦1⟧ «s23·12 w23·12 w24·11 w24·13 w25·11 s26·13»</li>
+<li>If data is changed or deleted in one place, <b>all related records</b> change too, by <b>cascading update and delete</b> ⟦2⟧ «s23·12 w23·12 w24·13 w25·11 s26·13» ⟨相关记录一起变 ＋ 级联更新和删除⟩</li>
+<li>Data is <b>consistent</b> and <b>up to date</b> ⟦2⟧ «s23·12 w23·12 w24·11 w25·11 s26·13»</li>
+<li>Records cannot be added, deleted or modified <b>incorrectly</b>, which prevents <b>orphaned records</b> ⟦2⟧ «s23·12 w23·12 w25·11 s26·13»</li>
+<li class="opt"><span class="k2 x">可不背</span>Queries return accurate and complete results ⟦1⟧ «s23·12 w23·12»</li>
+</ul>
+<div class="sub">With an example from the database<span class="zh">题目要求结合数据库举例时再加一句</span></div>
+<ul class="ms">
+<li>If a record is deleted from A, all records with the same AID are <b>deleted from B</b> ⟦1⟧ «w25·11»</li>
+</ul></div>
+<div class="an"><span class="lb">思路（非 MS）</span>Orphaned record 就是“指向空气”的记录：学生已经删了，报名表里还留着这个学号。</div></div>
+<div class="pick"><span class="lb">最短答案</span>只问定义 1 分时写第一句：<b>Every foreign key has a corresponding primary key</b>。</div>

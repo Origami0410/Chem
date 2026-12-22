@@ -1,0 +1,27 @@
+<h1><span class="num">8.1-A</span>File-based and relational databases</h1>
+<div class="legend">合并自 «s21·11» Q7(a)、«s22·11» Q4(a)、«s23·13» Q4(a)、«w23·11» Q3(b)、«w24·11» Q2(a)、«w24·12» Q6(a)。</div>
+
+<h2>Limitations of files and how a relational database solves them<span class="zh">局限与解决</span></h2>
+<div class="note">«s22·11» [4]、«s23·13» [4]：每个优点名称 1 分、解释 1 分。«s21·11»、«w23·11»、«w24·11»、«w24·12» [3]。</div>
+<table class="cmp"><colgroup><col style="width:112px"><col><col></colgroup>
+<tr><th></th><th>File-based approach <span class="k2 m">缺</span></th><th>Relational database <span class="k2 p">优</span></th></tr>
+<tr><td class="k">Redundancy<span class="zh">重复存储</span></td>
+<td>There is more <b>data redundancy</b>, because the same data is <b>stored many times</b> ⟦2⟧ «s21·11 w24·11»</td>
+<td><b>Data redundancy</b> is reduced, because separate <b>linked tables</b> store each data item only <b>once</b> ⟦3⟧ «s22·11 s23·13 w23·11 w24·11 w24·12» ⟨减少冗余 ＋ 分成相连的表 ＋ 每项只存一次⟩</td></tr>
+<tr><td class="k">Consistency<span class="zh">前后一致</span></td>
+<td>There is <b>data inconsistency</b>, because data updated in one place is <b>not updated everywhere</b> ⟦2⟧ «s21·11 w24·11»</td>
+<td><b>Data integrity</b> and consistency are improved, because a change in one table <b>updates automatically</b> in the others and linked data cannot be entered differently ⟦3⟧ «s22·11 s23·13 w23·11 w24·11 w24·12» ⟨更一致 ＋ 自动更新 ＋ 相连的数据不会填成两样⟩</td></tr>
+<tr><td class="k">Dependence<span class="zh">程序与数据</span></td>
+<td>There is <b>program-data dependence</b>, because changing the structure of the data means programs must be <b>rewritten</b> ⟦2⟧ «s21·11 w24·11»</td>
+<td>There is <b>program-data independence</b>, so changes to the data do not require programs to be <b>rewritten</b> ⟦2⟧ «s22·11 s23·13 w23·11 w24·11 w24·12»</td></tr>
+<tr><td class="k">Queries<span class="zh">查询</span></td>
+<td>Complex searches are difficult, because a <b>new program</b> has to be written each time ⟦2⟧ «s21·11»</td>
+<td><b>Complex queries</b> are easier to run ⟦1⟧ «s22·11 s23·13 w23·11 w24·12»</td></tr>
+<tr><td class="k">Privacy<span class="zh">隐私</span></td>
+<td>There is a lack of <b>privacy</b>, because user views cannot easily be implemented ⟦2⟧ «s21·11»</td>
+<td>Different <b>views</b> can be provided, so users only see <b>specific parts</b> of the database ⟦2⟧ «s22·11 s23·13 w23·11 w24·12»</td></tr>
+<tr><td class="k">Sharing<span class="zh">同时使用</span></td><td class="na">—</td>
+<td><span class="opt2"><span class="k2 x">可不背</span>Multiple concurrent access is possible through record locking ⟦2⟧</span> «w24·12»</td></tr>
+</table>
+<div class="pick"><span class="lb">答题顺序</span>先写前三行 <b>redundancy、consistency、dependence</b>，每份 MS 都收。问优点写右栏，问文件的局限写左栏。</div>
+<div class="warn">⚠ 题目要“一个局限，再说关系数据库怎么解决”时，同一行左右两格都写，不要换到另一行去。</div>

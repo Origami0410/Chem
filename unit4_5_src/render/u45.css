@@ -20,3 +20,20 @@ table.bits.even { table-layout: fixed; }
 table.bits.even td.nm2, table.bits.even td.rm { width: auto; }
 table.cmp.tk td.c { text-align: center; font-size: 17px; }
 .box.gray ul.ms { color: #8a8a8a; }
+/* Unit 8: database tables, schemas and SQL */
+table.db { width: auto; border: 0; border-collapse: collapse; margin: 4px 0 8px; font-size: 13.5px; }
+table.db caption { text-align: left; font-family: "DejaVu Sans Mono", monospace; font-size: 13.5px; font-weight: 700; color: #2f4f86; padding: 2px 0 3px; }
+table.db th { background: #eef2f8; border: 1px solid #aab6cf; padding: 3px 7px; font-size: 13.5px; text-align: left; font-weight: 700; color: #333; }
+table.db th.pk { text-decoration: underline; }
+table.db td { border: 1px solid #ccc; padding: 3px 7px; background: #fff; }
+table.db td.hi { background: #fdebd0; font-weight: 700; } table.db td.hb { background: #dbe8fb; font-weight: 700; }
+table.db td.x { color: #b03a2e; text-decoration: line-through; background: #fbeeee; }
+.dbrow { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; }
+.sch { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; line-height: 1.75; background: #fafbfd; border: 1px solid #d5dcea; border-radius: 4px; padding: 6px 12px; margin: 5px 0 8px; }
+.sch u { text-underline-offset: 3px; } .sch i { font-style: normal; border-bottom: 1.5px dashed #b03a2e; }
+pre.sql { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; line-height: 1.5; white-space: pre-wrap; margin: 0; color: #222; }
+pre.sql b { color: #2f4f86; }
+pre.sql em { font-style: normal; color: #a04a00; }
+.er { text-align: center; margin: 4px 0; } .er svg { max-width: 100%; }
+.und { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #6a4c93; border-radius: 4px; padding: 0 7px; margin-left: 6px; }
+table.cmp td.ok { background: #f0f7f1; }

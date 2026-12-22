@@ -10,7 +10,7 @@ R = HERE / 'render'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 CHROME = '/opt/pw-browsers/chromium'
 HEAD = ('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="ip.css">'
         '<link rel="stylesheet" href="u2.css"><link rel="stylesheet" href="u45.css">{x}</head><body>\n')
-TWO = {'6.2-A': .84, '6.1-C': .80}  # scale for sections that need two pages
+TWO = {'6.2-A': .84, '6.1-C': .80, '8.3-A': .78, '8.3-B': .80, '8.3-C': .80}  # scale for sections that need two pages
 def tags(m):
     out, old = [], False
     for t in m.group(1).split():
@@ -77,3 +77,4 @@ if __name__ == '__main__':
     if '5' in sys.argv[1]: main(5)
     if '6' in sys.argv[1]: main(6)
     if '7' in sys.argv[1]: main(7)
+    if '8' in sys.argv[1]: main(8)

@@ -1,0 +1,65 @@
+<h1><span class="num">8.3-B</span>Working through SQL</h1>
+<div class="legend">自拟例子（非 MS），下面每条查询都实际运行过。数据库沿用 8.1-D 拆出的表，多加了 Fee、EnrolDate、Paid 三个字段。</div>
+<div class="dbrow"><table class="db"><caption>STUDENT</caption><tr><th class=pk>StudentID</th><th>FirstName</th><th>LastName</th></tr><tr><td class="">0012</td><td class="">Mei</td><td class="">Chen</td></tr><tr><td class="">0047</td><td class="">Omar</td><td class="">Ali</td></tr><tr><td class="">0103</td><td class="">Ana</td><td class="">Cruz</td></tr></table><table class="db"><caption>COURSE</caption><tr><th class=pk>CourseID</th><th>Title</th><th>Fee</th><th>TutorID</th></tr><tr><td class="">ART1</td><td class="">Drawing</td><td class="">60.00</td><td class="">T01</td></tr><tr><td class="">COD1</td><td class="">Coding</td><td class="">90.00</td><td class="">T02</td></tr><tr><td class="">COD2</td><td class="">Robotics</td><td class="">120.00</td><td class="">T02</td></tr></table><table class="db"><caption>ENROLMENT</caption><tr><th class=pk>StudentID</th><th class=pk>CourseID</th><th>EnrolDate</th><th>Mark</th><th>Paid</th></tr><tr><td class="">0012</td><td class="">ART1</td><td class="">05/09/2026</td><td class="">70</td><td class="">TRUE</td></tr><tr><td class="">0012</td><td class="">COD1</td><td class="">05/09/2026</td><td class="">84</td><td class="">FALSE</td></tr><tr><td class="">0047</td><td class="">COD1</td><td class="">12/09/2026</td><td class="">66</td><td class="">TRUE</td></tr><tr><td class="">0103</td><td class="">COD1</td><td class="">20/10/2026</td><td class="">72</td><td class="">FALSE</td></tr><tr><td class="">0103</td><td class="">COD2</td><td class="">20/10/2026</td><td class="">90</td><td class="">TRUE</td></tr></table></div>
+
+<h2>① One query, clause by clause<span class="zh">一条查询是怎么一步步得出结果的</span></h2>
+<div class="note">题目：For <b>each course</b>, output the <b>title</b> and the <b>number of students</b> with a mark of <b>70 or more</b>. Give the count a <b>suitable name</b>. Sort by title in <b>ascending order</b>.</div>
+<table class="cmp"><colgroup><col style="width:480px"><col></colgroup>
+<tr><th>SQL</th><th>这一行回答题目的哪部分</th></tr>
+<tr><td><pre class="sql"><b>SELECT</b> COURSE.Title,
+       <b>COUNT</b>(ENROLMENT.StudentID) <b>AS</b> NumberOfStudents</pre></td><td>要显示的两列：课程名和人数，人数用 AS 起名</td></tr>
+<tr><td><pre class="sql"><b>FROM</b> COURSE <b>INNER JOIN</b> ENROLMENT
+  <b>ON</b> COURSE.CourseID = ENROLMENT.CourseID</pre></td><td>Title 在 COURSE，Mark 在 ENROLMENT，两张表靠<b>共同的 CourseID</b> 连起来</td></tr>
+<tr><td><pre class="sql"><b>WHERE</b> ENROLMENT.Mark &gt;= 70</pre></td><td>70 or more，含 70</td></tr>
+<tr><td><pre class="sql"><b>GROUP BY</b> COURSE.Title</pre></td><td>for each course，每门课出一行</td></tr>
+<tr><td><pre class="sql"><b>ORDER BY</b> COURSE.Title <b>ASC</b>;</pre></td><td>按课程名升序</td></tr>
+</table>
+<div class="dbrow"><table class="db"><caption>① 联表后</caption><tr><th>Title</th><th>StudentID</th><th>Mark</th></tr><tr><td class="">Drawing</td><td class="">0012</td><td class="">70</td></tr><tr><td class="">Coding</td><td class="">0012</td><td class="">84</td></tr><tr><td class="">Coding</td><td class="">0047</td><td class="">66</td></tr><tr><td class="">Coding</td><td class="">0103</td><td class="">72</td></tr><tr><td class="">Robotics</td><td class="">0103</td><td class="">90</td></tr></table><table class="db"><caption>② WHERE 之后</caption><tr><th>Title</th><th>StudentID</th><th>Mark</th></tr><tr><td class="">Drawing</td><td class="">0012</td><td class="">70</td></tr><tr><td class="">Coding</td><td class="">0012</td><td class="">84</td></tr><tr><td class="x">Coding</td><td class="x">0047</td><td class="x">66</td></tr><tr><td class="">Coding</td><td class="">0103</td><td class="">72</td></tr><tr><td class="">Robotics</td><td class="">0103</td><td class="">90</td></tr></table><table class="db"><caption>③ 分组并计数</caption><tr><th>Title</th><th>COUNT</th></tr><tr><td class="">Drawing</td><td class="">1</td></tr><tr><td class="">Coding</td><td class="">2</td></tr><tr><td class="">Robotics</td><td class="">1</td></tr></table><table class="db"><caption>④ 排序后的结果</caption><tr><th>Title</th><th>NumberOfStudents</th></tr><tr><td class="">Coding</td><td class="">2</td></tr><tr><td class="">Drawing</td><td class="">1</td></tr><tr><td class="">Robotics</td><td class="">1</td></tr></table></div>
+<div class="pick"><span class="lb">只改一处</span>
+<b>&gt;= 改成 &gt;</b>：70 分不算，Drawing 整行消失，只剩 Coding 2、Robotics 1。<br>
+<b>删掉 GROUP BY，SELECT 只留 COUNT</b>：不再按课分，只得到一个数 <b>4</b>。<br>
+<b>漏掉 ON 的联表条件</b>：每门课都和所有报名配对，三门课全变成 <b>4</b>，答案错。<br>
+<b>ASC 改成 DESC</b>：顺序变成 Robotics、Drawing、Coding，数字不变。</div>
+
+<h2>② Same data, different queries<span class="zh">同一份数据，换一个问法</span></h2>
+<table class="cmp"><colgroup><col style="width:236px"><col><col style="width:148px"></colgroup>
+<tr><th>题目问</th><th>SQL</th><th>结果</th></tr>
+<tr><td>学号 0047 的姓名</td><td><pre class="sql"><b>SELECT</b> FirstName, LastName <b>FROM</b> STUDENT<br><b>WHERE</b> StudentID = "0047";</pre></td><td class="ok">Omar　Ali</td></tr>
+<tr><td>有几条报名<b>没付款</b></td><td><pre class="sql"><b>SELECT COUNT</b>(StudentID) <b>FROM</b> ENROLMENT<br><b>WHERE</b> Paid = <b>FALSE</b>;</pre></td><td class="ok">2</td></tr>
+<tr><td>COD1 的<b>平均分</b></td><td><pre class="sql"><b>SELECT AVG</b>(Mark) <b>FROM</b> ENROLMENT<br><b>WHERE</b> CourseID = "COD1";</pre></td><td class="ok">74</td></tr>
+<tr><td>学号 0012 一共要交<b>多少学费</b></td><td><pre class="sql"><b>SELECT SUM</b>(COURSE.Fee) <b>AS</b> TotalFee<br><b>FROM</b> COURSE <b>INNER JOIN</b> ENROLMENT<br>  <b>ON</b> COURSE.CourseID = ENROLMENT.CourseID<br><b>WHERE</b> ENROLMENT.StudentID = "0012";</pre></td><td class="ok">150</td></tr>
+<tr><td>2026 年 <b>9 月</b>有几条报名</td><td><pre class="sql"><b>SELECT COUNT</b>(StudentID) <b>FROM</b> ENROLMENT<br><b>WHERE</b> EnrolDate &gt;= #01/09/2026#<br>  <b>AND</b> EnrolDate &lt;= #30/09/2026#;</pre></td><td class="ok">3</td></tr>
+<tr><td>编号<b>以 COD 开头</b>的课程名</td><td><pre class="sql"><b>SELECT</b> Title <b>FROM</b> COURSE<br><b>WHERE</b> CourseID <b>LIKE</b> "COD%";</pre></td><td class="ok">Coding<br>Robotics</td></tr>
+</table>
+<table class="cmp"><colgroup><col style="width:236px"><col><col></colgroup>
+<tr><th>容易混的一对</th><th>写法与结果</th><th>写法与结果</th></tr>
+<tr><td class="k">COUNT 与 SUM<span class="zh">COURSE 的 Fee</span></td><td><span class="code">COUNT(Fee)</span> → <b>3</b>，数有几行</td><td><span class="code">SUM(Fee)</span> → <b>270</b>，把数值加起来</td></tr>
+<tr><td class="k">AND 与 OR<span class="zh">COD1、已付款</span></td><td><span class="code">AND</span> → <b>1</b> 行，两个条件都满足</td><td><span class="code">OR</span> → <b>5</b> 行，满足一个就算</td></tr>
+<tr><td class="k">&gt; 与 &gt;=<span class="zh">Mark 和 72</span></td><td><span class="code">Mark &gt; 72</span> → <b>2</b> 行，不含 72</td><td><span class="code">Mark &gt;= 72</span> → <b>3</b> 行，含 72</td></tr>
+</table>
+
+<h2>③ Defining and changing tables<span class="zh">建表和改数据</span></h2>
+<table class="cmp"><colgroup><col style="width:480px"><col></colgroup>
+<tr><th>SQL</th><th>每一行为什么这样写</th></tr>
+<tr><td><pre class="sql"><b>CREATE TABLE</b> ENROLMENT (
+  StudentID <b>VARCHAR</b>(4) <b>NOT NULL</b>,
+  CourseID <b>VARCHAR</b>(4) <b>NOT NULL</b>,
+  EnrolDate <b>DATE</b>,
+  Mark <b>INTEGER</b>,
+  Paid <b>BOOLEAN</b>,
+  <b>PRIMARY KEY</b> (StudentID, CourseID),
+  <b>FOREIGN KEY</b> (StudentID)
+    <b>REFERENCES</b> STUDENT(StudentID),
+  <b>FOREIGN KEY</b> (CourseID)
+    <b>REFERENCES</b> COURSE(CourseID)
+);</pre></td><td>样本 0012 前面有 0，所以用 VARCHAR<br><br>两个字段<b>合成一个</b>主键，写在同一对括号里<br><br>两个外键<b>分开写</b>，各自指向一张表<br><br>最后一项后面没有逗号</td></tr>
+<tr><td><pre class="sql"><b>ALTER TABLE</b> STUDENT
+<b>ADD</b> Email <b>VARCHAR</b>(40);</pre></td><td>表已经有了，多一列用 ALTER</td></tr>
+<tr><td><pre class="sql"><b>INSERT INTO</b> STUDENT (StudentID, FirstName, LastName)
+<b>VALUES</b> ("0110", "Leo", "Wang");</pre></td><td>多一<b>行</b>用 INSERT，没填的 Email 留空</td></tr>
+<tr><td><pre class="sql"><b>UPDATE</b> ENROLMENT
+<b>SET</b> Mark = 75, Paid = <b>TRUE</b>
+<b>WHERE</b> StudentID = "0103" <b>AND</b> CourseID = "COD1";</pre></td><td>复合主键要<b>两个条件都写</b>，才只改到一行。只写 0103 会把 COD2 那行也改掉</td></tr>
+<tr><td><pre class="sql"><b>DELETE FROM</b> ENROLMENT
+<b>WHERE</b> CourseID = "ART1";</pre></td><td>删掉整条报名记录，COURSE 里的 ART1 还在</td></tr>
+</table>

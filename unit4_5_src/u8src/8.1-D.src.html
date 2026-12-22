@@ -1,0 +1,68 @@
+<h1><span class="num">8.1-D</span>Normalisation</h1>
+<div class="legend">①② 合并自 «s21·12» Q1(b)、«w21·12» Q6(a)(i)、«s22·11» Q4(b)、«s22·13» Q6(c)、«w22·11» Q4(b)、«s23·11» Q2(b)(ii)、«w23·12» Q2(c)、«s25·11» Q5(d)、«w25·11» Q2(b)。③④ 的方法归纳自 «w22·12» Q5(a)、«s23·13» Q4(c)、«s24·11» Q6(a)、«s24·12» Q4(d)、«s24·13» Q4(d)、«w24·13» Q4(c)(ii)、«s26·13» Q4(a)。</div>
+
+<h2>① The three normal forms<span class="zh">三个范式　<span class="k2 p">背</span></span></h2>
+<table class="cmp"><colgroup><col style="width:92px"><col><col style="width:262px"></colgroup>
+<tr><th>Form</th><th>Condition</th><th>到这一步要去掉什么</th></tr>
+<tr><td class="k">1NF</td><td>There are <b>no repeating groups of attributes</b> and the data is <b>atomic</b> ⟦1⟧ «s22·13 w22·11 s23·11 w25·11»</td><td>0NF → 1NF：repeating groups<br>一格里塞了多个值</td></tr>
+<tr><td class="k">2NF</td><td>There are <b>no partial key dependencies</b>: all attributes are <b>fully dependent</b> on the whole primary key ⟦1⟧ «s22·13 w22·11 s23·11»</td><td>1NF → 2NF：partial key dependencies<br>只靠复合主键的一半就能确定</td></tr>
+<tr><td class="k">3NF</td><td>There are <b>no non-key (transitive) dependencies</b>: attributes depend on the primary key and <b>no other attributes</b> ⟦1⟧ «s22·13 w22·11 s23·11»</td><td>2NF → 3NF：non-key dependencies<br>靠另一个普通字段才能确定</td></tr>
+</table>
+<div class="warn">⚠ 连线题里 2NF 选 no partial dependencies，3NF 选 fully dependent on the primary key。</div>
+
+<h2>② Explaining whether a database is normalised<span class="zh">说明理由　<span class="k2 p">背</span></span></h2>
+<div class="box"><div class="hd">«s22·11» Q4(b) 写出 3NF 1 分，理由 max 2；«s21·12»、«w25·11» [2]；«w23·12» [4]；«s25·11» [3]<span class="mk">[2]–[4]</span></div>
+<div class="bd">
+<div class="sub">It is in 3NF because …<span class="zh">为什么是 3NF</span></div>
+<ul class="ms">
+<li>There are <b>no repeating groups</b> of attributes, <b>no partial dependencies</b> and <b>no transitive dependencies</b> ⟦3⟧ «s22·11 w22·11 w25·11» ⟨后两个有的 MS 合算 1 点⟩</li>
+<li>All fields are <b>fully dependent</b> on the primary key and on no other field, <b>e.g.</b> all fields in A depend only on AID ⟦2⟧ «s21·12» ⟨通则 ＋ 用题目里的一张表举例⟩</li>
+</ul>
+<div class="sub">It is not in 1NF, so …<span class="zh">不是 1NF，怎样改成 1NF</span></div>
+<ul class="ms">
+<li>Remove the <b>repeating groups</b> of attributes, <b>e.g.</b> 写出是哪几个字段 ⟦2⟧ «w23·12»</li>
+<li>Make each field <b>atomic</b>, <b>e.g.</b> split StudentName into FirstName and LastName ⟦2⟧ «w23·12»</li>
+<li>Identify a <b>primary key</b> for the table ⟦1⟧ «w23·12»</li>
+</ul>
+<div class="sub">Why the data needs a separate table<span class="zh">为什么不能并进一张表</span></div>
+<ul class="ms">
+<li>Each record could only hold <b>one</b> item, or there would be <b>repeated groups of attributes</b>, so it would not be in <b>1NF</b> ⟦3⟧ «s25·11» ⟨只能存一项 ＋ 否则出现重复组 ＋ 不满足 1NF⟩</li>
+</ul></div></div>
+
+<h2>③ Normalising a table<span class="zh">一步步拆表　<span class="k2 r">理解</span></span></h2>
+<div class="box"><div class="hd">自拟例子（非 MS）　夜校报名表，一名学生可以报多门课</div>
+<div class="bd">
+<div class="sub">0NF<span class="zh">橙色的格子里塞了多个值，这几列就是 repeating group</span></div>
+<table class="db"><tr><th>StudentID</th><th>StudentName</th><th>CourseID</th><th>Title</th><th>TutorID</th><th>TutorName</th><th>Mark</th></tr>
+<tr><td>0012</td><td>Mei Chen</td><td class="hi">ART1, COD1</td><td class="hi">Drawing, Coding</td><td class="hi">T01, T02</td><td class="hi">Lee, Shah</td><td class="hi">70, 84</td></tr>
+<tr><td>0103</td><td>Ana Cruz</td><td class="hi">COD1, COD2</td><td class="hi">Coding, Robotics</td><td class="hi">T02, T02</td><td class="hi">Shah, Shah</td><td class="hi">72, 90</td></tr></table>
+<div class="sub">1NF<span class="zh">一门课占一行，姓名拆开，定主键 (StudentID, CourseID)</span></div>
+<table class="db"><tr><th class="pk">StudentID</th><th>FirstName</th><th>LastName</th><th class="pk">CourseID</th><th>Title</th><th>TutorID</th><th>TutorName</th><th>Mark</th></tr>
+<tr><td>0012</td><td>Mei</td><td>Chen</td><td>ART1</td><td>Drawing</td><td>T01</td><td>Lee</td><td>70</td></tr>
+<tr><td>0012</td><td>Mei</td><td>Chen</td><td>COD1</td><td>Coding</td><td>T02</td><td>Shah</td><td>84</td></tr>
+<tr><td>0103</td><td>Ana</td><td>Cruz</td><td>COD1</td><td>Coding</td><td>T02</td><td>Shah</td><td>72</td></tr>
+<tr><td>0103</td><td>Ana</td><td>Cruz</td><td>COD2</td><td>Robotics</td><td>T02</td><td>Shah</td><td>90</td></tr></table>
+<div class="sub">2NF<span class="zh">逐个问：只知道主键的一半，能不能确定它？能，就搬到以那一半为主键的表</span></div>
+<ul class="ms">
+<li>FirstName、LastName 只靠 <b>StudentID</b> → STUDENT</li>
+<li>Title、TutorID、TutorName 只靠 <b>CourseID</b> → COURSE</li>
+<li>Mark 要<b>两个都知道</b>才能确定 → 留在 ENROLMENT</li>
+</ul>
+<div class="sub">3NF<span class="zh">再问：它是不是靠另一个普通字段确定的？</span></div>
+<ul class="ms">
+<li>TutorName 靠 <b>TutorID</b>，不是直接靠 CourseID → 搬到 TUTOR，COURSE 里留下 TutorID 作外键</li>
+</ul>
+<div class="sch">STUDENT(<u>StudentID</u>, FirstName, LastName)<br>TUTOR(<u>TutorID</u>, TutorName)<br>COURSE(<u>CourseID</u>, Title, <i>TutorID</i>)<br>ENROLMENT(<i><u>StudentID</u></i>, <i><u>CourseID</u></i>, Mark)</div>
+</div></div>
+
+<h2>④ Designing the tables<span class="zh">设计题，4–6 分　<span class="k2 r">理解</span></span></h2>
+<div class="box"><div class="hd">分数按下面这几项给，写完逐项核对</div>
+<div class="bd"><ul class="ms">
+<li>每张表有<b>合适的名字</b>，一张表只描述一类东西。</li>
+<li>每张表都有<b>主键并画下划线</b>。不能用人名、书名作主键，没有现成的就自己加一个 ID。</li>
+<li>题目给的字段<b>一个不漏</b>，放进它所依赖的那张表；给了字段名就照抄。</li>
+<li>多对多要有<b>关联表</b>，放两边的主键作<b>外键</b>，再放只属于这一次配对的数据，例如分数、数量、日期。</li>
+<li>外键写在“多”的那一边，名字和它引用的主键一致。</li>
+<li>只要求处理其中一张表时，别去改其他表。</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>按 TABLE(<u>PrimaryKey</u>, Field, …) 写，一行一张表，外键在旁边注明 FK。问“怎样拆”而不是“写出结果”时，把每一步写成句子：create a linking table …, move … into …, use … as the primary key。</div></div>
