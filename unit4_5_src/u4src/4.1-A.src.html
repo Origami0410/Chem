@@ -34,5 +34,11 @@
 <li>The <b>address bus</b> carries the address being read from or written to ⟦1⟧ «s21·12 w23·12»</li>
 <li>The <b>data bus</b> carries data between components ⟦1⟧ «s21·12 w23·12»</li>
 <li>The <b>control bus</b> carries control signals, e.g. <b>read, write, timing and interrupt</b> ⟦1⟧ «s23·12 s23·13 w22·11» ⟨只问 control bus 上有哪些信号时，每个信号名 1 分⟩</li>
+</ul>
+<div class="sub">Writing data to a device<span class="zh">写数据到外设，例如光驱：三样各 1 分</span></div>
+<ul class="ms">
+<li>The address bus carries the <b>address</b> of the <b>data to be written to the device</b> ⟦1⟧ «w23·12»</li>
+<li>The data bus carries the <b>data to be written to the device</b> ⟦1⟧ «w23·12»</li>
+<li>A <b>buffer</b> temporarily holds the data until it is ready to be transmitted <b>to the device</b> ⟦1⟧ «w23·12»</li>
 </ul></div>
-<div class="an"><span class="lb">思路（非 MS）</span>读内存：MAR 的地址走 address bus，CU 的读信号走 control bus，取回的内容沿 data bus 进 MDR。写内存时 data bus 方向相反。</div></div>
+<div class="an"><span class="lb">思路（非 MS）</span>读内存：MAR 的地址走 address bus，CU 的读信号走 control bus，取回的内容沿 data bus 进 MDR。写内存时 data bus 方向相反。<br>题目说了写到哪个设备，就把 device 换成那个设备，不要只写 carries data。</div></div>

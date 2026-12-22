@@ -1,5 +1,5 @@
 <h1><span class="num">6.1-C</span>Security measures</h1>
-<div class="legend">合并自 «s21·12» Q8(b)、«w21·11» Q5(b)、«s22·12» Q4(c)、«s22·13» Q5(a)(ii)、«w22·11» Q2、«w22·12» Q6(a)(ii)、«s23·13» Q6(b)、«w23·12» Q2(b)、«w23·13» Q3(a)(iii) Q8(c)、«s24·11» Q5(c)(i)、«s24·12» Q3(a)、«s24·13» Q7(f)(ii)、«w24·12» Q4(c)、«s25·11» Q7(a)、«s25·12» Q5(c)(i)、«s25·13» Q3(b)、«w25·13» Q5(d)、«s26·12» Q2(c)。</div>
+<div class="legend">合并自 «s21·12» Q8(b)、«w21·11» Q5(b)、«s22·12» Q4(c)、«s22·13» Q5(a)(ii)、«w22·11» Q2、«w22·12» Q6(a)(ii)、«s23·13» Q6(b)、«w23·12» Q2(b)、«w23·13» Q3(a)(iii) Q8(c)、«s24·11» Q5(c)(i)、«s24·12» Q3(a)、«s24·13» Q7(f)(ii)、«w24·12» Q4(c)、«s25·11» Q7(a)、«s25·12» Q5(c)(i)、«s25·13» Q3(b)、«w25·13» Q5(d)、«s26·12» Q2(c)、«o:w21·12» Q3(d)。</div>
 
 <h2>① How each measure protects data<span class="zh">方法与原理</span></h2>
 <div class="note">写出方法 1 分，说明原理 1–2 分。已经给了方法时，直接写原理。</div>
@@ -18,12 +18,16 @@
 <tr><td class="k">Multi-factor authentication<span class="zh">多因素认证</span></td><td>A <b>second form of verification</b>, e.g. biometrics or an authenticator app, is needed to log in ⟦1⟧ «s26·12»</td></tr>
 <tr><td class="k">Biometrics<span class="zh">生物特征</span></td><td>Uses <b>unique</b> features of a person that are almost impossible to duplicate ⟦1⟧ «s26·12»</td></tr>
 <tr><td class="k">Back-up<span class="zh">备份</span></td><td>Copies are made <b>automatically and regularly</b> and stored off-site, so data can be <b>recovered</b> if lost ⟦2⟧ «w23·12 w23·13 w25·13»</td></tr>
-<tr><td class="k">Proxy server<span class="zh">代理服务器</span></td><td>Intercepts requests to prevent <b>direct access</b> to the web server, forwards them using its <b>own IP address</b> and screens the returning data ⟦4⟧ «s24·12» ⟨截获请求 ＋ 不让直接访问 ＋ 用自己的 IP 转发 ＋ 检查返回数据⟩</td></tr>
+<tr><td class="k">Proxy server<span class="zh">代理服务器</span></td><td><ul class="ms">
+<li><b>Intercepts</b> requests, so devices cannot access the web server <b>directly</b> ⟦2⟧ «s24·12 o:w21·12» ⟨截获请求 ＋ 设备不能直接访问服务器⟩</li>
+<li><b>Forwards</b> the requests using its <b>own IP address</b> ⟦1⟧ «s24·12»</li>
+<li><b>Screens</b> returning data before sending it to the user, and blocks anything that does not meet set criteria ⟦2⟧ «s24·12 o:w21·12» ⟨先检查返回数据再交给用户 ＋ 拦截不合规的⟩</li></ul></td></tr>
 <tr><td class="k">Physical method<span class="zh">物理防护</span></td><td>The computer cannot be reached without the <b>key to the room</b> ⟦1⟧ «s25·13»</td></tr>
 <tr><td class="k">Record locking<span class="zh">记录锁定</span></td><td><span class="opt2"><span class="k2 x">可不背</span>Prevents simultaneous access, so updates are not overwritten ⟦2⟧</span> «w23·12»</td></tr>
 </table>
 <div class="pick"><span class="lb">自选题</span>看数据在哪里：<br>
 <b>正在传输</b> → 写 <b>encryption</b>。<b>存在电脑或服务器上，防黑客</b> → 写 <b>firewall</b>。<b>数据库（DBMS）</b> → 写 <b>access rights</b> 和 <b>encryption</b>，第三个写 views。<br>
+描述占 <b>2 分</b>时，从 encryption、firewall、anti-malware、proxy server 里选，这四种都够 2 点以上；biometrics、multi-factor 和 physical method 在 MS 里只有 1 点。<br>
 只要求列方法名时，写全 <b>up-to-date</b> anti-malware software、<b>strong</b> password。</div>
 <div class="warn">⚠ 加密<b>不能阻止</b>数据被截获，只是截到了也看不懂，别写 encryption prevents interception。只写 authentication 太笼统，要写 multi-factor 或具体方法。</div>
 

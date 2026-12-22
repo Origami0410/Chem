@@ -5,7 +5,7 @@
 <div class="note">可能给记法要描述，也可能给描述要记法，两栏都要会。写记法时，四步顺序正确另给 1 分。</div>
 <table class="cmp"><colgroup><col style="width:230px"><col></colgroup>
 <tr><th>Register transfer notation</th><th>Description</th></tr>
-<tr><td class="k"><span class="code">MAR ← [PC]</span></td><td>Copy the address in the <b>PC</b> to the <b>MAR</b> ⟦1⟧ «s21·11 s22·13 w22·12 w23·13 s25·13»</td></tr>
+<tr><td class="k"><span class="code">MAR ← [PC]</span></td><td>Copy the <b>contents of the PC</b> to the <b>MAR</b> ⟦1⟧ «s21·11 s22·13 w22·12 w23·13 s25·13»</td></tr>
 <tr><td class="k"><span class="code">PC ← [PC] + 1</span></td><td><b>Increment</b> the address in the PC ⟦1⟧ «s21·11 w21·11 s22·11 s22·13 w22·12 s23·13 w23·13 s25·13»</td></tr>
 <tr><td class="k"><span class="code">MDR ← [[MAR]]</span></td><td>Copy the data <b>at the address held in the MAR</b> to the MDR ⟦1⟧ «s21·11 w21·11 s22·13 s23·13 w23·13 s25·13»</td></tr>
 <tr><td class="k"><span class="code">CIR ← [MDR]</span></td><td>Copy the contents of the <b>MDR</b> to the <b>CIR</b> ⟦1⟧ «s21·11 w22·12 w23·13 s25·13 w25·13»</td></tr>

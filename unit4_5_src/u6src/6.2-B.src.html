@@ -1,5 +1,5 @@
 <h1><span class="num">6.2-B</span>Verification during data transfer</h1>
-<div class="legend">合并自 «w22·12» Q4(b)、«s24·11» Q5(b)、«s24·13» Q7(f)(i)、«s25·11» Q7(c)、«w25·12» Q1 Q6(c)、«w25·13» Q7(c)、«s26·13» Q1、«o:s18·11» Q6(c)。</div>
+<div class="legend">合并自 «w22·12» Q4(b)、«s24·11» Q5(b)、«s24·13» Q7(f)(i)、«s25·11» Q7(c)、«w25·12» Q1 Q6(c)、«w25·13» Q7(c)、«s26·13» Q1、«o:s17·11» Q5(b)(ii)、«o:s18·11» Q6(b)(ii) Q6(c)、«o:s19·13» Q2(c)(i)。</div>
 
 <h2>① Three methods<span class="zh">三种传输核对方法</span></h2>
 <div class="note">名称 1 分，描述 1–2 分。每种都写两步：发送前加了什么，接收后怎么查。</div>
@@ -16,7 +16,7 @@
 <div class="box"><div class="bd"><ul class="ms">
 <li>双方先约定 <b>odd or even</b>。每 <b>7 bits</b> 数据加 1 位 parity bit，凑成 1 个 byte。</li>
 <li>只数 <b>1 的个数</b>：已经符合约定就补 <b>0</b>，不符合就补 <b>1</b>。</li>
-<li>Parity block 逐行、逐列各查一遍，<b>出错行和出错列的交点</b>就是错的那一位。</li>
+<li>Check the parity of <b>each row</b> and <b>each column</b>; the error is where the row and column with <b>incorrect parity intersect</b> ⟦4⟧ «o:s17·11 o:s18·11 o:s19·13» ⟨逐行查 ＋ 找出错的行 ＋ 列同样查 ＋ 交点就是错的那一位⟩</li>
 </ul>
 <div class="sub">Example<span class="zh">Even parity，有一位传错了（自拟，非 MS）　橙色 = 错的那一位</span></div>
 <table class="bits even"><colgroup><col style="width:120px"><col style="width:92px"><col span="7"><col style="width:200px"></colgroup><tr><th></th><th>Parity bit</th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th>1 的个数</th></tr><tr><td class="nm2">Byte 1</td><td class="">0</td><td class="">0</td><td class="">1</td><td class="">1</td><td class="w">0</td><td class="">1</td><td class="">0</td><td class="">1</td><td class="rm">4</td></tr><tr><td class="nm2">Byte 2</td><td class="w">0</td><td class="w">1</td><td class="w">1</td><td class="w">0</td><td class="z">1</td><td class="w">1</td><td class="w">1</td><td class="w">0</td><td class="rm">5（奇数，出错行）</td></tr><tr><td class="nm2">Byte 3</td><td class="">1</td><td class="">0</td><td class="">0</td><td class="">1</td><td class="w">1</td><td class="">1</td><td class="">0</td><td class="">0</td><td class="rm">4</td></tr><tr><td class="nm2">Parity byte</td><td class="">1</td><td class="">1</td><td class="">0</td><td class="">0</td><td class="w">1</td><td class="">1</td><td class="">1</td><td class="">1</td><td class="rm">6</td></tr><tr><td class="nm2">1 的个数</td><td class="">2</td><td class="">2</td><td class="">2</td><td class="">2</td><td class="w">3</td><td class="">4</td><td class="">2</td><td class="">2</td><td class="rm">第 5 列是奇数，出错列</td></tr></table></div></div>
