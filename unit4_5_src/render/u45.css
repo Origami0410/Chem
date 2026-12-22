@@ -18,3 +18,5 @@ table.bits td.z { background: #fdebd0; font-weight: 700; } table.bits td.w { bac
 table.bits td.rm { font-size: 13.5px; color: #666; width: 190px; }
 table.bits.even { table-layout: fixed; }
 table.bits.even td.nm2, table.bits.even td.rm { width: auto; }
+table.cmp.tk td.c { text-align: center; font-size: 17px; }
+.box.gray ul.ms { color: #8a8a8a; }

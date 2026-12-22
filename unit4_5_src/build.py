@@ -76,3 +76,4 @@ if __name__ == '__main__':
     if '4' in sys.argv[1]: main(4, (str(HERE / 'render' / 'user_4.2_pages.pdf'), None), '4.1-F')
     if '5' in sys.argv[1]: main(5)
     if '6' in sys.argv[1]: main(6)
+    if '7' in sys.argv[1]: main(7)

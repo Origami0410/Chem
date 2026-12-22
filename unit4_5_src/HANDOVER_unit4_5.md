@@ -1,7 +1,7 @@
-# 交接：Unit 4 / 5 / 6 重写版
+# 交接：Unit 4 / 5 / 6 / 7 重写版
 
-- 成品：`unit4/`、`unit5/`、`unit6/`（每节一张 PNG，另有整单元 PDF）。源文件：`unit4_5_src/u4src`、`u5src`、`u6src`。
-- 重出：`python3 unit4_5_src/build.py 4`、`python3 unit4_5_src/build.py 5`、`python3 unit4_5_src/build.py 6`，结果在 `unit4_5_src/out/`。需要 `pip install playwright pypdf reportlab` 和 `fonts-noto-cjk`。
+- 成品：`unit4/`、`unit5/`、`unit6/`、`unit7/`（每节一张 PNG，另有整单元 PDF）。源文件：`unit4_5_src/u4src`、`u5src`、`u6src`、`u7src`。
+- 重出：`python3 unit4_5_src/build.py 4`、`python3 unit4_5_src/build.py 5`、`python3 unit4_5_src/build.py 6`、`python3 unit4_5_src/build.py 7`，结果在 `unit4_5_src/out/`。需要 `pip install playwright pypdf reportlab` 和 `fonts-noto-cjk`。
 - 标记：`«s25·12 o:w17·11»` 来源标签（9608 每个都要写 `o:`），`⟦2⟧` 得分点数，`⟨…⟩` 中文拆解。
 - `render/user_4.2_pages.pdf` 是用户自己插进 Unit 4 的三页，原样放在 4.1-F 之后。
 
@@ -18,6 +18,7 @@
 - 5.1-D = 旧 D + E + F；5.1-E = 旧 G + H；5.1-F = 旧 I；5.2-A = 旧 A + B + C；5.2-B = 旧 D；5.2-C = 旧 E + F。
 
 - 6.1-B = 旧 6.1-B + C ①；6.1-C = 旧 C ② + D + E + F + G；6.1-D = 旧 H；6.2-A = 旧 6.2-A + B + C + D + G；6.2-B = 旧 E + F。
+- 7.1-A = 旧 7.1-A + C + D；7.1-B = 旧 B；7.1-C = 旧 E + F + G ① + H ①；7.1-D = 旧 G + H + I；7.1-E = 旧 J + K + L + M；7.1-F = 旧 L ③ + N + O。
 
 ## 未核到
 - 9608 w20·13 Q3(c)（5.2-B ③）的 MS 没下载到，两句沿用原笔记。
