@@ -293,7 +293,7 @@ Coursebook p. 263 右栏把电子印在了生成物一边。Cl 的氧化数从 0
 | Cl₂(aq) + Br⁻(aq) | colourless / pale green solution turns **orange / brown** | <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(d)(i)；9701/23 M/J 2021 Q1(b) |
 | Cl₂(aq) + I⁻(aq) | colourless solution turns **brown** | <span class="t p1">P1</span> 9701/13 M/J 2022 Q22，A |
 | Br₂(aq) + I⁻(aq) | orange solution turns **darker brown** as I₂ forms | <span class="t inf">非MS 推导</span> 有机层紫色见 9701/11 O/N 2021 Q16，D |
-| Br₂(aq) + Cl⁻(aq) | **the orange colour remains** | <span class="t ms">MS</span> 9701/22 O/N 2022 Q2(e)(i)；9701/21 O/N 2022 Q2(d) |
+| Br₂(aq) + Cl⁻(aq) | **the orange colour remains** | <span class="t ms">MS</span> 9701/22 O/N 2022 Q2(e)(i)；<span class="t p1">题干</span> 9701/21 O/N 2022 Q2(d) |
 | I₂(aq) + Br⁻(aq) | **no visible change** | <span class="t ms">MS</span> 9701/23 M/J 2021 Q1(b)；<span class="t p1">P1</span> 9701/11 O/N 2025 Q22，D |
 | I₂(aq) + Cl⁻(aq) | no visible change, the brown colour remains | <span class="t inf">非MS 推导</span> 由氧化性顺序 |
 | X₂(aq) + 自身的 X⁻(aq) | no reaction | <span class="t p1">题干</span> 9701/12 Mar 2025 Q19 的表格 |
@@ -853,13 +853,15 @@ MS 先看物种齐全 [1]，再看配平 [1]。把上面最后两条 HI 反应�
 | NaBr | steamy fumes at first | HBr | <span class="t inf">非MS 推导</span> 由第一步生成 HBr(g) |
 | NaBr | **brown vapour / brown liquid**, fizzing | Br₂ | <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(e)；9701/24 O/N 2025 Q1(c)(i) |
 | NaBr | colourless acidic gas that decolourises acidified KMnO₄ | SO₂ | <span class="t p1">题干</span> 9701/23 M/J 2017 Q2(c)(iii) |
-| NaI | **steamy fumes** at first | HI | <span class="t ms">MS</span> 9701/21 M/J 2021 Q3(b)(i) |
+| NaI | **steamy / misty fumes** at first | HI | <span class="t ms">MS</span> 9701/22 Mar 2023 Q2(d)(i)；<span class="t p1">题干</span> 9701/21 M/J 2021 Q3(b)(i) |
 | NaI | **purple fumes** | I₂(g) | <span class="t ms">MS</span> 9701/23 M/J 2017 Q2(c)(i) |
-| NaI | **dark grey / black solid** | I₂(s) | <span class="t ms">MS</span> 9701/21 M/J 2021 Q3(b)(ii)；9701/24 O/N 2025 Q1(c)(ii) |
-| NaI | **yellow solid** | S | <span class="t ms">MS</span> 9701/24 O/N 2025 Q1(c)(ii) |
-| NaI | **effervescence**, rotten egg smell | H₂S | <span class="t ms">MS</span> 9701/24 O/N 2025 Q1(c)(ii)；气味 9701/22 Mar 2023 Q2(d)(i) |
+| NaI | **dark grey / black solid** | I₂(s) | <span class="t ms">MS</span> 9701/22 Mar 2023 Q2(d)(i)；<span class="t p1">题干</span> 9701/21 M/J 2021 Q3(b)(ii)、9701/24 O/N 2025 Q1(c)(ii) |
+| NaI | **yellow solid** | S | <span class="t ms">MS</span> 9701/22 Mar 2023 Q2(d)(i)；<span class="t p1">题干</span> 9701/24 O/N 2025 Q1(c)(ii) |
+| NaI | **effervescence**, rotten egg smell | H₂S | <span class="t ms">MS</span> 9701/22 Mar 2023 Q2(d)(i)；effervescence <span class="t p1">题干</span> 9701/24 O/N 2025 Q1(c)(ii) |
 | NaCl 或 NaI + conc. H₃PO₄ | colourless acidic gas only | HCl 或 HI | <span class="t p1">题干</span> 9701/12 O/N 2015 Q17 |
 | NaCl(aq) + conc. H₂SO₄ | **no visible reaction** | | <span class="t ms">MS</span> 9701/21 O/N 2023 Q1(c) |
+
+2023 年 3 月卷用的是 SrI₂(aq)，I⁻ 的各项现象与 NaI 相同，另外多一个 SrSO₄ 的 white precipitate。标“题干”的两题给出现象，要求写出对应物质。
 
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — Sodium chloride 是 solid 还是 aqueous？还有没有别的离子？</span>
