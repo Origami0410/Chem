@@ -241,7 +241,7 @@ addition 的分落在 **only one product**。只写 *a molecule is added to a do
 | **hydrolysis** | sucrose + H₂O → glucose + fructose | 9701/22 M/J 2020 Q3(a)；9701/23 M/J 2020 Q3(a)(i) |
 | **condensation** | carbonyl + 2,4-DNPH | 9701/22 O/N 2016 Q5(b)(ii) |
 | **addition** | aldehyde + HCN | 9701/22 O/N 2016 Q5(b)(iv) |
-| **oxidation** | aldehyde + Tollens’ reagent。Ag⁺ 被还原，所以 MS 也收 reduction | 9701/22 O/N 2016 Q5(b)(i) |
+| **oxidation** | aldehyde + Tollens' reagent。Ag⁺ 被还原，所以 MS 也收 reduction | 9701/22 O/N 2016 Q5(b)(i) |
 | **reduction** | ketone + NaBH₄；nitrile + LiAlH₄，LiAlH₄ 是 **reducing agent** | 9701/22 O/N 2016 Q5(b)(iii)；9701/22 Mar 2023 Q4(c)(ii) |
 | **homolytic fission** | CF₃CHBrCl → CF₃CHCl• + Br•；CH₄ + Cl₂ + UV 中出现 Cl•、•CH₃ | 9701/22 M/J 2022 Q4(b)(ii)；9701/22 O/N 2016 Q5(a)(i) |
 | **heterolytic fission** | CH₃Cl → ⁺CH₃ + Cl⁻ | 9701/22 O/N 2016 Q5(a)(ii) |
@@ -252,8 +252,8 @@ addition 的分落在 **only one product**。只写 *a molecule is added to a do
 
 - **What is true of every nucleophile?**　**It donates a lone pair of electrons.** NH₃ 不带负电，也不是单个原子，所以另外三项都不成立。〔9701/11 O/N 2018 Q20，B；9701/12 O/N 2024 Q28，B〕
 - **CH₃ as an electrophile, a free radical, a nucleophile**　中心 C 的外层电子数依次是 **6、7、8**，对应 CH₃⁺、CH₃•、CH₃⁻。〔9701/12 M/J 2022 Q27，A〕
-- **Redox reaction?**　alkene + Br₂ 也算，Br 由 0 到 −1，C 升高。脱水、加 HCN、水解都不变价。〔9701/11 O/N 2022 Q28，A〕CH₄ + Cl₂、醛 + Fehling’s 同样是 redox。〔9701/13 M/J 2015 Q39，A，三项全对〕
-- **In which reaction is the organic compound oxidised?**　aldehyde + Tollens’ reagent。LiAlH₄ 是还原，H₃PO₄ 是脱水，ester + 酸是水解。〔9701/12 M/J 2024 Q29，A〕
+- **Redox reaction?**　alkene + Br₂ 也算，Br 由 0 到 −1，C 升高。脱水、加 HCN、水解都不变价。〔9701/11 O/N 2022 Q28，A〕CH₄ + Cl₂、醛 + Fehling's 同样是 redox。〔9701/13 M/J 2015 Q39，A，三项全对〕
+- **In which reaction is the organic compound oxidised?**　aldehyde + Tollens' reagent。LiAlH₄ 是还原，H₃PO₄ 是脱水，ester + 酸是水解。〔9701/12 M/J 2024 Q29，A〕
 - **Propan-1-ol → propene**　**dehydration**。生成 1-chloropropane 是 substitution，不是 addition。生成 propanal 是 oxidation，不是 reduction。〔9701/11 M/J 2023 Q30，C〕
 - **–CH₂CH₂– 变成 –CH=CH–**　失去 2 个 H，是 **oxidation**。最后 –COOH 变成 –CH₂OH 是 **reduction**。〔9701/12 M/J 2021 Q21，D〕
 - **Which reaction occurs at 20 °C?**　propanone + 2,4-DNPH。cracking 和 halogenoalkane + NH₃ 要加热，ethanol + KBr 本身不反应。〔9701/12 M/J 2017 Q27，D〕
@@ -582,7 +582,7 @@ p. 299 Summary 写 *Stereoisomers have the same molecular formula but different 
 - **两个双键都能 cis–trans，分子又对称**　hexa-2,4-diene 有 cis,cis、cis,trans、trans,trans 共 **3** 种，不是 4。〔9701/12 O/N 2023 Q29，C〕octa-1,3,5,7-tetraene 两端的 C=CH₂ 没有，中间两个同理，也是 **3**。〔9701/12 O/N 2020 Q20，B〕
 - **Skeletal formula 认 cis**　两段链在双键同侧就是 cis。那道 ester 的 alcohol 部分是 propan-2-ol，**secondary**。〔9701/13 M/J 2023 Q37，A〕
 - **Butenedioic acid 两种异构体各自被还原**　X 的两个 COOH 同侧，是 cis。产物的 empirical formula 是 C₂H₅O，对应 butane-1,4-diol，C₄H₁₀O₂，说明 C=C 也加了氢。没有双键就没有 cis–trans，P 与 Q **identical**。C=C 若还在，应是 C₂H₄O。〔9701/12 Mar 2025 Q38，A〕
-- **cis/trans 并且 Fehling’s 阳性**　要 –CHO，还要双键两端各自不同，选 CH₃CH=CHCHO。〔9701/13 M/J 2025 Q37，D〕
+- **cis/trans 并且 Fehling's 阳性**　要 –CHO，还要双键两端各自不同，选 CH₃CH=CHCHO。〔9701/13 M/J 2025 Q37，D〕
 </div>
 
 ### 13.4.4　Chiral centres and optical isomers — 镜像不能重合
@@ -778,10 +778,10 @@ p. 299 Summary 写 *Stereoisomers have the same molecular formula but different 
 |---|---|---|
 | chiral + Na₂CO₃ 放 CO₂ | **CH₃CH₂CH(Br)CO₂H** | 9701/12 M/J 2017 Q29，D；9701/11 O/N 2020 Q29，D |
 | chiral + PCl₅ 冒白雾 + 氧化得 aldehyde | **2-methylbutan-1-ol** 三项都行 | 9701/12 M/J 2015 Q38，A；9701/12 O/N 2018 Q39，A |
-| chiral + iodoform 阳性 + Tollens’ 阴性 | **3-hydroxybutan-2-one** | 9701/12 O/N 2017 Q29，D；9701/11 O/N 2018 Q27，A |
-| chiral + Fehling’s 阳性 + iodoform 阳性 | **3-hydroxybutanal**，CH₃CH(OH)CH₂CHO | 9701/11 M/J 2018 Q25，C |
+| chiral + iodoform 阳性 + Tollens' 阴性 | **3-hydroxybutan-2-one** | 9701/12 O/N 2017 Q29，D；9701/11 O/N 2018 Q27，A |
+| chiral + Fehling's 阳性 + iodoform 阳性 | **3-hydroxybutanal**，CH₃CH(OH)CH₂CHO | 9701/11 M/J 2018 Q25，C |
 | iodoform 阳性，**not** chiral | **CH₃COCH₂CH₂OH** | 9701/11 M/J 2017 Q29，A；9701/11 M/J 2023 Q34，A |
-| stereoisomers + Fehling’s 阳性 | **2-methylpentanal** | 9701/12 O/N 2019 Q26，D；9701/12 M/J 2023 Q37，D |
+| stereoisomers + Fehling's 阳性 | **2-methylpentanal** | 9701/12 O/N 2019 Q26，D；9701/12 M/J 2023 Q37，D |
 | 一个 chiral C，与 Na 反应，与 Na₂CO₃ 不反应 | **HOCH₂CH(CH₃)CO₂CH₃** | 9701/12 M/J 2023 Q27，B |
 | 单一 optical isomer 脱水只得一种产物 | OH 接在环外 CH₂ 上，只有一个相邻 C 带 H | 9701/12 M/J 2017 Q25，D |
 | mevalonic acid 变成 non-chiral | **heat under reflux with Cr₂O₇²⁻/H⁺**，–CH₂CH₂OH 变成 –CH₂CO₂H，两臂相同 | 9701/13 M/J 2022 Q28，B |
@@ -842,7 +842,7 @@ p. 299 Summary 写 *Stereoisomers have the same molecular formula but different 
 |---|---|---|---|
 | C₅H₁₀O 能与 HCN 加成 | **7** | 4 aldehydes + 3 ketones | 9701/13 M/J 2019 Q28，C |
 | C₅H₁₀O + 2,4-DNPH，含 stereo | **8** | 2-methylbutanal 多一个 | 9701/12 Mar 2023 Q34，D |
-| C₅H₁₀O + Fehling’s | **4** | C₄H₉–CHO | 9701/12 O/N 2020 Q27，D |
+| C₅H₁₀O + Fehling's | **4** | C₄H₉–CHO | 9701/12 O/N 2020 Q27，D |
 | ketone，还原后 Mᵣ 增 2.3256%，iodoform 阳性 | **2** | Mᵣ = 2 / 0.023256 = 86，C₅H₁₀O 的 methyl ketones | 9701/11 M/J 2024 Q34，B |
 | 四碳以内 aldehydes / ketones 给 iodoform | **3** | ethanal、propanone、butanone | 9701/11 O/N 2025 Q38，C |
 | C₄H₈O₂，一个 C=O 一个 OH，iodoform 阳性 | **3** | CH₃COCH₂CH₂OH、CH₃COCH(OH)CH₃、CH₃CH(OH)CH₂CHO | 9701/13 M/J 2022 Q33，B |
@@ -856,7 +856,7 @@ p. 299 Summary 写 *Stereoisomers have the same molecular formula but different 
 | C₆H₄Cl₂，Ladenburg prism | **3** | 三棱柱的边两种，加一条面对角线 | 9701/11 M/J 2015 Q28，A |
 | C₆H₄Cl₂，Kekulé 固定单双键 | **4** | 1,2- 分成隔单键和隔双键两种 | 9701/11 O/N 2016 Q20，B |
 
-C₃H₆O 的 propanal 与 propanone，与 KMnO₄、Fehling’s、I₂/OH⁻ 的现象都不同。〔9701/12 Mar 2021 Q39，A，三项全对〕
+C₃H₆O 的 propanal 与 propanone，与 KMnO₄、Fehling's、I₂/OH⁻ 的现象都不同。〔9701/12 Mar 2021 Q39，A，三项全对〕
 
 <div class="box example" markdown="1">
 <span class="label">Esters — 酸和醇各分几个碳</span>
@@ -946,8 +946,8 @@ SME《Isomers of Organic Compounds》pp. 1–2 问 *How many isomers are there o
 |---|---|---|---|
 | Br₂(aq) | orange / brown → **colourless** | C=C | <span class="t ms">MS</span> 9701/21 M/J 2016 Q4(d)；9701/21 O/N 2022 Q4(a) |
 | 2,4-DNPH | red / orange / yellow **precipitate** | aldehyde 或 ketone | <span class="t ms">MS</span> 9701/21 O/N 2022 Q4(a) |
-| Fehling’s reagent，warm | **brick-red precipitate** | aldehyde | <span class="t ms">MS</span> 9701/22 O/N 2022 Q3(a)(i) |
-| Tollens’ reagent，warm | **silver mirror** | aldehyde | <span class="t ms">MS</span> 9701/22 O/N 2022 Q3(a)(i) |
+| Fehling's reagent，warm | **brick-red precipitate** | aldehyde | <span class="t ms">MS</span> 9701/22 O/N 2022 Q3(a)(i) |
+| Tollens' reagent，warm | **silver mirror** | aldehyde | <span class="t ms">MS</span> 9701/22 O/N 2022 Q3(a)(i) |
 | alkaline I₂(aq) | **yellow precipitate** | CH₃CO– 或 CH₃CH(OH)– | <span class="t ms">MS</span> 9701/21 O/N 2022 Q4(a) |
 | Na(s) | **effervescence** | –OH 或 –COOH | <span class="t ms">MS</span> 9701/21 O/N 2022 Q4(a) |
 | Na₂CO₃ | **effervescence** | –COOH | <span class="t ms">MS</span> 9701/21 O/N 2022 Q4(a)；9701/22 M/J 2022 Q6(a) |

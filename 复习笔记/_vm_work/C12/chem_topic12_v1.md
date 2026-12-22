@@ -341,7 +341,7 @@ NH₄Cl 溶液里的离子能与水形成 **hydrogen bonds**，对。溶液略�
 | (NH₄)₂SO₄(aq) + BaO(s)，warm | white ppt，**litmus turns from red to blue** | <span class="t p1">P1</span> 9701/12 M/J 2018 Q36，B |
 | (NH₄)₂CO₃(s) + HCl(aq) | **fizzes** | <span class="t p1">题干</span> 9701/12 O/N 2022 Q23 |
 | (NH₄)₂S dissolved in water | orange solution | <span class="t p1">题干</span> 9701/12 M/J 2016 Q15 |
-| Mohr’s salt + NaOH(aq)，heated | **green ppt**，alkaline gas | <span class="t p1">题干</span> 9701/11 M/J 2015 Q18 |
+| Mohr's salt + NaOH(aq)，heated | **green ppt**，alkaline gas | <span class="t p1">题干</span> 9701/11 M/J 2015 Q18 |
 | NO₃⁻ + OH⁻ + Al foil，heated | gas turns damp red litmus blue | NH₃ <span class="t p1">题干</span> 9701/22 O/N 2024 Q3(b)(ii)；<span class="t non">非MS</span> 考纲 p. 69 |
 
 最后一行说明，litmus 变蓝只证明有 **NH₃**。加了 Al 才放气，原来是 NO₃⁻。不加 Al 就放气，原来是 NH₄⁺。

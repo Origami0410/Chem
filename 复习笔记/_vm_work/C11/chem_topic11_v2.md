@@ -182,16 +182,16 @@ X₂ 由两个相同的原子组成，**non-polar**。电子一直在运动，�
 | Wording in the question | Answer | 干扰项 |
 |---|---|---|
 | What is responsible for the decrease in volatility? | **number of electrons** in the molecule / atom | bond length、bond strength、electronegativity 都在变，但蒸发不断 X–X |
-| Which property explains the trend? | **increasing van der Waals’ forces** | covalent bond strength 是分子内的事 |
+| Which property explains the trend? | **increasing van der Waals' forces** | covalent bond strength 是分子内的事 |
 | X or Q represents Cl, Br or I | **instantaneous dipole–induced dipole forces become stronger** | permanent dipole、bond energy、first IE |
-| Which property is **smaller** for chlorine than for bromine? | **van der Waals’ forces between X₂ molecules** | H–Cl 键能、first IE、AgCl 在氨水中的溶解度都是氯较大 |
+| Which property is **smaller** for chlorine than for bromine? | **van der Waals' forces between X₂ molecules** | H–Cl 键能、first IE、AgCl 在氨水中的溶解度都是氯较大 |
 | Compare F₂ with I₂ | I₂ 熔点较高，分子间作用力较强 | 两格必须同向 |
-| covalent bonds **and** van der Waals’ forces, Cl₂ → I₂ | **decreases, increases** | 一个分子内，一个分子间，方向相反 |
+| covalent bonds **and** van der Waals' forces, Cl₂ → I₂ | **decreases, increases** | 一个分子内，一个分子间，方向相反 |
 | volatility **and** strength as oxidising agent | **decreases, decreases** | |
 
 来源：〔9701/12 Mar 2018 Q16、9701/11 M/J 2021 Q17，均 D；9701/13 M/J 2020 Q13，D；9701/12 M/J 2018 Q14、9701/11 O/N 2023 Q22，均 A；9701/11 O/N 2016 Q14、9701/12 O/N 2019 Q16，均 D；9701/12 M/J 2016 Q19，C；9701/11 O/N 2017 Q19，B；9701/11 O/N 2018 Q16，A〕
 
-旧卷写 *van der Waals’ forces*，对 X₂ 而言指的就是 id–id forces。2021 年另有一项 *The hydrides become less thermally stable as they become weaker reducing agents*，前半句对，后半句错，HX 向下是 **stronger** reducing agents，应选 volatility 那一项。〔9701/13 M/J 2021 Q15，C〕
+旧卷写 *van der Waals' forces*，对 X₂ 而言指的就是 id–id forces。2021 年另有一项 *The hydrides become less thermally stable as they become weaker reducing agents*，前半句对，后半句错，HX 向下是 **stronger** reducing agents，应选 volatility 那一项。〔9701/13 M/J 2021 Q15，C〕
 </div>
 
 <div class="box example" markdown="1">

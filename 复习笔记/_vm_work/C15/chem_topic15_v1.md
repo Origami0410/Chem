@@ -186,8 +186,8 @@ SME《Producing Halogenoalkanes》p. 5 的总图写 *PCl₅ → C₂H₅Cl + POC
 
 | Compound | 水解后 | 检验 | Source |
 |---|---|---|---|
-| 1,1-dibromobutane | butan**al** | Tollens’ 阳性 | 9701/12 Mar 2017 Q25，A；9701/12 O/N 2020 Q25，A |
-| 2,2-dibromopropane | propan**one** | 2,4-DNPH 阳性，Fehling’s 阴性 | 9701/11 M/J 2017 Q25，D |
+| 1,1-dibromobutane | butan**al** | Tollens' 阳性 | 9701/12 Mar 2017 Q25，A；9701/12 O/N 2020 Q25，A |
+| 2,2-dibromopropane | propan**one** | 2,4-DNPH 阳性，Fehling's 阴性 | 9701/11 M/J 2017 Q25，D |
 | CH₃CH₂CHCl₂ → CH₃CH₂CHO | 第一步是 **substitution** | | 9701/11 O/N 2023 Q31，D |
 
 1,2- 与 1,3-dibromo 只得到 diol，没有 C=O。
