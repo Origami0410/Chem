@@ -2,6 +2,14 @@
 
 <hr class="h1rule">
 
+<style>
+.t{display:inline-block;font-size:8.2pt;line-height:1.35;padding:0 4pt;border-radius:3px;border:1px solid;font-weight:bold;white-space:nowrap}
+.t.ms{color:#187a36;background:#e6f4ea;border-color:#1e8e3e}
+.t.p1{color:#1a67d2;background:#e8f0fe;border-color:#1a73e8}
+.t.non{color:#b06000;background:#fef7e0;border-color:#f9ab00}
+.t.inf{color:#5f6368;background:#f1f3f4;border-color:#80868b}
+</style>
+
 <div class="box extension" markdown="1">
 <span class="label">HOW TO READ THIS NOTE　怎么读这份笔记</span>
 正文以英文为主，definition、standard answer、term、formula 与方程式保留英文，中文负责串因果链、做横向对比与点破高频陷阱。
@@ -139,6 +147,14 @@ SME《Physical & Chemical Trends in Group 2》直接写向下 melting point *dec
 **10.1.1** describe, and write equations for, the reactions of the elements with **oxygen, water and dilute hydrochloric and sulfuric acids**
 </div>
 
+<div class="box extension" markdown="1">
+<span class="label">OBSERVATION TABLES ｜ 现象表怎么读</span>
+考纲 10.1.1–10.1.3 的动词是 **describe, and write equations for**，所以每种物质的现象都在考纲内。真题只给其中一部分写过评分标准，其余按教材和 SME 补全，每一行都标明依据。
+
+- <span class="t ms">MS</span> P2 评分标准给过分，用词照背。　<span class="t p1">P1</span> <span class="t p1">题干</span> P1 官方答案，或题目自己写出的现象。
+- <span class="t non">非MS</span> 真题没有给过评分标准，取自教材、SME 或考纲实验表。　<span class="t inf">非MS 推导</span> 资料也没有直接写，由溶解度或趋势推出。
+</div>
+
 所有这些反应中 M 都由 0 升到 +2，金属是 **reducing agent**，自身被 oxidised。
 
 <p class="eq"><strong>M(s) → M²⁺ + 2e⁻</strong></p>
@@ -151,6 +167,17 @@ SME《Physical & Chemical Trends in Group 2》直接写向下 melting point *dec
 <img src="figs/burning_mg.png" width="215" alt="Magnesium ribbon burning in air with a brilliant white flame and white smoke">
 <figcaption>Figure 10.4 — Magnesium ribbon burning in air（Coursebook Figure 11.6, p. 252）。一张图里有两项可给分的观察，<strong>bright white flame</strong> 和 <strong>white smoke / white solid</strong>。</figcaption>
 </figure>
+
+#### Observations — 四种金属在氧气中加热
+
+| Metal | What is seen | 依据 |
+|---|---|---|
+| Mg | Burns easily with a **bright white flame**. A **white solid / white smoke** forms. | <span class="t ms">MS</span> 9701/22 M/J 2018 Q1(b)(ii) |
+| Ca | Difficult to ignite. Burns with a **red (brick-red) flame**. A white solid forms. | <span class="t non">非MS</span> SME *Reactions of Group 2 Elements* p. 1，教材 p. 252 |
+| Sr | Difficult to ignite. Burns with a **red (scarlet) flame**. A white solid forms. | <span class="t non">非MS</span> 同上 |
+| Ba | Burns with a **green flame**. A white solid forms. | <span class="t ms">MS</span> 9701/23 M/J 2020 Q1(a)(i) |
+
+SME 把 Ca、Sr、Ba 都写成 *difficult to ignite*，教材同时写向下与氧气反应更活泼，钡要存放在油里。前者说的是能不能点着，两份资料都没有解释原因。题目问 trend，仍答 **reactivity increases down the group**。brick-red、scarlet 是教材给 Ca、Sr 化合物焰色的用词，SME 描述金属燃烧时只写 red。
 
 <div class="box standard" markdown="1">
 <span class="label">MS 万能背诵方案 — Give two observations and an equation for Mg / Ba burning in oxygen. [1–3]</span>
@@ -178,13 +205,17 @@ P1 把钡的两个特征并排考，**green flame** 和 **saturated Ba(OH)₂, p
 
 ### B. With water — 冷水还是 steam，产物不同
 
-| Metal | How fast? | Metal-containing product | What is seen |
+#### Observations — 四种金属与水
+
+| Metal | What is seen | Product | 依据 |
 |---|---|---|---|
-| Mg | very slow | Mg(OH)₂(s) | bubbles form slowly on the ribbon, water becomes cloudy |
-| Mg + **steam** | vigorous when heated | **MgO(s)** | bright white glow, white solid |
-| Ca | steady | Ca(OH)₂，大部分为固体 | bubbles, calcium sinks and gets smaller, cloudy |
-| Sr | faster | Sr(OH)₂ | rapid bubbles |
-| Ba | fastest | Ba(OH)₂(aq) | rapid effervescence, little or no precipitate |
+| Mg，cold water | A few bubbles form **slowly** on the ribbon. The water eventually turns **slightly cloudy**. | Mg(OH)₂(s) | <span class="t p1">P1</span> 9701/12 M/J 2015 Q13，B；<span class="t p1">题干</span> 9701/23 M/J 2015 Q2(a)(iii) |
+| Hot Mg，**steam** | Vigorous reaction. A **white solid** forms in the tube. The hydrogen burns if lit at the end of the tube. | **MgO(s)** | <span class="t non">非MS</span> 教材 pp. 253–254，SME p. 1 |
+| Ca | Steady bubbles. The calcium **sinks, gets smaller and disappears**. The water turns **cloudy**. | Ca(OH)₂，大部分为固体 | <span class="t ms">MS</span> 9701/21 M/J 2016 Q3(a)(i) |
+| Sr | **Bubbles**, faster than with calcium. The metal disappears. | Sr(OH)₂，少量 Sr 得无色溶液，较多时有白色固体 | <span class="t ms">MS</span> 9701/22 O/N 2019 Q2(b)(iii)；<span class="t p1">题干</span> 9701/21 M/J 2019 Q1(a)(ii)(iii)；快慢 <span class="t non">非MS</span> SME p. 1 |
+| Ba | Rapid effervescence. The metal disappears **fastest**. **Little or no precipitate**. | Ba(OH)₂(aq) | <span class="t ms">MS</span> 9701/21 M/J 2016 Q3(a)(iii) |
+
+Mg 与冷水慢到什么程度？教材 p. 236 说要 **several days** 才能收集一试管氢气。
 
 <figure>
 <img src="figs/cold_water.png" width="318" alt="Magnesium ribbon under an inverted funnel in cold water collecting hydrogen slowly">
@@ -247,7 +278,7 @@ Coursebook p. 253 把 Mg(OH)₂、Ca(OH)₂ 都标成 (aq)，p. 254 又说钙与
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — P1 中与水反应的几种改法</span>
 
-- **Magnesium ribbon in cold water**　选 **Bubbles of gas form slowly on the magnesium**。*glows and a white solid is produced* 描述的是 steam。*floats and reacts quickly* 描述的是第 1 族。原题考过两次。〔9701/12 M/J 2015 Q13、9701/12 O/N 2023 Q21，均 B〕
+- **Magnesium ribbon in cold water**　选 **Bubbles of gas form slowly on the magnesium**。*glows and a white solid is produced* 没有出现气泡，不符合冷水中的情形。*floats and reacts quickly* 描述的是第 1 族。原题考过两次。〔9701/12 M/J 2015 Q13、9701/12 O/N 2023 Q21，均 B〕
 - **Steam over heated magnesium gives J**　J 是 MgO，Mᵣ 40.3，basic，white solid。问 *not a property*，选 **very soluble in water**。〔9701/13 M/J 2016 Q16、9701/13 M/J 2024 Q20，均 D〕
 - **Which substance is reduced?**　金属失电子被氧化，**water is reduced**，H 由 +1 降到 0。再选较活泼的 Sr。选 A、B 的人把 reducing agent 和 substance reduced 看成了同一个。〔9701/13 M/J 2017 Q15、9701/11 O/N 2023 Q19，均 D〕
 - **两条线索合起来定元素**　X(OH)₂ 比 Y(OH)₂ 易溶，Y 在冷水中只有几个小气泡，得 **X = Ba、Y = Mg**。〔9701/11 M/J 2016 Q14，A〕
@@ -260,6 +291,18 @@ Coursebook p. 253 把 Mg(OH)₂、Ca(OH)₂ 都标成 (aq)，p. 254 又说钙与
 - **`Mg(s) + H₂SO₄(aq) → MgSO₄(aq) + H₂(g)`**　〔9701/22 M/J 2018 Q1(b)(iii)〕
 - **`Ca(s) + H₂SO₄(aq) → CaSO₄(s) + H₂(g)`**　Sr、Ba 同样生成固体硫酸盐。
 - **`Ca + 2HNO₃ → Ca(NO₃)₂ + H₂`**　考纲只点名 HCl 与 H₂SO₄，真题也用过稀硝酸。硝酸根带一个负电荷，HNO₃ 前面要配 **2**。〔9701/22 Mar 2018 Q3(a)(i)；9701/21 O/N 2021 Q2(a)(i)；9701/22 O/N 2017 Q3(c)(i)〕
+
+#### Observations — 四种金属与稀酸
+
+| Metal + acid | What is seen | 依据 |
+|---|---|---|
+| Mg + HCl | Bubbles. The metal disappears to give a **colourless solution**. | <span class="t non">非MS</span> 教材 p. 251，SME *Oxides, Hydroxides & Carbonates* p. 2 |
+| Ca, Sr, Ba + HCl | The same, with bubbles given off **faster and faster down the group**. | <span class="t non">非MS</span> 教材 p. 251，SME *Physical & Chemical Trends* p. 3 |
+| Mg + H₂SO₄ | Vigorous. Bubbles. The magnesium **completely dissolves** to give a colourless solution. | <span class="t p1">题干</span> 9701/12 Mar 2024 Q19；colourless <span class="t non">非MS</span> SME p. 2 |
+| Ca + H₂SO₄ | Vigorous at first, with bubbles. A **white crust** forms and the bubbles **soon stop**. Some calcium remains. | <span class="t p1">题干</span> 9701/22 Mar 2018 Q3(a)(ii)、9701/12 Mar 2024 Q19 |
+| Sr, Ba + H₂SO₄ | Bubbles for a very short time. A white layer forms and the reaction stops **even more quickly**. | <span class="t non">非MS</span> 教材 p. 251，SME *Reactions of Group 2 Elements* p. 1 |
+
+教材写钙在稀硫酸中是 *a slow stream of hydrogen bubbles for a short time*，真题写 *reacts vigorously at first*。答题跟着题干的说法走，两者的结局相同，都是 **bubbles stop**。
 
 <div class="box standard" markdown="1">
 <span class="label">MS 万能背诵方案 — Calcium reacts vigorously with dilute H₂SO₄ at first, then stops. Suggest an explanation. [2]</span>
@@ -315,15 +358,28 @@ Coursebook p. 253 把 Mg(OH)₂、Ca(OH)₂ 都标成 (aq)，p. 254 又说钙与
 
 **`O²⁻(s) + H₂O(l) → 2OH⁻(aq)`**　所以溶液呈碱性。
 
-- **`CaO(s) + H₂O(l) → Ca(OH)₂(s)`**　放热很多，部分水沸腾，固体膨胀开裂。〔9701/22 Mar 2020 Q1(a)(i)；Coursebook p. 254〕
+- **`CaO(s) + H₂O(l) → Ca(OH)₂(s)`**　〔9701/22 Mar 2020 Q1(a)(i)〕
 - **`BaO(s) + H₂O(l) → Ba(OH)₂(aq)`**　*State what is observed.* 写 **The white solid disappears.** [1]　〔9701/21 O/N 2023 Q2(a)(ii)〕
 - **`SrO(s) + H₂O(l) → Sr(OH)₂(aq)`**　产物 **only** strontium hydroxide，没有 H₂。〔9701/13 M/J 2025 Q18，D〕
 
-| Oxide added to water | pH（题目或教材给出的数值） | Source |
+#### Observations — 四种氧化物与水（全部不冒泡）
+
+| Oxide | What is seen | 依据 |
 |---|---|---|
-| MgO | about 10，真题表中 Mg(OH)₂ 为 9.4 | Coursebook p. 254；9701/11 O/N 2024 Q19 |
-| CaO | about 11 | Coursebook p. 254 |
-| BaO | 13，真题表中 Ba(OH)₂ 为 13.6 | 9701/11 M/J 2018 Q19、9701/12 Mar 2021 Q14，均 D；9701/11 O/N 2024 Q19 |
+| MgO + water | Most of the white solid **remains**. The solution is weakly alkaline, about pH 10. | <span class="t non">非MS</span> 教材 p. 254；pH 8–12 均给分 <span class="t ms">MS</span> 9701/22 O/N 2024 Q2(b)(i)，主题 9 |
+| CaO + water | Vigorous, giving out a lot of heat. Some of the water **boils off** as the solid lump **expands and cracks open**. About pH 11. | <span class="t non">非MS</span> 教材 p. 254，SME p. 1 |
+| SrO + water | **No bubbles.** The white solid dissolves to give a colourless alkaline solution. | 无气泡 <span class="t ms">MS</span> 9701/22 O/N 2019 Q2(b)(iii)；溶解 <span class="t inf">非MS 推导</span> SME 这一格空白 |
+| BaO + water | **The white solid disappears**, giving a colourless solution of pH 13. | <span class="t ms">MS</span> 9701/21 O/N 2023 Q2(a)(ii)；pH <span class="t p1">P1</span> 9701/11 M/J 2018 Q19、9701/12 Mar 2021 Q14，均 D |
+
+#### Observations — 四种氧化物与稀酸（全部不冒泡）
+
+| Oxide | What is seen | 依据 |
+|---|---|---|
+| MgO + HCl | The white powder **dissolves** to give a colourless solution. | <span class="t non">非MS</span> 教材 p. 253 |
+| CaO, SrO + HCl | The same as MgO. | <span class="t inf">非MS 推导</span> 教材 p. 253 只写 *also neutralised* |
+| BaO + HCl | The (white) solid **disappears / dissolves**. | <span class="t ms">MS</span> 9701/22 Mar 2025 Q2(d)(i) |
+| MgO + H₂SO₄ | The white solid dissolves to give a colourless solution. | <span class="t non">非MS</span> 教材 p. 253 |
+| CaO, SrO, BaO + H₂SO₄ | An insoluble **white sulfate layer** forms on the surface and protects the oxide beneath. White solid remains. Powder with stirring reacts further. | <span class="t non">非MS</span> 教材 p. 253，SME pp. 2–3 |
 
 <div class="box standard" markdown="1">
 <span class="label">MS 万能背诵方案 — Reactions of the oxides with dilute acids. [1 each]</span>
@@ -359,6 +415,22 @@ Coursebook p. 253 把 Mg(OH)₂、Ca(OH)₂ 都标成 (aq)，p. 254 又说钙与
 - **`Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)`**　题干说 CaO 加水后 **过滤**，滤液 X 里只剩 Ca(OH)₂。选项 A 用 CaO 作反应物，忽略了这一步。〔9701/12 M/J 2017 Q15，D〕
 - **`Mg(OH)₂ + CO₂ → MgCO₃ + H₂O`**　CO₂ 是 acidic gas，同样是中和。〔9701/22 Mar 2023 Q1(d)(iii)〕
 
+#### Observations — 四种氢氧化物（与酸反应都不冒泡）
+
+| Hydroxide | What is seen | 依据 |
+|---|---|---|
+| Mg(OH)₂ + water | Almost all of the white solid remains. | <span class="t non">非MS</span> 教材 pp. 254–255，Table 11.4 |
+| Ca(OH)₂ + water | A **cloudy white suspension**. Filtering gives colourless limewater. | <span class="t non">非MS</span> 教材 p. 254 |
+| Sr(OH)₂ + water | More of the white solid dissolves than with Ca(OH)₂. | <span class="t inf">非MS 推导</span> 教材 Table 11.4 |
+| Ba(OH)₂ + water | An alkaline, **colourless solution**. Some white solid remains if excess is added. | <span class="t p1">题干</span> 9701/23 M/J 2021 Q3(a)(i)，主题 9 |
+| Mg(OH)₂ + HCl | The solid **disappears**. **No fizzing.** | <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(g) |
+| Ca(OH)₂, Sr(OH)₂ + HCl | The solid disappears to give a colourless solution. | <span class="t non">非MS</span> SME *Oxides, Hydroxides & Carbonates* p. 3 |
+| Ba(OH)₂(aq) + HCl | The solution **stays colourless**, no precipitate. | <span class="t non">非MS</span> 教材 p. 255 |
+| Mg(OH)₂ + excess H₂SO₄ | The white solid dissolves to give a colourless solution. | <span class="t p1">P1</span> 9701/13 M/J 2022 Q20，B |
+| Ca(OH)₂ + H₂SO₄ | A white solid is present, because CaSO₄ is only sparingly soluble. | <span class="t inf">非MS 推导</span> SME 印作 (aq)，见 CORRECTED ③ |
+| Sr(OH)₂(aq), Ba(OH)₂(aq) + H₂SO₄ | A (dense) **white precipitate** forms. | <span class="t p1">题干</span> 9701/21 O/N 2016 Q3(b)(ii)；教材 p. 255 |
+| Ca(OH)₂(aq) + CO₂ | A **white precipitate** forms, the limewater turns cloudy. With **excess CO₂** the precipitate dissolves. | <span class="t p1">题干</span> 9701/12 M/J 2017 Q15；再溶解 <span class="t inf">非MS 推导</span> 9701/21 O/N 2021 Q2(a)(iv) 给出产物 Ca(HCO₃)₂(aq) |
+
 <figure>
 <img src="figs/ba_scheme.png" width="380" alt="Reaction scheme from barium oxide to barium hydroxide, barium carbonate and compound A">
 <figcaption>Figure 10.9 — Fig. 2.1（9701/21 O/N 2023 Q2(a)）。Reaction 2 的产物比反应物多出一个 CO₃，所以加 <strong>CO₂</strong>。Reaction 3 的 A 为 <strong>Ba(CH₃COO)₂</strong>，一个 Ba²⁺ 配两个 ethanoate。</figcaption>
@@ -382,6 +454,24 @@ Coursebook p. 253 把 Mg(OH)₂、Ca(OH)₂ 都标成 (aq)，p. 254 又说钙与
 - 2021 年比较 MgCO₃ 与 Mg(OH)₂。**Similarity** [1]，both solids disappear。**Difference** [1]，MgCO₃ fizzes, Mg(OH)₂ does not。similarity 写 *both are neutralised* 没有讲现象。
 - 2022 年 *Identify the other products*　Mg + HCl 填 **H₂**，MgCO₃ + HCl 填 **CO₂ AND H₂O**，两个都写才 [1]。〔9701/21 O/N 2022 Q2(b)(i)〕
 </div>
+
+#### Observations — 四种碳酸盐与水、稀 HCl
+
+| Carbonate | What is seen | 依据 |
+|---|---|---|
+| all four + water | No reaction. The white solid remains. | <span class="t non">非MS</span> 教材 p. 256 |
+| MgCO₃ + HCl | **Fizzing**. The solid disappears. | <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(g) |
+| CaCO₃ + HNO₃ | **Effervescence**. The solid disappears. 用过量 HCl 也没有固体剩余。 | <span class="t ms">MS</span> 9701/21 O/N 2018 Q2(d)(iii)；HCl <span class="t p1">P1</span> 9701/11 O/N 2020 Q15，C |
+| SrCO₃ + HCl | Effervescence. The white solid disappears to give a colourless solution. | <span class="t non">非MS</span> 教材 p. 256 *the carbonates all react in dilute acid* |
+| BaCO₃ + HCl | **Effervescence AND the (white) solid disappears.** | <span class="t ms">MS</span> 9701/22 Mar 2025 Q2(d)(i) |
+
+#### Observations — 四种碳酸盐与稀 H₂SO₄
+
+| Carbonate | What is seen | 依据 |
+|---|---|---|
+| MgCO₃ + excess H₂SO₄ | Effervescence. The white solid **dissolves completely**. | <span class="t ms">MS</span> 9701/21 M/J 2019 Q1(a)(iv) |
+| CaCO₃ + H₂SO₄ | Effervescence at first and a **white solid**, CaSO₄. The bubbling then stops. | <span class="t p1">P1</span> 9701/11 O/N 2017 Q15，C；停止 <span class="t non">非MS</span> 教材 p. 256 |
+| SrCO₃, BaCO₃ + H₂SO₄ | **Initial effervescence**, which soon stops as an insoluble sulfate layer forms. White solid remains. | <span class="t non">非MS</span> 教材 p. 256，SME p. 3 |
 
 **含 Ca、Sr、Ba 的碳酸盐遇稀 H₂SO₄**　先冒泡，随后固体表面盖上一层难溶硫酸盐，反应停下，和 calcium metal 那题是同一个道理。
 
@@ -548,6 +638,17 @@ CaCO₃ 难溶，写全固体化学式更稳妥。左边总电荷 2+，右边 Ca
 </div>
 
 ### B. Observations — 棕色气体、复燃、溶液变酸
+
+| Solid heated strongly | What is seen | 依据 |
+|---|---|---|
+| Mg(NO₃)₂ | **Brown fumes**. The mass falls. A white solid remains. | <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(f)(i)；白色残渣 <span class="t p1">题干</span> 9701/11 O/N 2016 Q16 |
+| Ca(NO₃)₂ | **Brown fumes** are given off. A white solid remains. | <span class="t ms">MS</span> 9701/22 O/N 2024 Q3(a)(v)；白色残渣 <span class="t p1">P1</span> 9701/12 O/N 2017 Q19，C |
+| Sr(NO₃)₂ | Brown gas. A glowing splint **relights**. A **white powder** remains. | <span class="t p1">P1</span> 9701/13 M/J 2020 Q35，A |
+| Ba(NO₃)₂ | **Brown gas**, or a gas that relights a glowing splint. | <span class="t ms">MS</span> 9701/22 O/N 2017 Q3(c)(iii) |
+| hydrated nitrates | Gentle heating gives **colourless droplets** near the top of the tube, before any brown gas. | <span class="t p1">P1</span> 9701/13 M/J 2017 Q35，A |
+| MgCO₃, CaCO₃, SrCO₃, BaCO₃ | The white solid **stays white**, with no coloured gas. The mass falls. | 失重 <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(f)(i)；白色 <span class="t ms">MS</span> 9701/21 M/J 2019 Q1(b)(i) |
+| gas from any carbonate | A colourless gas that turns **limewater cloudy**, more slowly for carbonates lower in the group. | <span class="t non">非MS</span> 教材 pp. 376–377；快慢 <span class="t inf">非MS 推导</span> 由热稳定性趋势 |
+| MgO, CaO, SrO, BaO | **No change.** | MgO <span class="t ms">MS</span> 9701/22 M/J 2021 Q1(f)(i)；其余 <span class="t inf">非MS 推导</span> |
 
 <div class="box standard" markdown="1">
 <span class="label">MS 万能背诵方案 — State what is observed when a Group 2 nitrate is heated strongly. [1–2]</span>
@@ -848,6 +949,22 @@ Coursebook Table 19.3（p. 396）为 CaSO₄ 4.66 × 10⁻²、SrSO₄ 7.11 × 1
 
 **SrI₂(aq) + concentrated H₂SO₄**　先写 **white precipitate**，它是 SrSO₄。再写与 I⁻ 有关的一项，例如 purple gas 或 dark grey solid。〔9701/22 Mar 2023 Q2(d)(i)，接主题 11〕
 
+#### Observations — 向 M²⁺(aq) 中加试剂
+
+| Ion | + NaOH(aq) | + NH₃(aq) | + SO₄²⁻(aq) | + CO₃²⁻(aq) |
+|---|---|---|---|---|
+| Mg²⁺ | **white ppt**，过量不溶 <span class="t ms">MS</span> <span class="t non">非MS</span>  | white ppt，过量不溶 <span class="t p1">P1</span> <span class="t non">非MS</span>  | no change <span class="t ms">MS</span>  | white ppt <span class="t p1">题干</span>  |
+| Ca²⁺ | white ppt，极稀时没有 <span class="t non">非MS</span>  | no ppt <span class="t non">非MS</span>  | white ppt，较浓时 <span class="t inf">非MS 推导</span>  | white ppt <span class="t p1">P1</span>  |
+| Sr²⁺ | 溶液较浓时才有 <span class="t inf">非MS 推导</span>  | no ppt <span class="t inf">非MS 推导</span>  | **white ppt** <span class="t ms">MS</span>  | white ppt <span class="t inf">非MS 推导</span>  |
+| Ba²⁺ | no ppt（稀溶液）<span class="t ms">MS</span>  | no ppt <span class="t non">非MS</span>  | **white ppt** <span class="t ms">MS</span>  | white ppt <span class="t p1">P1</span>  |
+
+<span class="t ms">MS</span> <span class="t p1">P1</span> <span class="t p1">题干</span> 来源：〔9701/22 Mar 2023 Q2(c)；9701/21 O/N 2016 Q3(b)(ii)；9701/22 O/N 2025 Q2(f)(i)；9701/12 M/J 2019 Q15，D；9701/12 Mar 2016 Q18，B；9701/13 M/J 2016 Q14，B〕。<span class="t non">非MS</span> 来源：考纲 p. 69 *Qualitative analysis notes*，供 Paper 3 使用。
+
+<div class="box tip" markdown="1">
+<span class="label">COMMON ERROR — Ba²⁺ + NaOH，Paper 3 的表和 P1、P2 写得不一样</span>
+考纲实验表写 Ba²⁺ 遇 NaOH(aq) 有 *faint white ppt. … unless [Ba²⁺(aq)] is very low*。P1、P2 按 **Ba(OH)₂ is soluble** 命题，0.1 mol dm⁻³ BaCl₂ 加稀 NaOH 的答案是 **no change**。做 P1、P2 写没有沉淀，做实验题按卷后附表记录。〔9701/13 M/J 2019 Q14，C；9701/21 O/N 2022 Q2(b)(ii)〕
+</div>
+
 ### D. Step-by-step precipitate questions — P1 最常见的多步题
 
 <figure>
@@ -1053,7 +1170,7 @@ trend → outer electrons further away, more shielding → weaker nuclear attrac
 
 **B. State what is observed**
 
-- metal + water / acid　**bubbles**，metal gets smaller / disappears，cloudy 只在 Mg、Ca 出现。
+- metal + water / acid　**bubbles**，metal gets smaller / disappears。cloudy 主要见于 Mg、Ca，Sr 用量较多时也有白色固体。
 - metal + O₂　**colour of the flame** AND **white solid**。
 - MO、M(OH)₂ + acid　white solid disappears。MCO₃ + acid　**再加 effervescence**。
 - nitrate, heated　**brown fumes**，white solid remains。
@@ -1101,5 +1218,5 @@ trend → outer electrons further away, more shielding → weaker nuclear attrac
 
 <div class="box extension" markdown="1">
 <span class="label">SOURCE AUDIT ｜ 资料与核对范围</span>
-考纲 CAIE 9701 2025–2027 p. 27。Coursebook 第 11 章 pp. 247–259 逐页阅读，另核对第 19 章 pp. 390–391、396。SME Topic 10 五篇全部阅读。真题按 topics 含 10.1 提取，原始 321 条，合并相同整卷后 265 条，逐题读题面、选项与评分点，图表题核对原页。P2 评分原文与逐题归类见 `C10_ms_harvest.md`、`C10_questions.tsv`。P1 只有选项来自官方答案，排除理由为讲解。
+考纲 CAIE 9701 2025–2027 p. 27。Coursebook 第 11 章 pp. 247–259 逐页阅读，另核对第 10 章 p. 236、实验技能 pp. 376–377、第 19 章 pp. 390–391、396。SME Topic 10 五篇全部阅读。真题按 topics 含 10.1 提取，原始 321 条，合并相同整卷后 265 条，逐题读题面、选项与评分点，图表题核对原页。P2 评分原文与逐题归类见 `C10_ms_harvest.md`、`C10_questions.tsv`。P1 只有选项来自官方答案，排除理由为讲解。各现象表已在整个题库的 P2 评分标准中检索过，标 <span class="t non">非MS</span> 的条目没有找到对应评分点。
 </div>
