@@ -16,3 +16,5 @@ table.bits td, table.bits th { border: 1px solid #bbb; padding: 5px 0; text-alig
 table.bits td.nm2 { text-align: left; padding-left: 10px; font-weight: 700; font-size: 14.5px; width: 250px; background: #fafafa; }
 table.bits td.z { background: #fdebd0; font-weight: 700; } table.bits td.w { background: #dbe8fb; font-weight: 700; }
 table.bits td.rm { font-size: 13.5px; color: #666; width: 190px; }
+table.bits.even { table-layout: fixed; }
+table.bits.even td.nm2, table.bits.even td.rm { width: auto; }

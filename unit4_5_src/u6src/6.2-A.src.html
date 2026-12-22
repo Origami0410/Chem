@@ -1,0 +1,45 @@
+<h1><span class="num">6.2-A</span>Validation and verification</h1>
+<div class="legend">合并自 «s21·11» Q6、«w21·11» Q2(b)、«s22·11» Q4(d)、«s22·13» Q5(b)、«w22·12» Q4(a)(c)、«s23·12» Q2(c)(i)、«s23·13» Q4(d)、«w23·13» Q3(c) Q8(a)、«w25·13» Q7(e)、«s26·11» Q4(d)、«s26·12» Q2(a)(b)、«s26·13» Q1、«o:w17·11» Q3(b)、«o:s18·12» Q3(c)。</div>
+
+<h2>① Validation vs verification<span class="zh">定义与区别</span></h2>
+<div class="note">用 <b>whereas</b> 把同一行两格连起来。单独问一种时，写定义加例子。</div>
+<table class="cmp"><colgroup><col style="width:104px"><col><col></colgroup>
+<tr><th></th><th>Validation</th><th>Verification</th></tr>
+<tr><td class="k">Checks<span class="zh">检查什么</span></td><td>Checks that data is <b>reasonable</b> and within <b>set criteria</b> ⟦1⟧ «w21·11 w22·12 w23·13 s26·11»</td><td>Checks that the data entered <b>matches the original</b> ⟦1⟧ «w21·11 w22·12 s26·11»</td></tr>
+<tr><td class="k">Purpose<span class="zh">目的</span></td><td>Prevents <b>inappropriate data</b> from being entered ⟦1⟧ «s26·11»</td><td>Prevents data from being <b>accidentally changed</b> ⟦1⟧ «s26·11»</td></tr>
+<tr><td class="k">Example<span class="zh">例子</span></td><td>e.g. checking the <b>number of characters</b> ⟦1⟧ «w21·11»</td><td>e.g. <b>double entry</b> of a password ⟦1⟧ «w21·11 s26·11»</td></tr>
+</table>
+
+<h2>② Validation checks<span class="zh">验证方法</span></h2>
+<div class="note">名称和用途都要写。第三栏是套进具体字段的样子，答题时换成题目的字段和数值。</div>
+<table class="cmp"><colgroup><col style="width:136px"><col><col style="width:300px"></colgroup>
+<tr><th>Check</th><th>What it checks</th><th>Applied to a field</th></tr>
+<tr><td class="k">Type check<span class="zh">类型</span></td><td>The data is the correct <b>data type</b> ⟦1⟧ «s22·11 w22·12 s23·12 s23·13 s26·12»</td><td>The mark must be an integer; the code must be alphanumeric</td></tr>
+<tr><td class="k">Length check<span class="zh">长度</span></td><td>The data has the correct <b>number of characters</b> ⟦1⟧ «s22·13 w22·12 s23·12 s23·13 s26·12 s26·13»</td><td>A date dd/mm/yyyy must be exactly 10 characters</td></tr>
+<tr><td class="k">Range check<span class="zh">范围，两个界限</span></td><td>The value is <b>between two limits</b> ⟦1⟧ «s21·11 s22·11 s22·13 w25·13 s26·12»</td><td>The mark must be between 0 and the maximum mark</td></tr>
+<tr><td class="k">Limit check<span class="zh">限度，一个界限</span></td><td>The value is above or below <b>one limit</b> ⟦1⟧ «s26·12»</td><td>The date of birth must be before today</td></tr>
+<tr><td class="k">Presence check<span class="zh">非空</span></td><td>The field is <b>not left blank</b> ⟦1⟧ «s21·11 s22·11 s22·13 s23·12 s26·12»</td><td>The date of birth must be entered</td></tr>
+<tr><td class="k">Format check<span class="zh">格式</span></td><td>The data has the correct <b>pattern</b> of letters, numbers and symbols ⟦1⟧ «w22·12 s23·13 w25·13 s26·12 s26·13»</td><td>The date must be dd/mm/yyyy</td></tr>
+<tr><td class="k">Existence check<span class="zh">是否存在</span></td><td>The data is in a <b>list of possible values</b> or already in the system ⟦1⟧ «s21·11 w22·12 s23·12 w25·13 s26·13»</td><td>The level must be Beginner, Intermediate or Advanced</td></tr>
+<tr><td class="k">Check digit<span class="zh">校验位</span></td><td>A digit <b>calculated from the other digits</b> is added to the end of the number ⟦1⟧ «o:w17·11 o:s18·12»</td><td class="nm">重算后与末位不同就拒绝</td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>文字或编号写 <b>type check</b> 和 <b>length check</b>，数字写 <b>type check</b> 和 <b>range check</b>。Presence check 常被题干先用掉，放在最后选。</div>
+<div class="warn">⚠ Range 和 limit 只算一种方法，别一起选。用途要写到具体字段和数值，只写 check the format 不给分。</div>
+<div class="an solo"><span class="lb">看代码认方法（非 MS）</span>和两个数比较 → range；和空串 "" 比较 → presence；和几个固定值逐个比较 → existence；字符总数和一个数比较 → length；逐个字符找 @ 之类的符号 → format，用了 LENGTH 控制循环也一样。<br>
+<b>Check digit（modulus 11）</b>：每位数字乘以对应权重 → 相加 → MOD 11 得余数 → 11 减余数 → 接在编号末尾。权重由题目给出。</div>
+
+<h2>③ Verification during data entry<span class="zh">录入时的核对</span></h2>
+<div class="box"><div class="hd">«s26·12» Q2(a)、«w23·13» Q3(c)　名称 1 分，描述 1 分<span class="mk">[4]</span></div>
+<div class="bd"><ul class="ms">
+<li><b>Visual check</b>: a person compares the data entered with the <b>original document</b> ⟦名称＋1 点⟧ «s22·11 s22·13 s23·13 w23·13 s26·12 s26·13»</li>
+<li><b>Double entry</b>: the data is entered <b>twice</b> and the <b>computer compares</b> the two entries ⟦名称＋1 点⟧ «s22·11 s22·13 s23·13 w23·13 s26·12»</li>
+</ul></div>
+<div class="warn" style="margin:0">⚠ Visual check 必须写和<b>原件</b>比较，double entry 必须写由<b>电脑</b>比较。</div></div>
+
+<h2>④ Why data can still be wrong<span class="zh">两种检查都通过，为什么仍可能有错</span></h2>
+<div class="box"><div class="hd">«s22·13» Q5(b)(iii) [2]；«s23·13» Q4(d)(iii)、«s26·11» Q4(d)(ii) [1]<span class="mk">[2] / [1]</span></div>
+<div class="bd"><ul class="ms">
+<li>Validation only checks that data is reasonable, not that it is <b>accurate</b> ⟦1⟧ «s22·13»</li>
+<li>Verification only checks that data matches the original, but the <b>original may be wrong</b> ⟦1⟧ «s22·13 s23·13 s26·11»</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>只有 1 分时写第二句，再点明它格式正确：The original data may be <b>valid but incorrect</b>。只写 user error 太笼统。</div></div>

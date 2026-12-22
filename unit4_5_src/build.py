@@ -10,6 +10,7 @@ R = HERE / 'render'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 CHROME = '/opt/pw-browsers/chromium'
 HEAD = ('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="ip.css">'
         '<link rel="stylesheet" href="u2.css"><link rel="stylesheet" href="u45.css">{x}</head><body>\n')
+TWO = {'6.2-A': .84, '6.1-C': .80}  # scale for sections that need two pages
 def tags(m):
     out, old = [], False
     for t in m.group(1).split():
@@ -43,7 +44,7 @@ def main(unit, extra=None, extra_after=None):
                 k = len(PdfReader(o).pages)
                 if k == 1: break
             else:
-                sc = .88; pg.pdf(path=str(o), format='A4', print_background=True, scale=sc, margin=dict(top='11mm', bottom='13mm', left='0', right='0')); k = len(PdfReader(o).pages)
+                sc = TWO.get(n, .88); pg.pdf(path=str(o), format='A4', print_background=True, scale=sc, margin=dict(top='11mm', bottom='13mm', left='0', right='0')); k = len(PdfReader(o).pages)
             pages[n] = (k, sc)
         b.close()
     print(pages)
@@ -74,3 +75,4 @@ def main(unit, extra=None, extra_after=None):
 if __name__ == '__main__':
     if '4' in sys.argv[1]: main(4, (str(HERE / 'render' / 'user_4.2_pages.pdf'), None), '4.1-F')
     if '5' in sys.argv[1]: main(5)
+    if '6' in sys.argv[1]: main(6)

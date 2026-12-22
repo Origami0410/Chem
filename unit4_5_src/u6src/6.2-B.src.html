@@ -1,0 +1,28 @@
+<h1><span class="num">6.2-B</span>Verification during data transfer</h1>
+<div class="legend">合并自 «w22·12» Q4(b)、«s24·11» Q5(b)、«s24·13» Q7(f)(i)、«s25·11» Q7(c)、«w25·12» Q1 Q6(c)、«w25·13» Q7(c)、«s26·13» Q1、«o:s18·11» Q6(c)。</div>
+
+<h2>① Three methods<span class="zh">三种传输核对方法</span></h2>
+<div class="note">名称 1 分，描述 1–2 分。每种都写两步：发送前加了什么，接收后怎么查。</div>
+<table class="cmp"><colgroup><col style="width:128px"><col><col></colgroup>
+<tr><th>Method</th><th>Before sending</th><th>After receiving</th></tr>
+<tr><td class="k">Checksum<span class="zh">校验和</span></td><td>A checksum is <b>calculated from the data</b> and <b>sent with it</b> ⟦2⟧ «w22·12 s24·13 s25·11 w25·13 s26·13»</td><td>The receiver does the <b>same calculation</b> and <b>compares</b> the results; if they differ, there is an error ⟦2⟧ «w22·12 s24·13 s25·11 w25·13 s26·13»</td></tr>
+<tr><td class="k">Parity byte check<span class="zh">字节校验</span></td><td>A <b>parity bit</b> is added to each byte to make the number of 1s <b>odd or even</b>, as agreed ⟦1⟧ «s24·11 s24·13 w25·13»</td><td>Each byte is checked and <b>resent</b> if its parity is wrong ⟦1⟧ «s24·13 w25·13»</td></tr>
+<tr><td class="k">Parity block check<span class="zh">整块校验</span></td><td>A parity bit is added to each byte, and a <b>parity byte</b> is sent with each block ⟦1⟧ «s24·11 s24·13 w25·13»</td><td><b>Horizontal and vertical</b> parity are checked to find the <b>position</b> of the error ⟦1⟧ «s24·13 w25·13»</td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>首选 <b>checksum</b>，要两种再加 <b>parity byte check</b>。</div>
+<div class="an solo"><span class="lb">思路（非 MS）</span>录入时用 visual check 和 double entry，传输时用 checksum 和两种 parity check，别混。</div>
+
+<h2>② Working with parity<span class="zh">补位和找错位</span></h2>
+<div class="box"><div class="bd"><ul class="ms">
+<li>双方先约定 <b>odd or even</b>。每 <b>7 bits</b> 数据加 1 位 parity bit，凑成 1 个 byte。</li>
+<li>只数 <b>1 的个数</b>：已经符合约定就补 <b>0</b>，不符合就补 <b>1</b>。</li>
+<li>Parity block 逐行、逐列各查一遍，<b>出错行和出错列的交点</b>就是错的那一位。</li>
+</ul>
+<div class="sub">Example<span class="zh">Even parity，有一位传错了（自拟，非 MS）　橙色 = 错的那一位</span></div>
+<table class="bits even"><colgroup><col style="width:120px"><col style="width:92px"><col span="7"><col style="width:200px"></colgroup><tr><th></th><th>Parity bit</th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th>1 的个数</th></tr><tr><td class="nm2">Byte 1</td><td class="">0</td><td class="">0</td><td class="">1</td><td class="">1</td><td class="w">0</td><td class="">1</td><td class="">0</td><td class="">1</td><td class="rm">4</td></tr><tr><td class="nm2">Byte 2</td><td class="w">0</td><td class="w">1</td><td class="w">1</td><td class="w">0</td><td class="z">1</td><td class="w">1</td><td class="w">1</td><td class="w">0</td><td class="rm">5（奇数，出错行）</td></tr><tr><td class="nm2">Byte 3</td><td class="">1</td><td class="">0</td><td class="">0</td><td class="">1</td><td class="w">1</td><td class="">1</td><td class="">0</td><td class="">0</td><td class="rm">4</td></tr><tr><td class="nm2">Parity byte</td><td class="">1</td><td class="">1</td><td class="">0</td><td class="">0</td><td class="w">1</td><td class="">1</td><td class="">1</td><td class="">1</td><td class="rm">6</td></tr><tr><td class="nm2">1 的个数</td><td class="">2</td><td class="">2</td><td class="">2</td><td class="">2</td><td class="w">3</td><td class="">4</td><td class="">2</td><td class="">2</td><td class="rm">第 5 列是奇数，出错列</td></tr></table></div></div>
+
+<h2>③ Errors that parity cannot find<span class="zh">什么时候查不出来</span></h2>
+<div class="box"><div class="hd">«o:s18·11» Q6(c)　1 mark per bullet to max 2<span class="mk">[2]</span></div>
+<div class="bd"><ul class="ms">
+<li>If an <b>even number of bits</b> change in the same row or column, the parity still <b>appears correct</b>, so the error is not identified ⟦2⟧ ⟨偶数个位出错 ＋ 看起来仍然正确⟩</li>
+</ul></div></div>

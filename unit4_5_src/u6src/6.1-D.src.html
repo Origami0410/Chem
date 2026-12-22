@@ -1,0 +1,23 @@
+<h1><span class="num">6.1-D</span>Digital signatures</h1>
+<div class="legend">合并自 «w22·12» Q6(a)(i)、«s23·13» Q6(a)、«s25·11» Q7(b)、«w25·12» Q10(c)。</div>
+
+<h2>How a digital signature works<span class="zh">按发送、接收的顺序写</span></h2>
+<div class="box"><div class="hd">«s23·13» Q6(a)、«s25·11» Q7(b)　1 mark each to max 5；«w22·12» Q6(a)(i) max 2<span class="mk">[5]</span></div>
+<div class="bd">
+<div class="sub">❶ Sender<span class="zh">发送方</span></div>
+<ul class="ms">
+<li>The sender <b>hashes</b> the document to produce a <b>digest</b> ⟦2⟧ «w22·12 s23·13 s25·11» ⟨对文件做哈希 ＋ 得到摘要⟩</li>
+<li>The digest is encrypted with the <b>sender's private key</b> to create the <b>digital signature</b> ⟦1⟧ «w22·12 s23·13 s25·11»</li>
+<li>The document and the signature are sent to the receiver ⟦1⟧ «s23·13 s25·11»</li>
+</ul>
+<div class="sub">❷ Receiver<span class="zh">接收方</span></div>
+<ul class="ms">
+<li>The receiver decrypts the signature with the <b>sender's public key</b> to reproduce the digest ⟦1⟧ «w22·12 s23·13 s25·11»</li>
+<li>The receiver uses the <b>same hashing algorithm</b> on the document to produce a second digest, and <b>compares</b> the two ⟦2⟧ «s23·13 s25·11» ⟨用同一算法算出第二个摘要 ＋ 比较两个摘要⟩</li>
+</ul>
+<div class="sub">❸ Result<span class="zh">结论</span></div>
+<ul class="ms">
+<li>If the digests <b>match</b>, the document is <b>authentic</b> and has <b>not been changed</b> ⟦1⟧ «s23·13 s25·11» ⟨问是否真实、问是否被改过，都用这一句⟩</li>
+</ul></div>
+<div class="an"><span class="lb">思路（非 MS）</span>Private key 只有发送方有。能用发送方的 public key 解开，说明确实来自发送方；两个摘要一样，说明内容没变。</div></div>
+<div class="pick"><span class="lb">最短答案</span>只问用什么来验证文件或下载的程序是否真实时，写 <b>digital signature</b>，不要写 encryption。</div>

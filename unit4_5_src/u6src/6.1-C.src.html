@@ -1,0 +1,39 @@
+<h1><span class="num">6.1-C</span>Security measures</h1>
+<div class="legend">合并自 «s21·12» Q8(b)、«w21·11» Q5(b)、«s22·12» Q4(c)、«s22·13» Q5(a)(ii)、«w22·11» Q2、«w22·12» Q6(a)(ii)、«s23·13» Q6(b)、«w23·12» Q2(b)、«w23·13» Q3(a)(iii) Q8(c)、«s24·11» Q5(c)(i)、«s24·12» Q3(a)、«s24·13» Q7(f)(ii)、«w24·12» Q4(c)、«s25·11» Q7(a)、«s25·12» Q5(c)(i)、«s25·13» Q3(b)、«w25·13» Q5(d)、«s26·12» Q2(c)。</div>
+
+<h2>① How each measure protects data<span class="zh">方法与原理</span></h2>
+<div class="note">写出方法 1 分，说明原理 1–2 分。已经给了方法时，直接写原理。</div>
+<table class="cmp"><colgroup><col style="width:150px"><col></colgroup>
+<tr><th>Measure</th><th>How it works</th></tr>
+<tr><td class="k">Encryption<span class="zh">加密</span></td><td>Data is encoded into <b>ciphertext</b> using a key, so it <b>cannot be understood if intercepted</b> without the <b>decryption key</b> ⟦3⟧ «s22·12 w22·11 w23·12 w23·13 s24·12 s24·13 w24·12 s25·11 s25·12 s25·13 w25·13 s26·12» ⟨转成密文 ＋ 截到也看不懂 ＋ 要有解密密钥⟩</td></tr>
+<tr><td class="k">Firewall<span class="zh">防火墙</span></td><td><ul class="ms">
+<li>Monitors <b>incoming and outgoing traffic</b>, compares it with <b>set criteria</b> and <b>blocks</b> anything that does not meet them ⟦3⟧ «w22·11 w22·12 s23·13 w23·13 s24·11 s24·12 s25·13 s26·12» ⟨监视进出流量 ＋ 按规则比对 ＋ 拦截不合规的⟩</li>
+<li>Blocks data entering through specific <b>ports</b> and unauthorised software sending data out ⟦2⟧ «s24·11 s24·12»</li></ul></td></tr>
+<tr><td class="k">Anti-malware software<span class="zh">反恶意软件，anti-virus 和 anti-spyware 同理</span></td><td>Regularly <b>scans</b> files and downloads against an <b>up-to-date database</b> of known malware, and <b>quarantines or deletes</b> matches ⟦3⟧ «w22·11 s23·13 w23·13 s25·13 s26·12» ⟨定期扫描比对 ＋ 病毒库保持更新 ＋ 隔离或删除⟩</td></tr>
+<tr><td class="k">Access rights<span class="zh">访问权限</span></td><td>Different <b>accounts</b> have different permissions, e.g. <b>no access, read only or read/write</b>, so only authorised users can read or edit the data ⟦3⟧ «w21·11 w23·12 s25·12 w25·13» ⟨不同账号 ＋ 不同权限 ＋ 只有授权用户能读写⟩</td></tr>
+<tr><td class="k">Views<span class="zh">视图</span></td><td>Different users see <b>different parts</b> of the database, so they only see the data they need ⟦2⟧ «w21·11 w23·12 s25·12 w25·13»</td></tr>
+<tr><td class="k">Passwords<span class="zh">密码</span></td><td><ul class="ms">
+<li>Only users with the <b>correct password</b> can access the data ⟦1⟧ «w23·13 s25·12 w25·13»</li>
+<li>A <b>strong password</b> mixes types of characters, has a minimum length and contains no personal details ⟦1⟧ «s26·12»</li></ul></td></tr>
+<tr><td class="k">Multi-factor authentication<span class="zh">多因素认证</span></td><td>A <b>second form of verification</b>, e.g. biometrics or an authenticator app, is needed to log in ⟦1⟧ «s26·12»</td></tr>
+<tr><td class="k">Biometrics<span class="zh">生物特征</span></td><td>Uses <b>unique</b> features of a person that are almost impossible to duplicate ⟦1⟧ «s26·12»</td></tr>
+<tr><td class="k">Back-up<span class="zh">备份</span></td><td>Copies are made <b>automatically and regularly</b> and stored off-site, so data can be <b>recovered</b> if lost ⟦2⟧ «w23·12 w23·13 w25·13»</td></tr>
+<tr><td class="k">Proxy server<span class="zh">代理服务器</span></td><td>Intercepts requests to prevent <b>direct access</b> to the web server, forwards them using its <b>own IP address</b> and screens the returning data ⟦4⟧ «s24·12» ⟨截获请求 ＋ 不让直接访问 ＋ 用自己的 IP 转发 ＋ 检查返回数据⟩</td></tr>
+<tr><td class="k">Physical method<span class="zh">物理防护</span></td><td>The computer cannot be reached without the <b>key to the room</b> ⟦1⟧ «s25·13»</td></tr>
+<tr><td class="k">Record locking<span class="zh">记录锁定</span></td><td><span class="opt2"><span class="k2 x">可不背</span>Prevents simultaneous access, so updates are not overwritten ⟦2⟧</span> «w23·12»</td></tr>
+</table>
+<div class="pick"><span class="lb">自选题</span>看数据在哪里：<br>
+<b>正在传输</b> → 写 <b>encryption</b>。<b>存在电脑或服务器上，防黑客</b> → 写 <b>firewall</b>。<b>数据库（DBMS）</b> → 写 <b>access rights</b> 和 <b>encryption</b>，第三个写 views。</div>
+<div class="warn">⚠ 加密<b>不能阻止</b>数据被截获，只是截到了也看不懂，别写 encryption prevents interception。只写 authentication 太笼统，要写 multi-factor 或具体方法。</div>
+
+<h2>② Reducing the risk of malware<span class="zh">降低恶意软件的风险</span></h2>
+<div class="box"><div class="hd">«w23·13» Q8(c)　1 mark for each bullet point, max 3<span class="mk">[3]</span></div>
+<div class="bd"><ul class="ms">
+<li>Install and run <b>anti-malware software</b> ⟦1⟧ ⟨后面接 ① 里 anti-malware 那句，再加 3 点⟩</li>
+<li>Download programs only from <b>reputable sources</b>, as these are less likely to contain malware ⟦2⟧</li>
+<li>Use a firewall to <b>block unused ports</b>, so malware cannot enter ⟦2⟧</li>
+<li>Do not give everyday users <b>administrator privileges</b>, so they cannot download malware ⟦2⟧</li>
+<li>Avoid <b>removable devices</b>, so malware cannot be installed from them ⟦2⟧</li>
+<li><b>Back up</b> the system, so it can be restored if malware causes data loss ⟦2⟧</li>
+</ul></div>
+<div class="an"><span class="lb">答法（非 MS）</span>第一句加上它的展开就有 4 点，已经够 3 分；其余各句留作备用。</div></div>
