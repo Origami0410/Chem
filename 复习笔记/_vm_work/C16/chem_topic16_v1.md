@@ -362,7 +362,7 @@ prenol 加水的产物 J 氧化后 **不** 与 2,4-DNPH 反应，说明没有 se
 | ethane-1,2-diol 的五种氧化产物 | –CHO 共 **4** 个，–COOH 共 **4** 个 | 9701/12 Mar 2017 Q27，D |
 | 1 mol K₂Cr₂O₇ 氧化 3 mol X | 6e⁻ 即 3[O]，每个 X 只要 1[O]，**propanal** | 9701/11 M/J 2021 Q25，A |
 | X + 3[O] → Y + H₂O | 两个 CHO 各用 1[O] 不生成水，一个 2° OH 用 1[O] 生成 1 个水 | 9701/11 O/N 2025 Q33，A |
-| propan-1-ol → propanal 的试剂 | KMnO₄ 与 K₂Cr₂O₇ 都行，Tollens’ 不能氧化 alcohol | 9701/12 O/N 2020 Q37，B |
+| propan-1-ol → propanal 的试剂 | KMnO₄ 与 K₂Cr₂O₇ 都行，Tollens' 不能氧化 alcohol | 9701/12 O/N 2020 Q37，B |
 | 确保得到 propanal | **distil immediately**。excess 与 reflux 都会得 acid | 9701/12 O/N 2019 Q24，C |
 | 氧化后 boiling point 降低 | ketone 没有 hydrogen bond。**pentan-2-ol** | 9701/12 O/N 2021 Q26，D；9701/12 O/N 2018 Q26，B |
 </div>
@@ -370,7 +370,7 @@ prenol 加水的产物 J 氧化后 **不** 与 2,4-DNPH 反应，说明没有 se
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — P1 由氧化产物倒推 alcohol</span>
 
-- **Z 与 Tollens’ 和 2,4-DNPH 都阳性**　Z 是 aldehyde，Y 是 **butan-1-ol**。〔9701/11 M/J 2016 Q24，A〕**Tollens’ 阴性、2,4-DNPH 阳性**，Z 是 ketone，X 是 cyclohexanol。〔9701/12 Mar 2019 Q28，D〕
+- **Z 与 Tollens' 和 2,4-DNPH 都阳性**　Z 是 aldehyde，Y 是 **butan-1-ol**。〔9701/11 M/J 2016 Q24，A〕**Tollens' 阴性、2,4-DNPH 阳性**，Z 是 ketone，X 是 cyclohexanol。〔9701/12 Mar 2019 Q28，D〕
 - **能与 HCN 得 2-hydroxybutanenitrile**　先拆掉 CN，是 propanal，再倒推 **propan-1-ol**。〔9701/12 O/N 2016 Q27，C；9701/12 Mar 2022 Q38，C〕propan-1-ol 氧化并立刻蒸出，再加 HCN，得 CH₃CH₂CH(OH)CN。〔9701/14 M/J 2025 Q34，C〕
 - **能被氧化，但不能由 acid + LiAlH₄ 得到**　secondary，**butan-2-ol**。〔9701/11 M/J 2017 Q27，A〕
 - **IR 有 C=O，没有 2500–3000 的宽峰**　ketone，J 是 3-methylbutan-2-ol。〔9701/11 O/N 2018 Q30，C〕有宽峰就是 acid，X 是 **propan-1-ol**。〔9701/12 M/J 2024 Q40，A〕
@@ -549,8 +549,8 @@ reflux + excess，产物是 **ethanoic acid**，不是 ethanal。n = 2.30 ÷ 46.
 | 不变色，且 2,4-DNPH 阴性 | **methylpropan-2-ol**。propanone 会与 2,4-DNPH 反应 | 9701/12 O/N 2017 Q27，C |
 | 与 PCl₅ 放 HCl，且变 green | **CH₃CH(OH)CH₃**。acid 不变 green | 9701/11 O/N 2021 Q24，C |
 | 两种试剂的颜色变化 | orange → **green**，purple → **colourless** | 9701/12 M/J 2022 Q33，C |
-| 分开 propan-1-ol 与 propan-2-ol | **mild oxidation, then Fehling’s**。直接用 K₂Cr₂O₇ 两者都变 green | 9701/12 M/J 2024 Q31，D |
-| Y 变 green，Fehling’s 阴性，2,4-DNPH 阳性 | **CH₃COCH₂CH₂OH**，同时有 ketone 与 OH | 9701/11 M/J 2024 Q35，C |
+| 分开 propan-1-ol 与 propan-2-ol | **mild oxidation, then Fehling's**。直接用 K₂Cr₂O₇ 两者都变 green | 9701/12 M/J 2024 Q31，D |
+| Y 变 green，Fehling's 阴性，2,4-DNPH 阳性 | **CH₃COCH₂CH₂OH**，同时有 ketone 与 OH | 9701/11 M/J 2024 Q35，C |
 | 三种液体用两个试验 | 先 warm dichromate 认出 lactic acid，再 2,4-DNPH 认出 CH₃COCO₂H | 9701/11 O/N 2022 Q31，C |
 | Na、Na₂CO₃ 都冒泡，dichromate remains orange | COOH + **tertiary** OH，**D** | 9701/12 Mar 2024 Q31，D |
 | 与 MgCO₃ 成盐，Mᵣ 230.3，不被 KMnO₄ 氧化 | (230.3 − 24.3) ÷ 2 = 103，酸 104，**2-hydroxy-2-methylpropanoic acid** | 9701/12 O/N 2021 Q29，B |
@@ -615,12 +615,12 @@ SME《Classifying & Testing for Alcohols》p. 3 写 *The reaction of methyl keto
 | 四选一 | **butan-2-ol**，**pentan-2-ol** | 9701/12 O/N 2020 Q26，D；9701/12 M/J 2023 Q34，B |
 | 2-methylbutan-1-ol 与 3-methylbutan-2-ol | 只有 **alkaline I₂** 现象不同 | 9701/12 Mar 2025 Q31，B |
 | 香料分子 | 找 CH₃–CH(OH)–，tertiary 不算 | 9701/11 O/N 2017 Q39，C；9701/12 Mar 2020 Q38，C |
-| chiral，Fehling’s 与 iodoform 都阳性 | **3-hydroxybutanal** | 9701/11 M/J 2018 Q25，C |
+| chiral，Fehling's 与 iodoform 都阳性 | **3-hydroxybutanal** | 9701/11 M/J 2018 Q25，C |
 | 酯水解后阳性 | ethyl 与 1-methylethyl ester，methyl ester 不行 | 9701/13 M/J 2017 Q39，C |
 | W 得 aldehyde，X 得 ketone | **X only**，C₄ 的 secondary 就是 butan-2-ol | 9701/12 Mar 2023 Q35，C |
 | X 氧化得 Y，Y 阳性 | **butan-2-ol** | 9701/12 M/J 2024 Q27，B |
 | 氧化后与 2,4-DNPH、I₂ 都有沉淀 | 要得到 CH₃CO–，cyclohexanol 不行 | 9701/12 M/J 2021 Q39，C |
-| Y 阳性，部分氧化后 Fehling’s 阳性 | **CH₃CH(OH)CH(CH₃)CH₂OH** | 9701/11 O/N 2021 Q25，A |
+| Y 阳性，部分氧化后 Fehling's 阳性 | **CH₃CH(OH)CH(CH₃)CH₂OH** | 9701/11 O/N 2021 Q25，A |
 | 区分 tertiary alcohol 与 butanone | **I₂ 与 2,4-DNPH** 可以，K₂Cr₂O₇ 两者都不变 | 9701/11 M/J 2022 Q35，B |
 | 产物是 ethanoate | **propan-2-ol** → CH₃COO⁻ + CHI₃。ethanol 得 HCOO⁻ | 9701/12 O/N 2023 Q34，C；9701/13 M/J 2024 Q32，C |
 | 酸化后得 HOOC–R–COOH | **pentane-2,4-diol**，两端都断 | 9701/11 O/N 2024 Q34，D |
@@ -717,7 +717,7 @@ SME《Classifying & Testing for Alcohols》p. 3 写 *The reaction of methyl keto
 | alcohols + 2,4-DNPH | **no visible reaction** | <span class="t ms">MS</span> 9701/21 O/N 2018 Q4(a)；9701/22 Mar 2019 Q3(a)；9701/23 M/J 2023 Q5(d) |
 | alcohols + Na₂CO₃ | **no change** | <span class="t ms">MS</span> 9701/23 M/J 2023 Q5(d) |
 | octan-2-ol + AgNO₃(aq) | **no reaction** | <span class="t ms">MS</span> 9701/22 M/J 2024 Q4(c) |
-| alcohols + Tollens’ / Fehling’s | no change | <span class="t inf">非MS 推导</span> 没有 –CHO |
+| alcohols + Tollens' / Fehling's | no change | <span class="t inf">非MS 推导</span> 没有 –CHO |
 
 ---
 
