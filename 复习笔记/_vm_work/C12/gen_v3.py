@@ -1,7 +1,7 @@
 import re
 import os
 S=os.path.dirname(os.path.abspath(__file__))+'/'
-t=open(S+'src_v2.txt',encoding='utf-8').read().split('\n')
+t=open(S+'src_v3.txt',encoding='utf-8').read().split('\n')
 CSS='''<style>
 h1{margin-bottom:6pt}
 h2{margin-top:20pt}
@@ -57,6 +57,8 @@ while i<len(t):
                 b.append('<table><tbody>')
                 while t[i].startswith('|'): b.append('<tr>'+''.join('<td>'+f(c.strip())+'</td>' for c in t[i].strip().strip('|').split('|'))+'</tr>'); i+=1
                 b.append('</tbody></table>'); continue
+            if t[i].startswith('! '):
+                n,w,a=t[i][2:].split('|'); b.append(f'<img src="figs/{n}.png" width="{w}" alt="{a}" style="border:.5pt solid #ddd;border-radius:3pt;margin:3pt 0;background:#fff">'); i+=1; continue
             b.append('<p>'+f(t[i])+'</p>'); i+=1
         if block and block[-1].startswith('<h3'): block.append('<div class="und">'+''.join(b)+'</div>')
         else: flush(); out+=['<div class="und">'+''.join(b)+'</div>','']
@@ -80,4 +82,4 @@ while i<len(t):
         block.append(f'<p class="{c}">{x}</p>')
     i+=1
 flush()
-open(S+'chem_topic12_v2.md','w',encoding='utf-8').write('\n'.join(out))
+open(S+'chem_topic12_v3.md','w',encoding='utf-8').write('\n'.join(out))

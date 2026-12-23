@@ -14,17 +14,26 @@
 - N₂ molecules are non-polar
 
 ? 两个独立的理由：键强，没有极性。写 triple bond 时 strong 不能漏。
+? 问 N₂ 和 O₂ 为什么 at normal temperatures 不反应，第二分写 there is not enough energy to break the bond / to overcome the activation energy。
 
 ! n2|300|The triple bond in a nitrogen molecule
 
 :::und 这两条从哪来（同主题 3）
-N 原子是 1s² 2s² 2p³，差 3 个电子，所以两个 N 共用三对电子，每个 N 还留一对 lone pair。N≡N 的 bond energy 是 944 kJ mol⁻¹，数字不用背。
+N 原子是 1s² 2s² 2p³，差 3 个电子，所以两个 N 共用三对电子，每个 N 还留一对 lone pair。画 dot-and-cross：中间 6 个电子，每个 N 旁边 2 个。
+triple bond = 1 个 σ bond（head-on overlap）+ 2 个 π bonds（sideways overlap of p orbitals），N 是 sp hybridised。
+N≡N 的 bond energy 是 944 kJ mol⁻¹，数字不用背。
 两个 N 的 electronegativity 相同，电子平均分，所以没有 dipole，不容易被别的粒子吸引。
 空气里约 78% 是 N₂。平时它不反应，只有在 extreme conditions 才反应，例如 lightning。
 :::
 
+:::und 拿 N₂ 和别的分子比
+P₂ 也是 triple bond，但 P≡P is weaker, so P₂ is more reactive than N₂。
+CO 也是 triple bond，但 CO is polar, so CO is more reactive than N₂。
+O₂ 和 Cl₂ 也是 non-polar，差别只在键没有 N≡N 强。
+:::
+
 x N₂ has a strong double bond
-x O₂ and Cl₂ are more reactive because they are polar　（它们也是 non-polar，差别只在键的强弱）
+x O₂ and Cl₂ are more reactive because they are polar
 
 ## 12.1.2　Ammonia and the ammonium ion
 
@@ -41,9 +50,10 @@ x O₂ and Cl₂ are more reactive because they are polar　（它们也是 non-
 - a proton (H⁺) acceptor
 
 @ How does NH₃ act as a base?
-- the nitrogen atom has a lone pair of electrons
-- it donates this lone pair to H⁺
-= so NH₃ accepts a proton to form NH₄⁺
+- it accepts a proton, H⁺
+- the lone pair on the nitrogen atom forms a coordinate bond with H⁺
+= so NH₄⁺ is formed
+? 写 it donates a lone pair of electrons to H⁺ 也给分，说的就是形成 coordinate bond。电子没有送走，成键后这一对由 N 和 H 共用。
 
 @ Equations
 ~ NH₃(aq) + H⁺(aq) → NH₄⁺(aq)
@@ -51,14 +61,19 @@ x O₂ and Cl₂ are more reactive because they are polar　（它们也是 non-
 ? 有 OH⁻，所以溶液 pH > 7。第二条里 H₂O 给出 H⁺，是 acid。
 
 @ Why is NH₃ a weak base?
-- the position of equilibrium lies well to the left [n]
-- so there are many more NH₃ molecules than OH⁻ ions in the solution [n]
+- it only partially ionises in water [n]
+- the position of equilibrium lies well to the left, so there are many more NH₃ molecules than OH⁻ ions [n]
+? 所以 NH₃(aq) 里同时有 NH₃、NH₄⁺ 和 OH⁻，没有 NH₂⁻。
 
 @ With acids
 ~ NH₃ + HNO₃ → NH₄NO₃
 ~ 2NH₃ + H₂SO₄ → (NH₄)₂SO₄
+~ 2NH₃ + H₃PO₄ → (NH₄)₂HPO₄
 ~ NH₃(g) + HCl(g) → NH₄Cl(s)　　dense white smoke
-? 产物只有 ammonium salt，没有 water。
+- NH₃ is the base because it accepts a proton
+- the acid donates a proton
+? 产物只有 ammonium salt，没有 water。N 一直是 −3，不是 redox。
+? NH₄⁺ 是 1+，写化学式要配平电荷：NH₄Cl，(NH₄)₂SO₄，(NH₄)₂CO₃，(NH₄)₃PO₄。
 
 @ Test for NH₃
 - NH₃ turns damp red litmus paper blue
@@ -67,26 +82,51 @@ x O₂ and Cl₂ are more reactive because they are polar　（它们也是 non-
 ### Structure of the ammonium ion
 
 @ Formation
-- N 和 H⁺ 之间形成 coordinate bond: both electrons come from the nitrogen atom
+- a coordinate bond forms between N and H⁺
+- both electrons in this shared pair come from the nitrogen atom
 
-@ Structure
+@ Dot-and-cross diagram
+- four shared pairs of electrons around N
+- in three pairs, one electron is from N and one is from H
+- in the fourth pair, both electrons are from N
+
+! nh4_dc|340|Formation of the ammonium ion from ammonia
+
+@ Shape
 - tetrahedral, with H–N–H bond angles of 109.5°
 - all four N–H bonds are identical
 - the positive charge is spread over the whole ion [n]
+
+! nh4_3d|92|Three-dimensional shape of the ammonium ion
 @@FL
 
 | | NH₃ | NH₄⁺ |
 |---|---|---|
 | Bonding pairs, lone pairs | 3, 1 | 4, 0 |
-| Shape | pyramidal | tetrahedral |
+| Shape | pyramidal | tetrahedral, 和 CH₄ 一样 |
 | H–N–H bond angle | 107° | 109.5° |
-| Number of electrons | 10 | 10 |
+| Protons, electrons | 10, 10 | 11, 10 |
+| Hybridisation of N | sp³ | sp³ |
+| Dipole | polar | no overall dipole |
 | Brønsted–Lowry | base | acid |
 
-@@FL
-!! nh3|250|Bonding and shape of ammonia ;; nh4|105|The ammonium ion
+? 键角变大，因为 NH₄⁺ 没有 lone pair，而 lone pair 的排斥更强。所有 N–H 都是 σ bonds，N 周围始终是 8 个电子（同主题 3）。
 
-? 键角变大，因为 NH₄⁺ 没有 lone pair，而 lone pair 的排斥更强。画 dot-and-cross 时，四对共用电子里有一对的两个电子都来自 N，外面加 [ ]⁺（同主题 3）。
+@ Bonding in NH₄Cl
+- ionic bonds between NH₄⁺ and Cl⁻
+- covalent bonds between N and H
+- one of the N–H bonds is a coordinate bond
+
+### NH₄⁺ as a weak acid
+
+@ Equation
+~ NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq)
+- NH₄⁺ donates a proton to water
+- it only partially ionises, so it is a weak acid
+? 所以铵盐溶液 slightly acidic，施进土壤会使 pH 降低。
+
+@ Why does Mg(OH)₂ dissolve in NH₄Cl(aq) but not in NaCl(aq)?
+- NH₄⁺ can donate a proton, which reacts with OH⁻; Na⁺ cannot
 
 ### Displacing ammonia from ammonium salts
 
@@ -111,12 +151,27 @@ x O₂ and Cl₂ are more reactive because they are polar　（它们也是 non-
 
 x Warm the ammonium salt with HCl(aq)　（acid 给不出 OH⁻，放不出 NH₃）
 
-? 见到 Na₂O、CaO、BaO 这类 basic oxide，先想到它遇水生成 OH⁻，所以也行。
+? 见到 Na₂O、CaO、BaO、CH₃CH₂ONa，先想到它遇水生成 OH⁻，所以也行。AlCl₃、MgCl₂、P₄O₁₀ 不行。
+? amine 的盐同理：CH₃NH₃Cl + NaOH → CH₃NH₂ + NaCl + H₂O，放出的是 amine，不是 NH₃（主题 19）。
 
 @ Test for NH₄⁺
 - warm with NaOH(aq)
 - the gas given off turns damp red litmus paper blue
 ? NO₃⁻ 也能放出 NH₃，但要加 NaOH 和 Al foil 一起加热。只加碱就放出 NH₃ 的才是 NH₄⁺。
+
+:::und 题目常接着问：是哪一种铵盐
+| 再加 | 看到 | 说明有 |
+| dilute HCl | fizzing | CO₃²⁻，(NH₄)₂CO₃ |
+| BaCl₂(aq)，再加 dilute HCl | white precipitate，加酸不溶 | SO₄²⁻，(NH₄)₂SO₄ |
+| AgNO₃(aq)，再加 NH₃(aq) | white precipitate，加氨水溶解 | Cl⁻，NH₄Cl |
+| NaOH(aq) 那一步还有 green precipitate | Fe(OH)₂ | Fe²⁺，例如 Mohr's salt |
+(NH₄)₂S 加 NaOH 放出 NH₃，加 HCl 放出 H₂S。(NH₄)₂SO₄(aq) 加 BaO 并加热：litmus 变蓝，同时有 white precipitate BaSO₄。
+:::
+
+:::und 加热铵盐
+NH₄Cl(s) ⇌ NH₃(g) + HCl(g)，是 reversible。热的气体碰到冷的表面又变回 white solid，看上去像 sublime。
+(NH₄)₂CO₃ → 2NH₃ + CO₂ + H₂O。NH₄⁺ 把 H⁺ 给了 CO₃²⁻，所以 CO₃²⁻ 是 base。
+:::
 
 ### Preparing dry ammonia
 
@@ -128,14 +183,17 @@ x Warm the ammonium salt with HCl(aq)　（acid 给不出 OH⁻，放不出 NH�
 
 ? CaO 是 basic，不会和 NH₃ 反应。不能用浓 H₂SO₄ 干燥，它会和 NH₃ 反应。
 
-:::und 由 NH₄⁺ 是 acid 推出来的
-NH₄⁺ 能给出 H⁺：NH₄⁺ ⇌ NH₃ + H⁺。所以铵盐溶液 slightly acidic，施进土壤会使 pH 降低。
+:::und NH₃ 还能被氧化，N 从 −3 往上升
+和 Cl₂：2NH₃ + 3Cl₂ → N₂ + 6HCl。HCl 再遇 NH₃ 成 NH₄Cl，合起来是 8NH₃ + 3Cl₂ → N₂ + 6NH₄Cl。NH₃ 既是 reducing agent，又是 base。
+和 O₂，制 HNO₃ 的第一步：4NH₃ + 5O₂ → 4NO + 6H₂O，N 从 −3 到 +2。
 :::
 
 :::und 现行考纲没有写，教材和旧题有
 NH₄NO₃ 和 (NH₄)₂SO₄ 用作 fertiliser，给植物补充 nitrogen。
-eutrophication　an environmental problem caused by fertilisers leached from fields into rivers and lakes
-过程：nitrates 使 algae 大量生长 → algae 死后被 bacteria 分解 → dissolved oxygen 被用完 → fish die。
+eutrophication　an environmental problem caused by fertilisers leached from fields into rivers and lakes。旧题 3 分，分三步写：
+nitrates are washed into rivers and cause rapid growth of algae, which block sunlight
+the algae die and bacteria decompose them, using up the dissolved oxygen
+fish and other aquatic life die because of the lack of oxygen
 lightning 生成的 HNO₃ 随雨水进入土壤，植物吸收 NO₃⁻，这是 nitrogen cycle 的一部分。
 Haber process 制 NH₃、Contact process 制 H₂SO₄，都在主题 7。
 :::
@@ -150,6 +208,12 @@ Haber process 制 NH₃、Contact process 制 H₂SO₄，都在主题 7。
 |---|---|---|
 | Name | nitrogen monoxide, nitrogen(II) oxide | nitrogen dioxide, nitrogen(IV) oxide |
 | Appearance | colourless gas [n] | brown gas |
+| Oxidation number of N | +2 | +4 |
+
+:::und NO 和 NO₂ 都是 free radicals
+NO 有 11 个 outer electrons，NO₂ 有 17 个，都是奇数，所以各有一个 unpaired electron。两种分子都是 polar。看到 dot-and-cross 图里有单个电子，就是它们。
+! nodot|250|Dot-and-cross diagrams of NO and NO2
+:::
 
 ### Where do they come from?
 
@@ -169,35 +233,41 @@ Haber process 制 NH₃、Contact process 制 H₂SO₄，都在主题 7。
 ~ N₂(g) + O₂(g) → 2NO(g)
 ~ 2NO(g) + O₂(g) → 2NO₂(g)　　colourless gas turns brown [n]
 ? 要求一条式子同时生成两种：N₂ + 1½O₂ → NO + NO₂。直接生成 NO₂：N₂ + 2O₂ → 2NO₂。
+? N₂ + O₂ → 2NO 是 endothermic，activation energy 也很高（主题 5）。
 
 x The nitrogen comes from impurities in the fuel　（来自燃料的是 sulfur，nitrogen 来自 air）
 
 ### Catalytic converter
 
-- oxides of nitrogen are reduced to N₂ on the surface of a hot catalyst, such as platinum
-- CO is oxidised to CO₂
+- a catalytic converter removes three pollutants from the exhaust gases
+- the reactions take place on the surface of a hot catalyst, such as platinum
+
+| Pollutant | Product | Change |
+|---|---|---|
+| NO, NO₂ | N₂ | reduced, N +2 or +4 → 0 |
+| CO | CO₂ | oxidised, C +2 → +4 |
+| unburned hydrocarbons | CO₂ and H₂O | oxidised |
 
 @ Equations
 ~ 2NO + 2CO → N₂ + 2CO₂
 ~ 2NO₂ + 4CO → N₂ + 4CO₂
-
-| | Oxidation number | |
-|---|---|---|
-| N in NO | +2 → 0 | reduced |
-| N in NO₂ | +4 → 0 | reduced |
-| C in CO | +2 → +4 | oxidised |
+? CO 和 hydrocarbons 也能被空气里的 O₂ 氧化，例如 C₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O。它们来自 incomplete combustion（主题 14）。
+@@FL
 
 ! converter|280|Catalytic converter in a car exhaust
 
-? 反应物是 gas，catalyst 是 solid，所以是 heterogeneous catalyst（同主题 8）。做成很大的 surface area，反应更快。N₂ 无害，直接排出。
+- it is a heterogeneous catalyst, because it is in a different phase from the reactants
+? catalyst 是 solid，反应物是 gas（同主题 8）。做成很大的 surface area，反应更快。
 
 x NO₂ is reduced to NO in the converter　（终点是 N₂）
 x NO reacts with CO₂ in the converter　（是 CO）
+x The converter removes CO₂ or SO₂　（CO₂ 是产物，仍然排出）
 
 :::und N 和 S 的 oxidation number
 | NH₃, NH₄⁺ | N₂ | NO | HNO₂ | NO₂ | HNO₃ |
 | −3 | 0 | +2 | +3 | +4 | +5 |
 SO₂、H₂SO₃ 里 S 是 +4，SO₃、H₂SO₄ 里 S 是 +6。SO₃ 遇水成酸，oxidation number 不变。
+N 在化合物里可以有 triple bond（HCN），可以在 cation 里（NH₄⁺），也可以是 +5（HNO₃、NO₃⁻）。
 :::
 
 ## 12.1.4　Photochemical smog
@@ -211,7 +281,7 @@ SO₂、H₂SO₃ 里 S 是 +4，SO₃、H₂SO₄ 里 S 是 +6。SO₃ 遇水�
 - to form peroxyacetyl nitrate, PAN
 = PAN is a component of photochemical smog
 
-? 问 product 答 PAN，问 consequence 答 photochemical smog。
+? 问 product 答 PAN，问 consequence 答 photochemical smog。造成 smog 的两种 primary pollutants 是 oxides of nitrogen 和 unburned hydrocarbons，没有 SO₂、CO。
 
 x PAN forms from the products of complete combustion　（那是 CO₂ 和 H₂O，要写 unburned hydrocarbons）
 
@@ -223,9 +293,9 @@ VOCs　volatile organic compounds，主要就是没烧完的 hydrocarbons
 primary pollutant　直接排到空气里的，NO、NO₂、VOCs
 secondary pollutant　在空气里再反应生成的，PAN，CH₃CO₃NO₂
 PAN affects the lungs and eyes, and plants at high concentrations。smog 看起来是一层 haze。
+低空的 ozone：NO₂ → NO + O，O + O₂ → O₃，NO + ½O₂ → NO₂。NO 和 NO₂ 都会再生，所以都是 catalyst。
 :::
 
-@@PB
 ## 12.1.5　Acid rain
 
 :::syl
@@ -243,6 +313,7 @@ PAN affects the lungs and eyes, and plants at high concentrations。smog 看起�
 ~ 2NO₂ + H₂O → HNO₂ + HNO₃
 ~ 4NO₂ + 2H₂O + O₂ → 4HNO₃
 ? 后两条任写一条。指定生成 nitric acid，就写最后一条。酸溶在云里的小水滴中，水滴变大后落下，就是 acid rain。
+? 2NO₂ + H₂O → HNO₂ + HNO₃ 是 disproportionation：N 从 +4 变成 +3 和 +5（同主题 6）。工业上制 HNO₃ 用 3NO₂ + H₂O → 2HNO₃ + NO，也是。
 
 ### As a catalyst: sulfuric acid
 
@@ -257,8 +328,10 @@ PAN affects the lungs and eyes, and plants at high concentrations。smog 看起�
 @ Why is NO₂ a catalyst?
 - it increases the rate of the reaction / lowers the activation energy
 - it is regenerated when NO reacts with oxygen in the air
+- it is homogeneous, because it is in the same phase as the reactants
 
-? catalytic role 写 ① ②，问到 acid rain 要写到 ③。全部是 gas，所以是 homogeneous catalyst（同主题 8）。
+? catalytic role 写 ① ②，问到 acid rain 要写到 ③。
+? ① 里 S 从 +4 到 +6，被 oxidised；N 从 +4 到 +2，所以 NO₂ is reduced to NO by SO₂。③ 不是 redox。
 ? 空气里只有 NO 也行，它先变成 NO₂。
 
 x NO oxidises SO₂ to SO₃　（直接氧化 SO₂ 的是 NO₂）
@@ -268,7 +341,13 @@ x NO oxidises SO₂ to SO₃　（直接氧化 SO₂ 的是 NO₂）
 - fossil fuels contain sulfur impurities
 - the sulfur burns to form SO₂
 ~ S + O₂ → SO₂
-? SO₂ 自己溶在水里也成 acid：SO₂ + H₂O → H₂SO₃。它与 NaOH 的反应在主题 9。
+? SO₂ 自己溶在水里也成 acid：SO₂ + H₂O → H₂SO₃。所以用收集 SO₂ 体积来测 rate 不准。
+
+### Removing SO₂
+
+- SO₂ is an acidic gas, so it reacts with a base
+~ SO₂(g) + 2NaOH(aq) → Na₂SO₃(aq) + H₂O(l)
+? 产物是 sulfite，S 仍是 +4。换成 Ca(OH)₂，先得到 CaSO₃，不是 CaSO₄（同主题 9）。
 
 ### Effects of acid rain
 
@@ -277,7 +356,9 @@ x NO oxidises SO₂ to SO₃　（直接氧化 SO₂ 的是 NO₂）
 - it leaches toxic aluminium ions from the soil into rivers and lakes
 - it leaches nutrients out of the soil
 - it erodes buildings and statues, such as marble and limestone
-? 考纲没有点名，旧题常问，背两三条就够。
+? 考纲没有点名，旧题常问，背两三条就够。也接受 breathing difficulties。
+
+x CO, CO₂ or unburned hydrocarbons cause acid rain　（只有 SO₂、NO、NO₂）
 
 ## NO₂ 的三条去路
 
