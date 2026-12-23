@@ -1,0 +1,421 @@
+# 主题 11　Group 17 第 17 族 <span class="sub">CAIE AS Chemistry 9701 ｜ 考纲 2025–2027</span>
+
+## 11.1　Physical properties of the Group 17 elements
+
+:::syl
+1 describe the colours and the trend in volatility of chlorine, bromine and iodine
+2 describe and explain the trend in the bond strength of the halogen molecules
+3 interpret the volatility of the elements in terms of instantaneous dipole–induced dipole forces
+:::
+
+:::und 先分清三种粒子
+| halogen | X₂ | Group 17 element，non-metal，diatomic molecule。两个原子之间一条 single covalent bond，simple molecular |
+| halide ion | X⁻ | X 原子得到 1 个电子，达到 noble gas configuration |
+| hydrogen halide | HX | polar covalent molecule，室温都是 colourless gas，溶在水里是 acid |
+原子的 outer shell 有 7 个电子，ns²np⁵。例如 Cl 是 1s² 2s² 2p⁶ 3s² 3p⁵。
+:::
+
+### Colours and states at room temperature
+
+| Chlorine | Bromine | Iodine |
+|---|---|---|
+| yellow-green gas | red-brown liquid | dark grey solid |
+
+!> colour|190|Chlorine, bromine and iodine at room temperature
+
+- the colours become darker down the group
+
+? 蒸气的颜色：Br₂ brown，I₂ purple。F₂ 是 pale yellow gas [n]。
+
+### Volatility
+
+@ Definition
+- the ease with which a substance evaporates
+
+@ Trend
+- the volatility decreases down the group
+- the melting points and boiling points increase down the group
+
+@ Explain
+- there are more electrons in each molecule
+- so the instantaneous dipole–induced dipole forces between molecules are stronger
+= so more energy is needed to overcome these forces
+
+x I₂ is less volatile because the I–I bond is weaker
+
+:::und 这种力怎么来（同主题 3）
+X₂ 是 non-polar。电子一直在动，某一瞬间分布不均匀，出现 instantaneous dipole。它使旁边的分子产生 induced dipole，两者互相吸引。电子越多，electron cloud 越容易变形，吸引越强。
+它是 van der Waals' forces 的一种。旧题写 van der Waals' forces，说的就是它。
+:::
+
+@ Which forces are overcome when I₂ sublimes?
+- I₂(s) → I₂(g)：only the instantaneous dipole–induced dipole forces between molecules
+
+? solid iodine 里有两种力：分子内的 covalent bonds，分子间的 id–id forces。升华不断 I–I 键。
+
+* b.p. Br₂ < ICl < IBr
+- ICl 与 Br₂ 电子数相同，但 ICl has permanent dipole–permanent dipole forces as well
+- IBr 比 ICl 电子多，so the instantaneous dipole–induced dipole forces are stronger
+
+### X–X bond strength
+
+@ Bond energy　同主题 3、5
+- the energy required to break one mole of X–X bonds in the gaseous state
+~ X₂(g) → 2X(g)
+
+@ Trend
+- the X–X bond becomes weaker down the group: Cl–Cl > Br–Br > I–I
+
+@ Explain
+- the atoms are larger
+- so the X–X bond is longer and there is less orbital overlap
+- so the bonding pair is further from the nuclei and attracted less strongly
+= so less energy is needed to break the X–X bond
+
+! xx|290|A longer bond between larger atoms is weaker
+
+:::und 数字不用背，会看表就行
+| | F–F | Cl–Cl | Br–Br | I–I |
+| Bond energy / kJ mol⁻¹ | 158 | 242 | 193 | 151 |
+F–F 是例外，比 Cl–Cl 和 Br–Br 弱。F 原子很小，两个原子上的 lone pairs 靠得太近，互相排斥。
+:::
+
+@@PB
+## 11.2　The chemical properties of the halogen elements and the hydrogen halides
+
+:::syl
+1 describe the relative reactivity of the elements as oxidising agents
+2 describe the reactions of the elements with hydrogen and explain their relative reactivity in these reactions
+3 describe the relative thermal stabilities of the hydrogen halides and explain these in terms of bond strengths
+:::
+
+### Halogens as oxidising agents
+
+@ How do halogens act as oxidising agents?　同主题 6
+- they remove electrons from the other reactant
+- the halogen itself is reduced, oxidation number 0 → −1
+~ X₂ + 2e⁻ → 2X⁻
+
+@ Trend
+- the oxidising power decreases down the group: Cl₂ > Br₂ > I₂
+
+@ Explain
+- the outer shell is further from the nucleus
+- there is more shielding by inner shells
+- these outweigh the increase in nuclear charge
+= so an incoming electron is attracted less strongly and accepted less readily
+
+? 换一个说法：electronegativity 往下降低（F 4.0，Cl 3.0，Br 2.8，I 2.5），得电子的能力也降低。
+
+@ With metals
+~ 2Al + 3Cl₂ → 2AlCl₃
+~ 2Fe + 3Cl₂ → 2FeCl₃
+~ Fe + I₂ → FeI₂　　the purple vapour disappears
+- I₂ 只得到 FeI₂：iodine is not a strong enough oxidising agent to oxidise Fe²⁺ to Fe³⁺
+
+x Iodine cannot act as an oxidising agent　（它最弱，但仍然是）
+
+### Displacement
+
+- a more reactive halogen displaces a less reactive halogen from an aqueous solution of its halide
+
+| Halogen added | Cl⁻(aq) | Br⁻(aq) | I⁻(aq) |
+|---|---|---|---|
+| Cl₂ | no reaction | Br₂ formed | I₂ formed |
+| Br₂ | no reaction | no reaction | I₂ formed |
+| I₂ | no reaction | no reaction | no reaction |
+
+@ Ionic equations
+~ Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)
+~ Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq)
+~ Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)
+? 题目给 NaI、不要求 ionic，就写 Cl₂ + 2NaI → 2NaCl + I₂。type of reaction 写 displacement，它也是 redox。
+
+@ Explain
+- 有反应：__ is a stronger oxidising agent than __, so it oxidises __ to __
+- 没有反应：__ is not a strong enough oxidising agent to oxidise __
+
+@ Colours of the halogens in solution
+
+| | Cl₂ | Br₂ | I₂ |
+|---|---|---|---|
+| in water | pale green | orange / brown | brown |
+| in hexane, upper layer | very pale green [n] | orange [n] | purple |
+
+!> layer|118|Chlorine, bromine and iodine in cyclohexane above water
+
+? 生成哪种卤素，就写它的颜色。卤素被用掉，写 its colour disappears。没有反应，写 no visible change。
+
+:::und 为什么要加 hexane
+水里的颜色太接近，分不清。加 hexane 振荡后静置，X₂ 是 non-polar，进入上层，颜色就分明了。X⁻ 留在水层。
+immiscible　two liquids that do not dissolve in each other and so form two separate layers。hexane 密度比水小，在上层。
+:::
+
+### Reactions with hydrogen
+
+| Equation | Conditions | What is seen |
+|---|---|---|
+| H₂(g) + F₂(g) → 2HF(g) | even when cold and dark | explodes [n] |
+| H₂(g) + Cl₂(g) → 2HCl(g) | sunlight / UV light | explodes, the green colour disappears |
+| H₂(g) + Br₂(g) → 2HBr(g) | heat | slow, the brown colour fades [n] |
+| H₂(g) + I₂(g) ⇌ 2HI(g) | heat, reversible | the purple colour disappears |
+
+@ Trend
+- the reactions become less vigorous down the group
+? vigorous　a reaction that has a rapid rate
+
+@ Explain
+- the electronegativity decreases, so the halogens attract electrons less strongly
+= so the halogens become weaker oxidising agents
+
+? HX 本身无色，遇到潮湿空气变成 steamy white fumes。
+
+### Thermal stability of HX
+
+@ Definition
+- the resistance of a compound to breakdown by heating
+
+@ Trend
+- the thermal stability decreases down the group: HF > HCl > HBr > HI
+
+@ Explain
+- the halogen atom is larger
+- so the H–X bond is longer and there is less orbital overlap
+- so the attraction between the nucleus and the bonding pair is weaker
+= so the bond energy is lower and less energy is needed to break the H–X bond
+
+@ What is seen on heating
+~ 2HX(g) ⇌ H₂(g) + X₂(g)
+- HCl (and HF): no change
+- HBr: no change, or brown vapour at a higher temperature [n]
+- HI: purple vapour
+
+x HCl is more stable because the Cl–Cl bond is stronger
+
+:::und 数字不用背，会看表就行
+| | H–F | H–Cl | H–Br | H–I |
+| Bond energy / kJ mol⁻¹ | 562 | 431 | 366 | 299 |
+| Boiling point / °C | 19 | −85 | −67 | −35 |
+HF 和 HCl 到 1500 °C 都不分解。430 °C 时 HBr 约分解 10%，HI 约 20%。把烧红的金属丝伸进 HI，就能看到 purple fumes。
+:::
+
+### Boiling points of HX
+
+? 和 thermal stability 方向相反。沸腾断的是分子间的力，分解断的是 H–X 键。同主题 3。
+
+@ HCl < HBr < HI
+- there are more electrons in each molecule
+= so the instantaneous dipole–induced dipole forces between molecules are stronger
+
+@ Why is HF much higher?
+- there are hydrogen bonds between HF molecules
+= these are stronger, so more energy is needed to overcome them
+? 现行考纲的 hydrogen bonding 只点名 N–H 和 O–H，HF 旧题考过。
+
+## 11.3　Some reactions of the halide ions
+
+:::syl
+1 describe the relative reactivity of halide ions as reducing agents
+2 describe and explain the reactions of halide ions with:
+2a (a) aqueous silver ions followed by aqueous ammonia (the formation and formula of the [Ag(NH₃)₂]⁺ complex is not required)
+2b (b) concentrated sulfuric acid, to include balanced chemical equations
+:::
+
+### Halide ions as reducing agents
+
+@ How do halide ions act as reducing agents?
+- they donate electrons to the other reactant
+- the halide ion itself is oxidised, oxidation number −1 → 0
+~ 2X⁻ → X₂ + 2e⁻
+
+@ Trend
+- the reducing power increases down the group: I⁻ > Br⁻ > Cl⁻
+
+@ Explain
+- the ions are larger, so the outer electrons are further from the nucleus
+- there is more shielding by inner shells
+= so the outer electrons are attracted less strongly and lost more readily
+
+? 单质和离子方向相反：Cl₂ 是最强的 oxidising agent，I⁻ 是最强的 reducing agent。HX 也一样，往下越来越容易被 oxidised。
+
+### Silver nitrate, then ammonia
+
+@ Method
+- add dilute HNO₃, then AgNO₃(aq), and note the colour of the precipitate
+- add dilute NH₃(aq)
+- if a solid remains, add concentrated NH₃(aq)
+
+| | Precipitate | Dilute NH₃(aq) | Concentrated NH₃(aq) |
+|---|---|---|---|
+| Cl⁻ | white, silver chloride AgCl | dissolves, colourless solution | dissolves |
+| Br⁻ | cream, silver bromide AgBr | partially dissolves | dissolves |
+| I⁻ | yellow, silver iodide AgI | does not dissolve | does not dissolve |
+
+! silver|185|White AgCl, cream AgBr and yellow AgI
+
+@ Ionic equations
+~ Ag⁺(aq) + Cl⁻(aq) → AgCl(s)
+~ Ag⁺(aq) + Br⁻(aq) → AgBr(s)
+~ Ag⁺(aq) + I⁻(aq) → AgI(s)
+? 完整写法：AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)。NO₃⁻ 和 Na⁺ 是 spectator ions。
+
+@ Why add dilute HNO₃?
+- it removes CO₃²⁻ and OH⁻, which also give precipitates with Ag⁺ [n]
+x Use HCl instead　（它自己带进 Cl⁻，一定有 white precipitate）
+
+@ Why add ammonia?
+- the three precipitates are similar in colour, so NH₃(aq) confirms which one it is [n]
+
+:::und 换个题面也认得出
+Cl⁻ 和 I⁻ 混在一起：先得 yellow precipitate，加 NH₃ 后 AgCl 溶解，沉淀变少，剩下的 AgI 更黄。
+AgCl 溶在 NH₃(aq) 里以后再加过量 HNO₃：NH₃ + H⁺ → NH₄⁺，NH₃ 没有了，white precipitate 重新出现。
+halogenoalkane 里的 X 是 covalent bond，要先 hydrolyse 放出 X⁻，才会有沉淀（同主题 15）。
+这一步是 precipitation，不是 redox，X 一直是 −1。
+:::
+
+### Concentrated sulfuric acid
+
+@ Step 1　acid–base，三种都有
+~ NaCl(s) + H₂SO₄(l) → NaHSO₄(s) + HCl(g)
+~ NaBr(s) + H₂SO₄(l) → NaHSO₄(s) + HBr(g)
+~ NaI(s) + H₂SO₄(l) → NaHSO₄(s) + HI(g)
+? H₂SO₄ 给出 H⁺，X⁻ 接受 H⁺：H₂SO₄ + X⁻ → HSO₄⁻ + HX。写成 2NaX + H₂SO₄ → Na₂SO₄ + 2HX 也给分。
+
+@ Step 2　redox，只有 HBr 和 HI
+~ 2HBr(g) + H₂SO₄(l) → Br₂(g) + SO₂(g) + 2H₂O(l)
+~ 2HI(g) + H₂SO₄(l) → I₂(g) + SO₂(g) + 2H₂O(l)
+~ 6HI(g) + H₂SO₄(l) → 3I₂(g) + S(s) + 4H₂O(l)
+~ 8HI(g) + H₂SO₄(l) → 4I₂(g) + H₂S(g) + 4H₂O(l)
+
+@ Oxidation number of sulfur
+
+| H₂SO₄, HSO₄⁻ | SO₂ | S | H₂S |
+|---|---|---|---|
+| +6 | +4 | 0 | −2 |
+
+:::und 这几条方程式怎么推
+S 降了几，就要几个 X⁻ 来给电子：+6 → +4 要 2 个，+6 → 0 要 6 个，+6 → −2 要 8 个。I⁻ 的 reducing power 最强，所以只有它能把 S 降到 0 和 −2。
+题目给 ionic 的格式：2Br⁻ + 2H⁺ + H₂SO₄ → Br₂ + SO₂ + 2H₂O
+从 NaBr 写到底，两步相加：2NaBr + 2H₂SO₄ → Na₂SO₄ + Br₂ + SO₂ + 2H₂O
+:::
+
+@ What is seen
+
+| Solid | Type of reaction | Step 1 | Step 2 |
+|---|---|---|---|
+| NaCl | acid–base | steamy fumes, HCl | — |
+| NaBr | acid–base, then redox | steamy fumes, HBr [n] | brown vapour or liquid, Br₂ |
+| NaI | acid–base, then redox | steamy fumes, HI | purple vapour or black solid, I₂<br>yellow solid, S<br>effervescence, rotten egg smell, H₂S |
+
+? SO₂ 是 colourless acidic gas，能使 acidified KMnO₄ 褪色。题目给的是 NaCl(aq) 时，HCl 溶在水里，写 no visible change。
+
+@ Explain the difference
+- H₂SO₄ acts as an acid with all three halides
+- it also acts as an oxidising agent with Br⁻ and I⁻
+- Br⁻ and I⁻ are strong enough reducing agents to reduce H₂SO₄, but Cl⁻ is not
+= so Br⁻ and I⁻ are oxidised to Br₂ and I₂
+
+### Preparing HX
+
+@ HCl
+- add concentrated H₂SO₄ drop by drop to solid NaCl [n]
+- HCl is denser than air, so it is collected by displacing air from a gas jar [n]
+? 要 dry HCl，就让气体再通过浓 H₂SO₄。
+
+! hcl|255|Preparing hydrogen chloride gas
+
+@ Why are HBr and HI not made in this way?
+- H₂SO₄ oxidises HBr and HI to Br₂ and I₂
+- so HX is not the only product: SO₂, and H₂S with HI, are also formed
+- concentrated H₃PO₄ is used for HI because it is not an oxidising agent
+
+? 所以三种 NaX 里，NaCl gives the highest percentage yield of HX。这些气体有毒，要在 fume cupboard 里做。
+
+## 11.4　The reactions of chlorine
+
+:::syl
+1 describe and interpret, in terms of changes in oxidation number, the reaction of chlorine with cold and with hot aqueous sodium hydroxide and recognise these as disproportionation reactions
+2 explain, including by use of an equation, the use of chlorine in water purification to include the production of the active species HOCl and ClO⁻ which kill bacteria
+:::
+
+### Oxidation numbers of chlorine
+
+| Cl⁻ | Cl₂ | HOCl | ClO⁻ | ClO₃⁻ |
+|---|---|---|---|---|
+| −1 | 0 | +1 | +1 | +5 |
+| chloride | chlorine | chloric(I) acid | chlorate(I) | chlorate(V) |
+
+? HOCl 也写成 HClO。括号里的罗马数字就是 Cl 的 oxidation number。
+
+### With NaOH(aq)
+
+@ Disproportionation　同主题 6
+- the same species is both oxidised and reduced in the same reaction
+
+| | Cold, dilute (15 °C) | Hot, concentrated (70 °C) |
+|---|---|---|
+| Equation | Cl₂ + 2NaOH → NaCl + NaClO + H₂O | 3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O |
+| Ionic | Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O | 3Cl₂ + 6OH⁻ → 5Cl⁻ + ClO₃⁻ + 3H₂O |
+| Product | sodium chlorate(I) | sodium chlorate(V) |
+| Cl | 0 → −1 and 0 → +1 | 0 → −1 and 0 → +5 |
+
+@ Explain using oxidation numbers
+- chlorine is reduced from 0 in Cl₂ to −1 in Cl⁻
+- chlorine is oxidised from 0 in Cl₂ to +1 in ClO⁻　（hot：to +5 in ClO₃⁻）
+= so chlorine is both oxidised and reduced
+
+@ Half-equations
+
+| | Half-equation |
+|---|---|
+| Reduction, both | ½Cl₂ + e⁻ → Cl⁻ |
+| Oxidation, cold | ½Cl₂ + 2OH⁻ → ClO⁻ + H₂O + e⁻ |
+| Oxidation, hot | ½Cl₂ + 6OH⁻ → ClO₃⁻ + 3H₂O + 5e⁻ |
+
+@ What is seen
+- the pale green colour of chlorine disappears [n]
+
+:::und 由这两条推出来的
+热碱里一个 Cl 升到 +5，要五个 Cl 各降到 −1，所以 Cl⁻ : ClO₃⁻ 是 5 : 1。冷碱是 1 : 1。
+把冷碱的产物加热，ClO⁻ 自己再 disproportionate：3ClO⁻ → 2Cl⁻ + ClO₃⁻
+换成 KOH，离子方程式不变。Br₂、I₂ 与热碱也照这个写：3I₂ + 6NaOH → 5NaI + NaIO₃ + 3H₂O
+:::
+
+@ Calculation
+- 0.600 mol Cl₂ 与过量 hot NaOH，求 NaClO₃ 的质量
+- 3Cl₂ : 1NaClO₃，n = 0.600 ÷ 3 = 0.200 mol
+- m = 0.200 × 106.5 = 21.3 g
+? 先看 cold 还是 hot，再看题目说谁 excess。Cl₂ 过量就从 NaOH 算起。
+
+@@PB
+### Water purification
+
+@ Equations
+~ Cl₂(aq) + H₂O(l) ⇌ HCl(aq) + HOCl(aq)
+~ HOCl(aq) ⇌ H⁺(aq) + ClO⁻(aq)
+
+@ Explain
+- chlorine reacts with water to form HCl and HOCl, chloric(I) acid
+- some of the HOCl dissociates to form ClO⁻
+= HOCl and ClO⁻ kill bacteria, so the water is safe to drink
+
+? 第一步也是 disproportionation，Cl 从 0 到 −1（HCl）和 +1（HOCl）。第二步只失去 H⁺，Cl 仍是 +1。溶液显 acidic。
+
+@ Bleach
+- NaClO is used as a bleach; the ion that kills bacteria is ClO⁻
+? 氯水再加冷 NaOH，两种酸都被中和：HCl + HOCl + 2NaOH → NaCl + NaClO + 2H₂O
+
+## Trends down the group
+
+| Increases ↑ | Decreases ↓ |
+|---|---|
+| atomic radius, ionic radius | electronegativity, first ionisation energy |
+| m.p. and b.p. of X₂ | volatility of X₂ |
+| instantaneous dipole–induced dipole forces | reactivity with H₂ |
+| X–X and H–X bond length | X–X and H–X bond energy |
+| reducing power of X⁻ | oxidising power of X₂ |
+| ease of oxidation of HX | thermal stability of HX |
+| b.p. from HCl to HI | polarity of the H–X bond |
+| depth of colour | solubility of AgX in NH₃(aq) |
+
+? At 在 I 的下面，每条再往下推一格：At₂ 是 dark solid，最难挥发，最弱的 oxidising agent；At⁻ 是最强的 reducing agent，会被浓 H₂SO₄ 氧化成 At₂；HAt 最不稳定；AgAt 不溶于氨水。

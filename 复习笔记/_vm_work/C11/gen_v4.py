@@ -1,7 +1,7 @@
 import re
 import os
 S=os.path.dirname(os.path.abspath(__file__))+'/'
-t=open(S+'src_v3.txt',encoding='utf-8').read().split('\n')
+t=open(S+'src_v4.txt',encoding='utf-8').read().split('\n')
 CSS='''<style>
 h1{margin-bottom:6pt}
 h2{margin-top:20pt}
@@ -13,6 +13,14 @@ h3{border-bottom:none!important;margin:13pt 0 4pt!important;font-size:12.5pt!imp
 .no{font-size:11pt;line-height:1.8;margin:3pt 0 0 46pt;color:#c0392b}
 .st{font-size:11.5pt;line-height:1.8;margin:8pt 0 0 22pt;font-weight:bold;color:#0b5394;break-after:avoid}
 .zh{font-size:10.5pt;line-height:1.75;margin:3pt 0 2pt 46pt;color:#444}
+.und{background:#f5f5f5;border-left:3pt solid #9aa0a6;padding:5pt 12pt 6pt;margin:7pt 0 6pt 46pt;font-size:10.5pt;line-height:1.75;color:#333;break-inside:avoid}
+.und p{margin:1pt 0}.und .ut{font-weight:bold;color:#5f6368}
+.und table{margin:3pt 0 4pt!important;font-size:10pt;min-width:0;background:#fff}
+.und td{padding:3pt 9pt!important}
+.und tr td:first-child{font-weight:bold;white-space:nowrap}
+.fg{margin:5pt 0 6pt 46pt;break-inside:avoid;break-before:avoid}.fg img{border:.5pt solid #ddd;border-radius:3pt;max-width:100%}
+.rw{display:flex;align-items:center;gap:14pt;break-inside:avoid}.rw table{min-width:0!important}.rw img{border:.5pt solid #ddd;border-radius:3pt}
+td:first-child{white-space:nowrap}
 .syl{background:#eaf1fd;border-left:3pt solid #1a73e8;padding:6pt 12pt;margin:8pt 0 4pt;font-size:9.8pt;line-height:1.6;color:#222;break-inside:avoid}
 .syl p{margin:1pt 0;padding-left:16pt;text-indent:-16pt}
 .syl p.sb{padding-left:34pt}
@@ -21,7 +29,7 @@ td,th{padding:5pt 12pt!important;line-height:1.6}
 .nm{font-size:7pt;color:#b06000;border:.6pt solid #e0a030;border-radius:2pt;padding:0 2pt;vertical-align:3pt;white-space:nowrap}
 .k{break-inside:avoid}
 .pb{break-after:page}
-@media screen and (max-width:600px){table{display:block;overflow-x:auto;margin-left:0!important}.pt,.eq1,.cn,.no,.zh{margin-left:14pt}.lb,.st{margin-left:0}}
+@media screen and (max-width:600px){.rw{display:block}.und,.fg{margin-left:0}table{display:block;overflow-x:auto;margin-left:0!important}.pt,.eq1,.cn,.no,.zh{margin-left:14pt}.lb,.st{margin-left:0}}
 </style>'''
 N='<span class="nm">非MS</span>'
 f=lambda s:s.replace('[n]',N).replace('__','<span style="letter-spacing:-.5pt">______</span>')
@@ -40,6 +48,20 @@ while i<len(t):
         while t[i]!=':::':
             n,_,x=t[i].partition(' '); b.append(f'<p class="sb">{x}</p>' if len(n)>1 else f'<p><b>{n}</b>　{x}</p>'); i+=1
         out+=['<div class="syl">'+''.join(b)+'</div>','']
+    elif l.startswith(':::und'):
+        b=['<p class="ut">理解　'+l[7:]+'</p>']; i+=1
+        while t[i]!=':::':
+            if t[i].startswith('|'):
+                b.append('<table><tbody>')
+                while t[i].startswith('|'): b.append('<tr>'+''.join('<td>'+f(c.strip())+'</td>' for c in t[i].strip().strip('|').split('|'))+'</tr>'); i+=1
+                b.append('</tbody></table>'); continue
+            b.append('<p>'+f(t[i])+'</p>'); i+=1
+        if block and block[-1].startswith('<h3'): block.append('<div class="und">'+''.join(b)+'</div>')
+        else: flush(); out+=['<div class="und">'+''.join(b)+'</div>','']
+    elif l.startswith('!> '):
+        n,w,a=l[3:].split('|'); T=block.pop(); assert T.startswith('<table'); block.append(f'<div class="rw">{T}<img src="figs/{n}.png" width="{w}" alt="{a}"></div>')
+    elif l.startswith('! '):
+        n,w,a=l[2:].split('|'); block.append(f'<div class="fg"><img src="figs/{n}.png" width="{w}" alt="{a}"></div>')
     elif l.startswith('|'):
         r=[]
         while i<len(t) and t[i].startswith('|'): r.append([f(c.strip()) for c in t[i].strip().strip('|').split('|')]); i+=1
@@ -53,4 +75,4 @@ while i<len(t):
         block.append(f'<p class="{c}">{x}</p>')
     i+=1
 flush()
-open(S+'chem_topic11_v3.md','w',encoding='utf-8').write('\n'.join(out))
+open(S+'chem_topic11_v4.md','w',encoding='utf-8').write('\n'.join(out))
