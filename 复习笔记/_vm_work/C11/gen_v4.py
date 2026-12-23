@@ -21,6 +21,7 @@ h3{border-bottom:none!important;margin:13pt 0 4pt!important;font-size:12.5pt!imp
 .fg{margin:5pt 0 6pt 46pt;break-inside:avoid;break-before:avoid}.fg img{border:.5pt solid #ddd;border-radius:3pt;max-width:100%}
 .rw{display:flex;align-items:center;gap:14pt;break-inside:avoid}.rw table{min-width:0!important}.rw img{border:.5pt solid #ddd;border-radius:3pt}
 td:first-child{white-space:nowrap}
+.tw{break-before:auto;display:flex;gap:14pt;align-items:center;flex-wrap:wrap}
 .syl{background:#eaf1fd;border-left:3pt solid #1a73e8;padding:6pt 12pt;margin:8pt 0 4pt;font-size:9.8pt;line-height:1.6;color:#222;break-inside:avoid}
 .syl p{margin:1pt 0;padding-left:16pt;text-indent:-16pt}
 .syl p.sb{padding-left:34pt}
@@ -40,6 +41,7 @@ def flush():
 while i<len(t):
     l=t[i]
     if l.startswith('# '): flush(); out+=[l,'','<hr class="h1rule">','',CSS,'']
+    elif l=='@@FL': flush()
     elif l=='@@PB': flush(); out+=['<div class="pb"></div>','']
     elif l.startswith('## ') : flush(); out+=[l,'']
     elif l.startswith('### '): flush(); block.append('<h3>'+l[4:]+'</h3>')
@@ -58,6 +60,9 @@ while i<len(t):
             b.append('<p>'+f(t[i])+'</p>'); i+=1
         if block and block[-1].startswith('<h3'): block.append('<div class="und">'+''.join(b)+'</div>')
         else: flush(); out+=['<div class="und">'+''.join(b)+'</div>','']
+    elif l.startswith('!! '):
+        im=[x.strip().split('|') for x in l[3:].split(';;')]
+        block.append('<div class="fg tw">'+''.join(f'<img src="figs/{n}.png" width="{w}" alt="{a}">' for n,w,a in im)+'</div>')
     elif l.startswith('!> '):
         n,w,a=l[3:].split('|'); T=block.pop(); assert T.startswith('<table'); block.append(f'<div class="rw">{T}<img src="figs/{n}.png" width="{w}" alt="{a}"></div>')
     elif l.startswith('! '):

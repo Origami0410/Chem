@@ -1,0 +1,288 @@
+# 主题 12　Nitrogen and sulfur 氮与硫 <span class="sub">CAIE AS Chemistry 9701 ｜ 考纲 2025–2027</span>
+
+## 12.1.1　Nitrogen gas
+
+:::syl
+1 explain the lack of reactivity of nitrogen, with reference to triple bond strength and lack of polarity
+:::
+
+### Why is N₂ unreactive?
+
+@ Explain
+- N₂ molecules have a very strong triple covalent bond, N≡N
+- so a lot of energy is needed to break it, and the activation energy is high
+- N₂ molecules are non-polar
+
+? 两个独立的理由：键强，没有极性。写 triple bond 时 strong 不能漏。
+
+! n2|300|The triple bond in a nitrogen molecule
+
+:::und 这两条从哪来（同主题 3）
+N 原子是 1s² 2s² 2p³，差 3 个电子，所以两个 N 共用三对电子，每个 N 还留一对 lone pair。N≡N 的 bond energy 是 944 kJ mol⁻¹，数字不用背。
+两个 N 的 electronegativity 相同，电子平均分，所以没有 dipole，不容易被别的粒子吸引。
+空气里约 78% 是 N₂。平时它不反应，只有在 extreme conditions 才反应，例如 lightning。
+:::
+
+x N₂ has a strong double bond
+x O₂ and Cl₂ are more reactive because they are polar　（它们也是 non-polar，差别只在键的强弱）
+
+## 12.1.2　Ammonia and the ammonium ion
+
+:::syl
+2 describe and explain:
+2a (a) the basicity of ammonia, using the Brønsted–Lowry theory
+2b (b) the structure of the ammonium ion and its formation by an acid–base reaction
+2c (c) the displacement of ammonia from ammonium salts by an acid–base reaction
+:::
+
+### Basicity of ammonia
+
+@ Brønsted–Lowry base　同主题 7
+- a proton (H⁺) acceptor
+
+@ How does NH₃ act as a base?
+- the nitrogen atom has a lone pair of electrons
+- it donates this lone pair to H⁺
+= so NH₃ accepts a proton to form NH₄⁺
+
+@ Equations
+~ NH₃(aq) + H⁺(aq) → NH₄⁺(aq)
+~ NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)
+? 有 OH⁻，所以溶液 pH > 7。第二条里 H₂O 给出 H⁺，是 acid。
+
+@ Why is NH₃ a weak base?
+- the position of equilibrium lies well to the left [n]
+- so there are many more NH₃ molecules than OH⁻ ions in the solution [n]
+
+@ With acids
+~ NH₃ + HNO₃ → NH₄NO₃
+~ 2NH₃ + H₂SO₄ → (NH₄)₂SO₄
+~ NH₃(g) + HCl(g) → NH₄Cl(s)　　dense white smoke
+? 产物只有 ammonium salt，没有 water。
+
+@ Test for NH₃
+- NH₃ turns damp red litmus paper blue
+? 它是唯一常见的 alkaline gas，有 pungent smell。
+
+### Structure of the ammonium ion
+
+@ Formation
+- N 和 H⁺ 之间形成 coordinate bond: both electrons come from the nitrogen atom
+
+@ Structure
+- tetrahedral, with H–N–H bond angles of 109.5°
+- all four N–H bonds are identical
+- the positive charge is spread over the whole ion [n]
+@@FL
+
+| | NH₃ | NH₄⁺ |
+|---|---|---|
+| Bonding pairs, lone pairs | 3, 1 | 4, 0 |
+| Shape | pyramidal | tetrahedral |
+| H–N–H bond angle | 107° | 109.5° |
+| Number of electrons | 10 | 10 |
+| Brønsted–Lowry | base | acid |
+
+@@FL
+!! nh3|250|Bonding and shape of ammonia ;; nh4|105|The ammonium ion
+
+? 键角变大，因为 NH₄⁺ 没有 lone pair，而 lone pair 的排斥更强。画 dot-and-cross 时，四对共用电子里有一对的两个电子都来自 N，外面加 [ ]⁺（同主题 3）。
+
+### Displacing ammonia from ammonium salts
+
+@ Reagent and conditions
+- a base that gives OH⁻, such as NaOH(aq), Ca(OH)₂ or CaO
+- heat
+
+@ Equations
+~ NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)
+~ NH₄Cl + NaOH → NaCl + NH₃ + H₂O
+~ 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃ + 2H₂O
+~ 2NH₄Cl + CaO → CaCl₂ + 2NH₃ + H₂O
+
+@ Why is this an acid–base reaction?
+- NH₄⁺ is a proton donor
+- OH⁻ is a proton acceptor
+
+@ Why is NH₃ produced?
+- OH⁻ is a stronger base than NH₃
+= so it takes H⁺ from NH₄⁺ and displaces NH₃ from its salt
+? 用 CaO 时，就写 CaO is a stronger base than NH₃。N 一直是 −3，不是 redox。
+
+x Warm the ammonium salt with HCl(aq)　（acid 给不出 OH⁻，放不出 NH₃）
+
+? 见到 Na₂O、CaO、BaO 这类 basic oxide，先想到它遇水生成 OH⁻，所以也行。
+
+@ Test for NH₄⁺
+- warm with NaOH(aq)
+- the gas given off turns damp red litmus paper blue
+? NO₃⁻ 也能放出 NH₃，但要加 NaOH 和 Al foil 一起加热。只加碱就放出 NH₃ 的才是 NH₄⁺。
+
+### Preparing dry ammonia
+
+- heat solid NH₄Cl with solid Ca(OH)₂
+- pass the gas through CaO to dry it
+- collect it in an upside-down test-tube, because NH₃ is less dense than air [n]
+
+! prep_nh3|290|Preparing ammonia from an ammonium salt and a base
+
+? CaO 是 basic，不会和 NH₃ 反应。不能用浓 H₂SO₄ 干燥，它会和 NH₃ 反应。
+
+:::und 由 NH₄⁺ 是 acid 推出来的
+NH₄⁺ 能给出 H⁺：NH₄⁺ ⇌ NH₃ + H⁺。所以铵盐溶液 slightly acidic，施进土壤会使 pH 降低。
+:::
+
+:::und 现行考纲没有写，教材和旧题有
+NH₄NO₃ 和 (NH₄)₂SO₄ 用作 fertiliser，给植物补充 nitrogen。
+eutrophication　an environmental problem caused by fertilisers leached from fields into rivers and lakes
+过程：nitrates 使 algae 大量生长 → algae 死后被 bacteria 分解 → dissolved oxygen 被用完 → fish die。
+lightning 生成的 HNO₃ 随雨水进入土壤，植物吸收 NO₃⁻，这是 nitrogen cycle 的一部分。
+Haber process 制 NH₃、Contact process 制 H₂SO₄，都在主题 7。
+:::
+
+## 12.1.3　Oxides of nitrogen
+
+:::syl
+3 state and explain the natural and man-made occurrences of oxides of nitrogen and their catalytic removal from the exhaust gases of internal combustion engines
+:::
+
+| | NO | NO₂ |
+|---|---|---|
+| Name | nitrogen monoxide, nitrogen(II) oxide | nitrogen dioxide, nitrogen(IV) oxide |
+| Appearance | colourless gas [n] | brown gas |
+
+### Where do they come from?
+
+@ Natural
+- lightning
+
+@ Man-made
+- internal combustion engines
+
+@ Explain
+- nitrogen and oxygen from the air react together
+- the temperature is very high
+= so there is enough energy to break the strong triple bond in N₂
+? lightning 也是同一句：it provides the high activation energy。engine 里还有 high pressure。烧 fossil fuels 的 power station 同理。
+
+@ Equations
+~ N₂(g) + O₂(g) → 2NO(g)
+~ 2NO(g) + O₂(g) → 2NO₂(g)　　colourless gas turns brown [n]
+? 要求一条式子同时生成两种：N₂ + 1½O₂ → NO + NO₂。直接生成 NO₂：N₂ + 2O₂ → 2NO₂。
+
+x The nitrogen comes from impurities in the fuel　（来自燃料的是 sulfur，nitrogen 来自 air）
+
+### Catalytic converter
+
+- oxides of nitrogen are reduced to N₂ on the surface of a hot catalyst, such as platinum
+- CO is oxidised to CO₂
+
+@ Equations
+~ 2NO + 2CO → N₂ + 2CO₂
+~ 2NO₂ + 4CO → N₂ + 4CO₂
+
+| | Oxidation number | |
+|---|---|---|
+| N in NO | +2 → 0 | reduced |
+| N in NO₂ | +4 → 0 | reduced |
+| C in CO | +2 → +4 | oxidised |
+
+! converter|280|Catalytic converter in a car exhaust
+
+? 反应物是 gas，catalyst 是 solid，所以是 heterogeneous catalyst（同主题 8）。做成很大的 surface area，反应更快。N₂ 无害，直接排出。
+
+x NO₂ is reduced to NO in the converter　（终点是 N₂）
+x NO reacts with CO₂ in the converter　（是 CO）
+
+:::und N 和 S 的 oxidation number
+| NH₃, NH₄⁺ | N₂ | NO | HNO₂ | NO₂ | HNO₃ |
+| −3 | 0 | +2 | +3 | +4 | +5 |
+SO₂、H₂SO₃ 里 S 是 +4，SO₃、H₂SO₄ 里 S 是 +6。SO₃ 遇水成酸，oxidation number 不变。
+:::
+
+## 12.1.4　Photochemical smog
+
+:::syl
+4 understand that atmospheric oxides of nitrogen (NO and NO₂) can react with unburned hydrocarbons to form peroxyacetyl nitrate, PAN, which is a component of photochemical smog
+:::
+
+@ How is photochemical smog formed?
+- unburned hydrocarbons react with NO or NO₂ in sunlight
+- to form peroxyacetyl nitrate, PAN
+= PAN is a component of photochemical smog
+
+? 问 product 答 PAN，问 consequence 答 photochemical smog。
+
+x PAN forms from the products of complete combustion　（那是 CO₂ 和 H₂O，要写 unburned hydrocarbons）
+
+!! smog|215|Photochemical smog over a city ;; pan|205|Formation of PAN in sunlight
+
+:::und 几个词
+photochemical reactions　reactions started by energy from ultraviolet light, for example from the Sun
+VOCs　volatile organic compounds，主要就是没烧完的 hydrocarbons
+primary pollutant　直接排到空气里的，NO、NO₂、VOCs
+secondary pollutant　在空气里再反应生成的，PAN，CH₃CO₃NO₂
+PAN affects the lungs and eyes, and plants at high concentrations。smog 看起来是一层 haze。
+:::
+
+@@PB
+## 12.1.5　Acid rain
+
+:::syl
+5 describe the role of NO and NO₂ in the formation of acid rain both directly and in their catalytic role in the oxidation of atmospheric sulfur dioxide
+:::
+
+### Directly: nitric acid
+
+@ How?
+- NO reacts with oxygen in the air to form NO₂
+- NO₂ reacts with water (and oxygen) in the air to form nitric acid
+
+@ Equations
+~ NO + ½O₂ → NO₂
+~ 2NO₂ + H₂O → HNO₂ + HNO₃
+~ 4NO₂ + 2H₂O + O₂ → 4HNO₃
+? 后两条任写一条。指定生成 nitric acid，就写最后一条。酸溶在云里的小水滴中，水滴变大后落下，就是 acid rain。
+
+### As a catalyst: sulfuric acid
+
+@ Role of NO₂
+- a catalyst in the oxidation of SO₂ to SO₃
+
+@ Equations
+~ ① SO₂ + NO₂ → SO₃ + NO　　NO₂ oxidises SO₂
+~ ② NO + ½O₂ → NO₂　　NO₂ is regenerated
+~ ③ SO₃ + H₂O → H₂SO₄　　sulfuric acid is formed
+
+@ Why is NO₂ a catalyst?
+- it increases the rate of the reaction / lowers the activation energy
+- it is regenerated when NO reacts with oxygen in the air
+
+? catalytic role 写 ① ②，问到 acid rain 要写到 ③。全部是 gas，所以是 homogeneous catalyst（同主题 8）。
+? 空气里只有 NO 也行，它先变成 NO₂。
+
+x NO oxidises SO₂ to SO₃　（直接氧化 SO₂ 的是 NO₂）
+
+### Where does the SO₂ come from?
+
+- fossil fuels contain sulfur impurities
+- the sulfur burns to form SO₂
+~ S + O₂ → SO₂
+? SO₂ 自己溶在水里也成 acid：SO₂ + H₂O → H₂SO₃。它与 NaOH 的反应在主题 9。
+
+### Effects of acid rain
+
+- it lowers the pH of rivers and lakes and kills fish
+- it damages trees, plants and crops
+- it leaches toxic aluminium ions from the soil into rivers and lakes
+- it leaches nutrients out of the soil
+- it erodes buildings and statues, such as marble and limestone
+? 考纲没有点名，旧题常问，背两三条就够。
+
+## NO₂ 的三条去路
+
+| NO₂ reacts with | Product | Problem |
+|---|---|---|
+| water (and oxygen) | HNO₂, HNO₃ | acid rain, directly |
+| SO₂ | SO₃, then H₂SO₄ | acid rain, as a catalyst |
+| unburned hydrocarbons | PAN | photochemical smog |

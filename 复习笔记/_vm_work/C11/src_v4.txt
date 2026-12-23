@@ -57,6 +57,8 @@ X₂ 是 non-polar。电子一直在动，某一瞬间分布不均匀，出现 i
 - ICl 与 Br₂ 电子数相同，但 ICl has permanent dipole–permanent dipole forces as well
 - IBr 比 ICl 电子多，so the instantaneous dipole–induced dipole forces are stronger
 
+? HCl < HBr < HI 的 b.p. 也是同一个原因。HF 最高，因为分子间有 hydrogen bonds（主题 3）。
+
 ### X–X bond strength
 
 @ Bond energy　同主题 3、5
@@ -197,20 +199,8 @@ x HCl is more stable because the Cl–Cl bond is stronger
 | Bond energy / kJ mol⁻¹ | 562 | 431 | 366 | 299 |
 | Boiling point / °C | 19 | −85 | −67 | −35 |
 HF 和 HCl 到 1500 °C 都不分解。430 °C 时 HBr 约分解 10%，HI 约 20%。把烧红的金属丝伸进 HI，就能看到 purple fumes。
+b.p. 和 thermal stability 方向相反：沸腾克服的是分子间的力，分解断的是 H–X 键。
 :::
-
-### Boiling points of HX
-
-? 和 thermal stability 方向相反。沸腾断的是分子间的力，分解断的是 H–X 键。同主题 3。
-
-@ HCl < HBr < HI
-- there are more electrons in each molecule
-= so the instantaneous dipole–induced dipole forces between molecules are stronger
-
-@ Why is HF much higher?
-- there are hydrogen bonds between HF molecules
-= these are stronger, so more energy is needed to overcome them
-? 现行考纲的 hydrogen bonding 只点名 N–H 和 O–H，HF 旧题考过。
 
 ## 11.3　Some reactions of the halide ions
 
@@ -381,13 +371,6 @@ S 降了几，就要几个 X⁻ 来给电子：+6 → +4 要 2 个，+6 → 0 �
 换成 KOH，离子方程式不变。Br₂、I₂ 与热碱也照这个写：3I₂ + 6NaOH → 5NaI + NaIO₃ + 3H₂O
 :::
 
-@ Calculation
-- 0.600 mol Cl₂ 与过量 hot NaOH，求 NaClO₃ 的质量
-- 3Cl₂ : 1NaClO₃，n = 0.600 ÷ 3 = 0.200 mol
-- m = 0.200 × 106.5 = 21.3 g
-? 先看 cold 还是 hot，再看题目说谁 excess。Cl₂ 过量就从 NaOH 算起。
-
-@@PB
 ### Water purification
 
 @ Equations
